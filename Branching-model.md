@@ -1,8 +1,8 @@
 ## Branch names
 One development branch for each project:
+codeviewer-master, 
 duggasys-master, 
-playereditor-master, 
-codeviewer-master
+playereditor-master
 
 And one development branch in common for all the project:
 develop
