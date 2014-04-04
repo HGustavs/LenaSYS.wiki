@@ -8,7 +8,9 @@ And one development branch in common for all the project:
 develop
 
 Feature and bugfix branches are branched from their respective master 
-branches and them merged back using the following naming convention:
+branches and them merged back. 
+
+Bugfixes etc on branches should use the following naming convention:
 bugfix-<namn>-issue#, 
 feature-<namn>-issue#, 
 hotfix-<namn>-issue# (do we need this?), 
