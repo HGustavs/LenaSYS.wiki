@@ -11,11 +11,13 @@ Feature and bugfix branches are branched from their respective master
 branches and them merged back when complete.
 
 Bugfixes etc on branches should use the following naming convention:
-* bugfix-name-issue# 
-* feature-name-issue# 
-* hotfix-name-issue# (do we need this?) 
+* groupname-bugfix-name-issue# 
+* groupname-feature-name-issue# 
+* groupname-hotfix-name-issue# (do we need this?) 
 
-Branching this way can be done by selecting your master in the GitHub client and then typing a new name into the text field used for search. Making some commits and then pressing "publish" to publish the branch on GitHub for everyone to see.
+For example: The issue with issue number 123 and the name "Alpha particle bug" belonging to the duggasys group would be fixed in a branch named "duggasys-bugfix-alpha-particle-bug-123".
+
+Branching this way can be done by selecting your master (e.g. duggasys-master or similar) in the GitHub client and then typing a new name into the text field used for search. Making some commits and then pressing "publish" to publish the branch on GitHub for everyone to see.
 
 ### Procedures
 On Friday each week the people responsible for merging in each project meets and performs the merge. Any conflicts (code-wise) are resolved and the results are merged back into master (when the code has been tested) and their development branch (to keep it from going out of date).
