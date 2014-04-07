@@ -11,9 +11,9 @@ Feature and bugfix branches are branched from their respective master
 branches and them merged back when complete.
 
 Bugfixes etc on branches should use the following naming convention:
-* bugfix-namn-issue# 
-* feature-namn-issue# 
-* hotfix-namn-issue# (do we need this?) 
+* bugfix-name-issue# 
+* feature-name-issue# 
+* hotfix-name-issue# (do we need this?) 
 
 Branching this way can be done by selecting your master in the GitHub client and then typing a new name into the text field used for search. Making some commits and then pressing "publish" to publish the branch on GitHub for everyone to see.
 
