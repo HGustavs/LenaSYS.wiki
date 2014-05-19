@@ -7,6 +7,7 @@ The following two tags are the root objects of console, screenshot and canvas sc
 **<timestep delay=””>** Delay is to be specified in seconds and represented as following 0.000.
 
 ## Console
+```xml
 <special state=””/> Unspecified.
 
 <color     foreground=””/> Text representation of color.
@@ -32,10 +33,11 @@ operation=””/> Unspecified “reset”.
 <erase scope”” range=””> Scope unspecified, in_page. Range all, clear screen.
 
 <screen switchto=””/> switchto, 1 or 0. Two separate screen buffers, i.e. two separate screens.
-
+```
 
 ## Screenshot
 
+```xml
 <mousemove x=”” y=”” /> Mouse position, specified in pixels.
 
 <picture src=””/> Change screenshot.
@@ -43,13 +45,13 @@ operation=””/> Unspecified “reset”.
 <zoom level=”” x=”” y””/> Zoom level percentage (as 0.000) and position on screen (top left, in pixels).
 
 <mouseclick x=”” y=”” /> Mouse position when the mouse is clicked. (Changes picture)
-
+```
 
 ## Canvas
 Referring to canvas reference documentation for more information. http://www.w3schools.com/tags/ref_canvas.asp
 ### General
-
-this.log<canvasSize width=”” height=””/>    Specifies the width and height of the canvas object that should be created.
+```xml
+<canvasSize width=”” height=””/>    Specifies the width and height of the canvas object that should be created.
 
 <recordedCanvasSize x="" y=""/>   Specifies the size of the canvas during recording. Used to calculate the scale ratio for mouse movement during playback.
 State updates
@@ -288,6 +290,6 @@ Used for calling canvas functions from XML.
 <toDataURL/>
 
 <restore/>
-
+```
 
 
