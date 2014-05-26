@@ -42,8 +42,6 @@ operation=””/> Unspecified “reset”.
 
 <picture src=””/> Change screenshot.
 
-<zoom level=”” x=”” y””/> Zoom level percentage (as 0.000) and position on screen (top left, in pixels).
-
 <mouseclick x=”” y=”” /> Mouse position when the mouse is clicked. (Changes picture)
 ```
 
