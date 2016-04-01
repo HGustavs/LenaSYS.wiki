@@ -1,1 +1,1 @@
-Welcome to the LenaSYS_2014 wiki!
+Welcome to the LenaSYS wiki!
