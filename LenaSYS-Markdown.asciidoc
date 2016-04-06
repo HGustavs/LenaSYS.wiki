@@ -54,3 +54,9 @@ Code block
 ~~~
 var i = 0;
 ~~~
+
+Ellipsis
+Three dots ... or more becomes an ellipsis …
+
+Iframe
+(--URL,width,height--)
