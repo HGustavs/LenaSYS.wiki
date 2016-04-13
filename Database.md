@@ -44,6 +44,8 @@
 
 #### userAnswer
 
+#### duggaTries
+
 #### user_course
 
 #### variant
