@@ -25,7 +25,7 @@ Links
 Format: !!!url,text to show!!!
 !!!http://www.some.where.com,The text to be shown as a link!!!
 
-IMG with external url
+Image zoom rollover with external url - Image normally thumbnail, rollover indicates original image size
 |||url|||
 
 // External mp4 src
@@ -35,17 +35,13 @@ Animated GIFs
 Format: +++image.png,image.gif+++	
 +++showdoc.php?cid=[COURSE_ID]&fname=[FILENAME_PNG],showdoc.php?cid=[COURSE_ID]&fname=[FILNAME_ANIMATED_GIF]+++
 
-Importand Rows in code file in different window (only in Codeviewer)
+Important Rows in code file in different window (only in Codeviewer)
 Format: ===filename,start row,end row, text to show===
 ===javascript_source.js,4,10,A cool source code part!===
 
 Ordered lists
 1. This is item one
 2. This is item two
-
-Unordered lists
-- Item
-- Item
 
 Horizontal line
 ---
@@ -60,3 +56,10 @@ Three dots ... or more becomes an ellipsis …
 
 Iframe
 (--URL,width,height--)
+
+Unordered list - Nested bullet list with sub-bullets and subsub-bullets
+(***) indicates the start of the list
+* Asterisk with a space indicates a bullet
+- Dash with a space also indicates a bullet
+(/***) indicates the closure of the list
+If a sublist is wanted, just start a new list within the already existing list.
