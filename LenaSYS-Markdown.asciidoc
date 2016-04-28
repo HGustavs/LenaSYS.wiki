@@ -39,10 +39,6 @@ Important Rows in code file in different window (only in Codeviewer)
 Format: ===filename,start row,end row, text to show===
 ===javascript_source.js,4,10,A cool source code part!===
 
-Ordered lists
-1. This is item one
-2. This is item two
-
 Horizontal line
 ---
 
@@ -57,11 +53,18 @@ Three dots ... or more becomes an ellipsis …
 Iframe
 (--URL,width,height--)
 
-Unordered list - Nested bullet list with sub-bullets and subsub-bullets
+Unordered lists - Nested bullet list with sub-bullets and subsub-bullets
 (***) indicates the start of the list
 * Asterisk with a space indicates a bullet
 - Dash with a space also indicates a bullet
 (/***) indicates the closure of the list
+If a sublist is wanted, just start a new list within the already existing list.
+
+Ordered lists
+(###) indicates the start of the list
+1. This is item one
+2. This is item two
+(/###) indicates the closure of the list
 If a sublist is wanted, just start a new list within the already existing list.
 
 Quotation - Blockquote
