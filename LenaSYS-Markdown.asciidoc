@@ -69,3 +69,16 @@ If a sublist is wanted, just start a new list within the already existing list.
 
 Quotation - Blockquote
 ^ Text you want to quote. ^
+
+Smileys/Emoticons
+:D
+:)
+;)
+:(
+:’(
+:P eller :p
+:/
+:O eller :o
+<3
+(Y) eller (y)
+(N) eller (n)
