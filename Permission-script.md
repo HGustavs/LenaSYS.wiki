@@ -4,8 +4,9 @@ A Bash script for setting ACL:s on a directory so that it can be read and writte
   *Does not check for insufficient permissions in subdirectories, 
   *Does not work well with chroot
   *Inflexible rule for preventing running on /home 
-
-`#!/bin/bash
+> 
+```bash
+#!/bin/bash
 
 WEB_USER="www-data"
 # Get absolute path
@@ -40,4 +41,4 @@ setfacl -dRm u:$WEB_USER:rwx $DIR
 find $DIR -type f -exec setfacl -m u:$CURRENT_USER:rw {} + ;
 find $DIR -type d -exec setfacl -m u:$CURRENT_USER:rwx {} + ;
 setfacl -dRm u:$CURRENT_USER:rwx $DIR
-`
+```
