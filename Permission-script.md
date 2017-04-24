@@ -1,9 +1,9 @@
 A Bash script for setting ACL:s on a directory so that it can be read and written by the user running the web server. Script is for testing environments only, otherwise more restrictive and well thought out permissions should probably be used. Run script on directory containing LenaSYS directory to allow for easy updating of LenaSYS. Do not run on directory where www-data should not have write access such as your home.
 
 ### Problems
-  *Does not check for insufficient permissions in subdirectories, 
-  *Does not work well with chroot
-  *Inflexible rule for preventing running on /home 
+  * Does not check for insufficient permissions in subdirectories, 
+  * Does not work well with chroot
+  * Inflexible rule for preventing running on /home 
 > 
 ```bash
 #!/bin/bash
