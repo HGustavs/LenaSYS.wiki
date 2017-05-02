@@ -21,7 +21,7 @@ When installing mysql, write down your chosen root password.
 
 # Configuring apache
 
-The default configuration is fine for current LenaSYS requirements
+The default configuration is fine for current LenaSYS requirements, just make sure that php is enabled
 
 # Packages for Push notifications
 
@@ -30,3 +30,5 @@ Some extra packages are needed for push notifications, install them by checking 
 ```shell
 sudo apt-get install php7.0-mbstring php7.0-curl php7.0-gmp
 ```
+
+make sure the packages are enabled (use phpenmod )
