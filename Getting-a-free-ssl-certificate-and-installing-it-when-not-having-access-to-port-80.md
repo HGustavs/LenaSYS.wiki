@@ -18,7 +18,7 @@ privkey.pem
 
 # Installing the ssl certificate
 
-1. Have your classmate with glennglennson.se change the ip of the webblabb subdomain to the true webblabb server
+1. Change the dns record for webblabb.glennglennson.se to point to the school webblabb server ip address.
 2. Copy the files found above to a good place on the server, in this guide we assume /etc/webblabbssl/
 3. Create a new conf file in /etc/apache2/sites-available/ and fill it with this, replacing webblabb.glennglennson.se and /etc/webblabbssl/ with your configuration
 ```
