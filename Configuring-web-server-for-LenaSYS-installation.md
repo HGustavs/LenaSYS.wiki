@@ -23,6 +23,12 @@ When installing mysql, write down your chosen root password. Windows users may d
 
 The default configuration is fine for current LenaSYS requirements, just make sure that php is enabled.
 
+# Configuring PHP
+
+In your PHP installation folder, locate ini.php and make the following changes:
+* Change upload_max_filesize to 128M.
+* Uncomment, or add manually if not already commented, the lines that include the following drivers (dll-files): php_pdo.dll, php_pdo_mysql.dll, php_pdo_odbc.dll and php_pdo_sqlite.dll.
+
 # Packages for Push notifications
 
 Some extra packages are needed for push notifications, install them by checking your php version, and replacing the 7.0 in the command below with your php version.
