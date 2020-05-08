@@ -1,5 +1,7 @@
 ## Tables
 
+#### announcment
+
 #### box
 
 #### class
@@ -14,6 +16,10 @@
 
 #### fileLink
 
+#### groups
+
+#### highscore_quiz_time 
+
 #### improw
 
 #### impwordlist
@@ -21,6 +27,10 @@
 #### list
 
 #### listentries
+
+#### opponents
+
+#### options
 
 #### partresult
 
@@ -32,7 +42,11 @@
 
 #### sequence
 
+#### settings
+
 #### studentresultat
+
+#### studentresultcourse
 
 #### submission
 
@@ -40,13 +54,19 @@
 
 #### template
 
+#### timesheet
+
 #### user
 
 #### userAnswer
 
-#### duggaTries
-
 #### user_course
+
+#### user_group
+
+#### user_participant
+
+#### user_push_registration
 
 #### variant
 
