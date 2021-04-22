@@ -1,5 +1,3 @@
-# Canvas
- 
 ## Targeted OS
 This guide is written for ubuntu server v20
 
