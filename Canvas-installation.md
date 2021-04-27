@@ -1,3 +1,5 @@
+# Canvas
+ 
 ## Targeted OS
 This guide is written for ubuntu server v20
 
@@ -14,22 +16,24 @@ $USER seems not to work correctly on Ubuntu v20, The idea behind $USER is that t
 sudo apt-get install software-properties-common
 sudo apt-add-repository ppa:brightbox/ruby-ng
 sudo apt-get update
-sudo apt-get install ruby2.6 ruby2.6-dev postgresql zlib1g-dev libxml2-dev libsqlite3-dev ibpq-dev libxmlsec1-dev curl build-essential
-
+sudo apt-get install ruby2.6 ruby2.6-dev postgresql zlib1g-dev libxml2-dev libsqlite3-dev libpq-dev libxmlsec1-dev curl build-essential
+</pre>
+<pre>
 curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
 sudo apt-get install -y nodejs 
 sudo npm install -g npm@latest
-
+</pre>
+<pre>
 curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
 sudo echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
-
 sudo apt update
 sudo apt install yarn
 sudo yarn set version 1.19.1
-
+</pre>
+<pre>
 sudo -u postgres createuser <b>$USER</b>
 sudo -u postgres psql -c "alter user <b>$USER</b> with superuser" postgres
-sudo gem install bundler -v 2.2.15
+sudo gem install bundler -v 2.2.11
 </pre>
 
 # Setup Canvas
@@ -49,8 +53,9 @@ sudo apt-get install git
 ### Commands 
 <pre>
 cd <b>/var/www/project-g1.webug.his.se/public_html</b>
-sudo git clone https://github.com/instructure/canvas-lms.git canvas
-sudo git checkout stable
+git clone https://github.com/instructure/canvas-lms.git canvas
+cd canvas/
+git checkout stable
 </pre>
 
 ## Create a virtual host for canvas
@@ -65,10 +70,12 @@ sudo nano <b>canvas.webug.his.se.conf</b>
 
 ### Change
 <pre>
-serverName <b>canvas.webug.his.se</b>
 DocumentRoot <b>/var/www/project-g1.webug.his.se/public_html/canvas/</b>
 </pre>
-
+### Add
+<pre>
+serverName <b>canvas.webug.his.se</b>
+</pre>
 ## Restart Apache2
 For the changes to be implemented so does apache need to be restarted.
 ### Commands
@@ -87,9 +94,9 @@ Sadly however so is it possible that when installing canvas that the files do no
 ## Commands
 <pre>
 cd <b>/var/www/project-g1.webug.his.se/public_html/canvas</b>
-sudo bundle install --without pulsar
-sudo yarn install --pure-lockfile
-sudo yarn install --pure-lockfile
+bundle install --without pulsar
+yarn install --pure-lockfile
+yarn install --pure-lockfile
 </pre>
 
 
@@ -102,7 +109,7 @@ Here we will set up the database that is used by canvas and do some basic testin
 <pre>
 for config in amazon_s3 delayed_jobs domain file_store outgoing_mail security external_migration
 do 
-sudo cp -v config/$config.yml.example config/$config.yml
+cp -v config/$config.yml.example config/$config.yml
 done
 </pre>
 
@@ -110,7 +117,7 @@ done
 
 #### Commands
 <pre>
-sudo bundle exec rails canvas:compile_assets
+bundle exec rails canvas:compile_assets
 </pre>
 
 ### Database configuration
@@ -118,23 +125,21 @@ Inorder to use the postgres database so are accounts needed. There may also be a
 
 #### Commands
 <pre>
-sudo cp config/database.yml.example config/database.yml
-sudo -u postgres createuser <b>$USER</b>
-sudo -u postgres psql -c "alter user  <b>$USER</b> with superuser" postgres
-sudo createdb canvas_development
+cp config/database.yml.example config/database.ymlpostgres
+createdb canvas_development
 </pre>
 
 ### Installing database
 Now it's time to install the database and setup the adminimistor account that will be your main account when handeling Canvas.
 #### Commands
 <pre>
-sudo bundle exec rails db:initial_setup
+bundle exec rails db:initial_setup
 </pre>
-#### During this setup it will ask you for ...
-Databasename:\
+#### During this setup it will ask you for...
 E-mail:\
-Password: 
-
+Password: \
+Databasename:\
+Share data with us:
 
 ### Test Data
 Canvas have sadly not updated their scripts for test data to meet the latest versions of postgres. This has caused commands that they use to longer function properly since they rely on permissions that are no longer available. It’s possible to bypass this by temporarily removing database protection by setting the connection to trust on all. Then after installation is done revert them back to their original values. 
@@ -185,7 +190,8 @@ screen -S canvas
 </pre>
 
 <pre>
-sudo bundle exec rails server
+cd <b>/var/www/project-g1.webug.his.se/public_html/canvas</b>
+bundle exec rails server
 </pre>
 
 Exit screen by pressing ctrl + a then ctrl + d
@@ -196,6 +202,7 @@ screen -S canvas
 </pre>
 
 <pre>
+cd <b>/var/www/project-g1.webug.his.se/public_html/canvas</b>
 bundle exec rails server --binding=<b>MYIPADRESS</b>
 </pre>
 
