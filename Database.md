@@ -14,78 +14,116 @@ When adding or editing testdata go to `/install/SQL/testdata.sql` and keep in mi
 
 ## Tables
 
-#### announcment
+### announcment
+An entry in the announcement table is created when a teacher creates an announcement. There will be one entry in the table for each student that gets the announcement.
 
-#### box
+### box
+"Dugga" entries in the "Webbprogrammering" course. 2 entries per dugga, 1 txt entry and one other for the dugga type (html, php or js file). (NOT IMPLEMENTED YET, NOT FUNCTIONAL.) 
 
-#### class
+### class
+The class table stores all the programs that are available in the school and is stored alongside a responsible teacher for that class.
 
-#### codeexample
+### codeexample
+Code Example contains a list of the code examples for a version of a course in the database. Version of sections and examples corresponds roughly to year or semester that the course was given.
 
-#### course
+### course
+In this table every course that is available is stored, however there are some courses that has visibility '0' and those courses are only visible for the teachers. The course table contains the most essential information relating to study courses in the database.
 
-#### course_req
+### course_req
+This table represents a many-to-many relation between courses, to illustrate pre-requirements for courses.
 
-#### eventlog
+### eventlog
+When a user tries to log in and fails to enter the correct password an entry is created in the eventlog table.
 
-#### fileLink
+### fileLink
+An entry in this table allow file locations to be related to specific courses. For example, if an instructor wants to give students a link to a file that they should be able to download from the course page.
 
-#### groups
+### groups
+All groups that exists are stored in this table. Students needing to team up on a cooperative dugga are assigned to a group (This is done in the user_group table).
 
-#### highscore_quiz_time 
+### highscore_quiz_time 
+This is a view that pulls the top 10 fastest quiz finishing students and lists them.
 
-#### improw
+### improw
+improw contains a list of the important rows for a certain example (NOT IMPLEMENT YET, NOT FUNCTIONAL BECAUSE IT USES THE box TABLE).
 
-#### impwordlist
+### impwordlist
+impwordlist contains a list of important words for a certain code example (NOT IMPLEMENT YET, NOT FUNCTIONAL BECAUSE IT USES THE box TABLE).
 
-#### list
+### list
+This table is not used.
 
-#### listentries
+### listentries
+The listentries table contains the list of dugga's, headers, etc. in a course. Everything that is listed in a dugga is stored in this table. 
 
-#### opponents
+### opponents
+Opponents table used to save opponents for seminars.
 
-#### options
+### options
+This table is not used.
 
-#### partresult
+### partresult
+This table is not used right now. However, it stores results from a part of a course. Might need a rework.
 
-#### playereditor_playbacks
+### playereditor_playbacks
+This table is not used.
 
-#### programcourse
+### programcourse
+This table represents a many-to-many relation between class and course tables.
 
-#### quiz
+### quiz
+The quiz table contains everything related to a dugga, and connects the dugga to a specific .js template file. It does not save answers, it only loads the dugga how it is supposed to look like.
 
-#### sequence
+### sequence
+This table is not used.
 
-#### settings
+### settings
+The settings table is used for setting the MOTD in courseed.php. This MOTD is currently hidden but can still be set.
 
-#### studentresultat
+### studentresultat
+This table is not used.
 
-#### studentresultcourse
+### studentresultcourse
+A view that selects elements from the partresult and subparts tables.
 
-#### submission
+### submission
+The table that stores the link to the uploaded file that a student submits on a dugga where you upload a file.
 
-#### subparts
+### subparts
+Not in use at the moment. However, it stores the different subparts of each course.
 
-#### template
+### template
+This table is not used, there is no way to insert and all the entries in the table are files that do no exist.
 
-#### timesheet
+### timesheet
+Used for timesheet duggas.
 
-#### user
+### user
+Stores all the users that exists in the system.
 
-#### userAnswer
+### userAnswer
+Stores all the duggas that has been saved in the system. That is, the answers that a student has entered is stored here.
 
-#### user_course
+### user_course
+This table represents a many-to-many relation between users and courses. That is, a tuple in this table joins a user with a course.
 
-#### user_group
+### user_group
+Represents a many-to-many relation between users and groups.
 
-#### user_participant
+### user_participant
+This table is not used.
 
-#### user_push_registration
+### user_push_registration
+Stores all users that have signed up for push notifications.
 
-#### variant
+### variant
+An entry in the variant table is used to add questions to quiz tests.
 
-#### vers
+### vers
+Stores the different versions of a course for different years.
 
-#### word
+### word
+Stores all the keywords that are used in a specific language.
 
-#### wordlist
+### wordlist
+Used to categorize the words from the word table into different languages.
