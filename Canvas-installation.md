@@ -198,7 +198,7 @@ Exit screen by pressing ctrl + a then ctrl + d
 
 ### Remote instance
 <pre>
-screen -S canvas
+screen -S <b>canvas</b>
 </pre>
 
 <pre>
@@ -220,5 +220,10 @@ screen -list
 
 ### Return to specific screen **XXXX**
 <pre>
-screen -r canvas
+screen -r <b>canvas</b>
+</pre>
+
+### Close specific screen **XXXX**
+<pre>
+screen -X -S <b>canvas</b> quit
 </pre>
