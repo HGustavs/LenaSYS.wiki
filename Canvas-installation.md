@@ -20,7 +20,8 @@ sudo apt-get install ruby2.6 ruby2.6-dev postgresql zlib1g-dev libxml2-dev libsq
 </pre>
 <pre>
 curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -
-sudo apt-get install -y nodejs 
+sudo apt-get install -y nodejs
+sudo apt-get install npm 
 sudo npm install -g npm@latest
 </pre>
 <pre>
@@ -125,7 +126,8 @@ Inorder to use the postgres database so are accounts needed. There may also be a
 
 #### Commands
 <pre>
-cp config/database.yml.example config/database.ymlpostgres
+cp config/database.yml.example config/database.yml
+postgres
 createdb canvas_development
 </pre>
 
@@ -141,11 +143,15 @@ Password: \
 Databasename:\
 Share data with us:
 
+Note that if there's a node version error with the `--pure-lockfile` command. Run `sudo curl -sL https://deb.nodesource.com/setup_14.x | sudo -E bash -`
+
 ### Test Data
 Canvas have sadly not updated their scripts for test data to meet the latest versions of postgres. This has caused commands that they use to longer function properly since they rely on permissions that are no longer available. It’s possible to bypass this by temporarily removing database protection by setting the connection to trust on all. Then after installation is done revert them back to their original values. 
 
 ### Temporary remove protection
 The file that needs to be changed is pg_hba.conf . This file may be located in different places depending on where the database is installed. So the easiest way to find where it lay is by searching for it. After it’s found, access it by sudo nano and temporarily change md5 and peer to trust thereafter revert it back once the installation is done. 
+
+`service postgresql restart` for the changes to take effect.
 
 #### Commands
 <pre>
