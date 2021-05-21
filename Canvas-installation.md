@@ -114,6 +114,8 @@ cp -v config/$config.yml.example config/$config.yml
 done
 </pre>
 
+Note: Bash scripts are written one line at a time.
+
 ### Unpacking database
 
 #### Commands
