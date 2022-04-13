@@ -29,4 +29,6 @@ of which folder in the repository 'save' on the server to load.
     - Choosing permission does nothing to permissions.
     - 'Upload Canvas' and 'Example canvas' options does not seem to do anything.
 
+# diagram_IOHandler.js
+
 
