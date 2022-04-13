@@ -10,9 +10,6 @@ test
 test
 
 # Diagram.js
-
-# Diagram.php
-
 ## removeNodes()
 
-# 
+# Diagram.php
