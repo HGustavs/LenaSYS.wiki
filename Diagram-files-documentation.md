@@ -24,9 +24,9 @@ The folders and subfolders gets put in a mainfolder called "Save"
 Requesting a diagram folder will send a request to diagram.php 
 of which folder in the repository 'save' on the server to load.
 
-* notes:
-    -Diagram files does not save or load on the subfolder.
-    -Choosing permission does nothing to permissions.
-    -'Upload Canvas' and 'Example canvas' options does not seem to do anything.
+## notes:
+    - Diagram files does not save or load on the subfolder.
+    - Choosing permission does nothing to permissions.
+    - 'Upload Canvas' and 'Example canvas' options does not seem to do anything.
 
 
