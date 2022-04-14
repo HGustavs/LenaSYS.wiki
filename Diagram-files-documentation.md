@@ -9,6 +9,7 @@ Documentation of files involving or relating to the Diagram program.
 test  
 test
 
+# diagram_IOHandler suit
 ## Diagram.js
 
 ## Diagram.php
