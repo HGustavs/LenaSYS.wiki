@@ -31,4 +31,4 @@ of which folder in the repository 'save' on the server to load.
 
 # diagram_IOHandler.js
 
-
+Handles the Save, Download and export functinality of the graph created in Diagram Dugga
