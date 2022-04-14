@@ -9,11 +9,12 @@ Documentation of files involving or relating to the Diagram program.
 test  
 test
 
-# diagram_IOHandler suit
+# Diagram suit
 ## Diagram.js
 
 ## Diagram.php
 
+# diagram_IOHandler suit
 ### diagram_IOHandler.php
 UI for creating and finding, folders to save diagrams in.
 The folders only go 2 layers deep.
