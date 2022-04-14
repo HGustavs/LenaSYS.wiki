@@ -1,6 +1,6 @@
 # How to add users to LenaSYS.
 
-As of now, users can only be added to LenaSYS through the database testdata.sql that is located in the intall folder, and then inside the SQL folder. Look at the image below for reference:
+As of now, users can only be added to LenaSYS through the database testdata.sql that is located in the install folder, and then inside the SQL folder. Look at the image below for reference:
 
 <img width="161" alt="Guide_User1" src="https://user-images.githubusercontent.com/81630271/163356181-6e27ea3d-ce08-4c4c-bc75-6d6cb120ea8a.png">
 
