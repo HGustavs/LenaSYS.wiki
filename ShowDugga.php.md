@@ -1,1 +1,0 @@
-Generates the HTML page for duggas.
