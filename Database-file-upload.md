@@ -37,11 +37,11 @@ If a _version specific_ course is added, a sub-folder will be created in the cou
 ![image](https://user-images.githubusercontent.com/81613484/164007420-bbd9ac4b-8924-4862-ac8b-9f1f4154b6f2.png)
 > Image 7: Demonstrates through the file path that a new course folder and a version specific folder has been created. 
 
-## Fetching files
+## 4. Fetching files
 When fetching files, a relative local path would be enough, but a SQL query to the database should be made to check permission in terms of course ID and if it is version specific or if it exists at all.
 
 
-## Deleting files
+## 5. Deleting files
 Deleting files from the fileed.php site works as intended in the database resulting in entries removed from the filelink table. However, it does not delete them from the local machines since JavaScript does not allow it because of security reasons. It should therefor be considred to move these files to a different location to prevent filling up the folder with unwanted older files.
 
 
