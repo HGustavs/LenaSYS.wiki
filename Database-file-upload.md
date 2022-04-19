@@ -9,7 +9,7 @@ The uploading of files is managed through fileed.php wherein three uploading opt
 The database contains a table named _filelink_ which holds all relevant meta-data for the file such as which course it is associated with through courseeed.php, which type of file it is (global, course local or version specific) and the size of the file. It should be noted that none of the file content is held within the database, the database is used to match the filename and check access to local files. 
 
 ![image](https://user-images.githubusercontent.com/81613484/164000659-1fd5b8bd-88b9-47ab-aac1-b9d920b34113.png)
-> Image 2: Shows the table filelink which holds all relevant meta-data associated with the file.
+> Image 2: Displays the table filelink which holds all relevant meta-data associated with the file.
 
 
 ## 3. Saved files
@@ -32,7 +32,7 @@ The current local machine contains files from courses _1_, _2 _and _global_, as 
 If a _version specific_ course is added, a sub-folder will be created in the course folder, fetched from the coursekeys table.
 
 ![image](https://user-images.githubusercontent.com/81613484/164007286-07bfd42e-f068-4e1d-9fbe-2a12cddfde69.png)
-> Image 6: Shows the coursekey table.
+> Image 6: Showcases the coursekey table.
 
 ![image](https://user-images.githubusercontent.com/81613484/164007420-bbd9ac4b-8924-4862-ac8b-9f1f4154b6f2.png)
 > Image 7: Demonstrates through the file path that a new course folder and a version specific folder has been created. 
@@ -42,7 +42,7 @@ When fetching files, a relative local path would be enough, but a SQL query to t
 
 
 ## 5. Deleting files
-Deleting files from the fileed.php site works as intended in the database resulting in entries removed from the filelink table. However, it does not delete them from the local machines since JavaScript does not allow it because of security reasons. It should therefor be considred to move these files to a different location to prevent filling up the folder with unwanted older files.
+Deleting files from the fileed.php site works as intended in the database resulting in entries removed from the filelink table. However, it does not delete them from the local machines since JavaScript does not allow it because of security reasons. It should therefor be considered to move these files to a different location to prevent filling up the folder with unwanted older files.
 
 
 ***
