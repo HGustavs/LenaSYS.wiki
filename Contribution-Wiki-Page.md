@@ -44,20 +44,5 @@ This function renders the individual cells in the Contribution table. It is call
 ### function getHolidays(date) 
 This function returns a static list containing all holidays of the year from 2022 to 2025. It also has some holidays in 2019 purely for testing purposes. These should be kept for as long as the year in BGHdata_2021_05 is not altered. You need to manually edit the code to update the list after 2025 otherwise there will not be any more holidays. 
 
-### function getMidsummer(date)
-Parameter current date. return value the date of midsummer this year. Currently not used (as of 2022-04-19).
-
-### function getAscensionDay(easterDate)
-Parameter date of Easter this year. return value the date of ascension day this year. Currently not used (as of 2022-04-19).
-
-### function getEasterMonday(easterDate)
-Parameter date of Easter this year. return value the date of Easter Monday this year. Currently not used (as of 2022-04-19).
-
-### function getGoodFriday(easterDate)
-Parameter date of Easter this year. return value the date of good Friday this year. Currently not used (as of 2022-04-19).
-
-### function getEaster(date)
-Parameter the current date. return value the date of good Easter this year. Currently not used (as of 2022-04-19).
-
 
 
