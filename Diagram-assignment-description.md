@@ -1,5 +1,5 @@
 # Assignment description left
-The description will stay to the left of the diagram. Where the width of the description is fixed on the number of pixels and the diagram has widths of 100% but the `display `is of the `flex `type.
+The description will stay to the left of the diagram. Where the width of the description is fixed on the number of pixels and the diagram has widths of 100% but the `display `is of the `flex `type. diagram_dugga.html in templates
 # Toggle hide and show
 To be able to minimize and make the width larger, we use the toogle method where the width of the description changes depending on the click you make on the button between the diagram and the description.
 code and the result is shown further down in Figures 1 and 2 and 3
