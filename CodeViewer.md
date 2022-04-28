@@ -58,7 +58,7 @@ Text code box inside description text
 
 <br><br>
 # Mock-up for CodeViewer in dark mode. 
-<img width="720" alt="correct" src="https://user-images.githubusercontent.com/81618770/165704031-9d8d2bcf-fa22-4114-b2c3-2a23933601fb.png"> Reference issue #11449. 
+<img width="720" alt="correct" src="https://user-images.githubusercontent.com/81618770/165704031-9d8d2bcf-fa22-4114-b2c3-2a23933601fb.png"> <br> Reference issue: https://github.com/HGustavs/LenaSYS/issues/11449. 
 
 We want to use Material Design because it´s a design system that can give us the combined principles of good design with technical and scientific innovation. It can be said that it is a set of guidelines for how we interact with our devices or products, in this case Lenayss CodeViewer. Material Design focuses on the design rather than technology. 
 
