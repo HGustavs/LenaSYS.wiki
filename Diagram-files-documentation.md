@@ -10,9 +10,15 @@ test
 test
 
 # Diagram suit
-## Diagram.js
+## diagram.php
+Responsible for creating the user interface for the diagram in Diagram Dugga.
+The interface consists of a toolbar situated on the left side of the diagram with a range of clickable tools/buttons. The buttons all have unique icons and tooltip decriptions, and when pressed the buttons will call specific functions located in **diagram.js** that influence the diagram in some way. 
+This file is also in charge of creating a container where the elements get added to and drawn out on the screen. The elements are initialized in **diagram.js**.
+There is also a options panel on the right side of the screen that similarly to the tollbar have buttons that are clickable.
 
-## Diagram.php
+## diagram.js
+This file mainly manages user inputs as well as initializing different properties in the diagram in Diagram Dugga. The user inputs range from keyboard shortcuts for the toolbar buttons and actions on the diaram canvas involving the mouse. Mouse actions such as clicking an element, clicking and draging an element, etc.
+
 
 # diagram_IOHandler suit
 ### diagram_IOHandler.php
