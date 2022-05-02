@@ -10,6 +10,12 @@
 || Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
 || Logged in<br>Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|
 || Important words (hover)| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
+| Text colors||||
+|| Titles and numbers<br>Important words<br>Buttons| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
+|| Comments| ![645E7D](https://user-images.githubusercontent.com/81631818/166251602-93e9a846-725d-43b3-a418-3267a0b91228.png) | #645E7D|
+|| Data type (Var, Int, etc) | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #B550C7|
+|| Keywords | ![5072C7](https://user-images.githubusercontent.com/81631818/166252030-d756b715-dbe4-46a3-aba7-b954347c026c.png) | #5072C7|
+
 
 # Color Scheme
 
