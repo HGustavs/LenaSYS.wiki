@@ -15,6 +15,9 @@
 || Comments| ![645E7D](https://user-images.githubusercontent.com/81631818/166251602-93e9a846-725d-43b3-a418-3267a0b91228.png) | #645E7D|
 || Data type (Var, Int, etc) | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #B550C7|
 || Keywords | ![5072C7](https://user-images.githubusercontent.com/81631818/166252030-d756b715-dbe4-46a3-aba7-b954347c026c.png) | #5072C7|
+|| Regular text | ![000000](https://user-images.githubusercontent.com/81631818/166252195-3eacc64e-453b-4c81-9609-7ea89c3ccd06.png) | #000000|
+| Border color||||
+|| Important words | ![FF4444](https://user-images.githubusercontent.com/81631818/166252332-d72524b8-fcc3-40d5-98f4-16a985590c8e.png) | #FF4444|
 
 
 # Color Scheme
