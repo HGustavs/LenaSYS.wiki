@@ -1,4 +1,4 @@
-## Color scheme to copy - test of format
+# Color Scheme - light mode
 | Category | Used for | Color | hex |
 | ---------------- | ---------------- | ---------------- | -----|
 | Background colors||||
@@ -22,9 +22,6 @@
 || PNG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
 
 
-# Color Scheme
-
-![](https://raw.githubusercontent.com/HGustavs/LenaSYS/d688983a1459cbece6fe321a0c5dea0c2ba14247/Wiki/CodeViewer/Color%20scheme%20HEX.jpg)
 
 
 
