@@ -1,3 +1,25 @@
+# Description
+
+The URL shortener, SH (Shorthand) is used to create shorter URL links for specific courses and assignments by using string identifiers that uniquely match with the course or assignment name. The shortened URL becomes more readable if the string identifier is chosen wisely, instead of long URLs for courses and assignments where too much information is detailed, shorter and more compact links can be used instead.
+
+Course link example: https://project.webug.his.se/DuggaSys/sectioned.php?courseid=1894&coursevers=52432&embed
+
+SH course link example: https://project.webug.his.se/sh/?c=demo
+
+Assignment link example: http://project.webug.his.se/DuggaSys/showDugga.php?courseid=1894&cid=1894&coursevers=52432&did=13&moment=3002&embed
+
+SH assignment link example: https://project.webug.his.se/sh?c=demo&a=3d
+
+SH links use the URL parameters to determine if an SH link should represent a course or assignment. The keys “c” and “a” are used  to represent the string identifiers. When a SH URL is opened and only the key _“c”_ has a value, then the URL represents a **course**. If The SH URL has values for both the keys _“c”_ and _“a”_, then it is considered an **assignment** URL.
+
+Different methods are executed depending on whether the link represents a course or an assignment, the methods **GetCourse** and **CourseAndAssignment** are used, respectively. The difference between the two methods is the number of parameters, SQL queries, returned data from queries and the returned URL.
+
+The SH methods firstly look in a SQL table containing SH identifiers that are currently used. If the input parameters match with an entry in the table and course/assignment data matches, then the method will return the identified URL. If the parameters do not resemble the course/assignment name, the course/assignment data does not match with the SH entry or no SH identifier is found in the SQL table, then it will search the database containing course/assignment data for a new unique course/assignment to be linked with. If there is no matching course/assignment data or more than one resulted query, the method will return an error URL, and delete the SQL entry if there is a related SQL entry in the SH register.
+A course/assignment can only be linked to a maximum of one SH URL, If another SH URL is attempted to be registered it will result in an error URL.
+
+## Diagram of SH Methods
+![SH Diagram drawio](https://user-images.githubusercontent.com/102609651/166217537-37630973-9a1e-43c3-9a2d-ce9adb67f149.png)
+
 # Testing Instructions
 
 http://project-g2.webug.his.se/install/install.php before testing to reset SQL table for SH URLs. If one of the testing steps is executed wrong then the whole testing procedure for either Course Testing or Assignment Testing, needs to be restarted from the beginning by reinstalling the database with http://project-g2.webug.his.se/install/install.php. FOLLOW EACH STEP CAREFULLY!
