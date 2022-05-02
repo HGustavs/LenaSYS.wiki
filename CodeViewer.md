@@ -6,8 +6,10 @@
 || Highlighted number rows | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #9569BD   |
 || Highlighted code | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #ECE4F3 |
 || Regular code | ![F2F2F2](https://user-images.githubusercontent.com/81631818/166249688-b428a1cc-0216-4eb2-9a92-c44c20d8bcf9.png) | #F2F2F2 |
-|| Box header | ![5A5757](https://user-images.githubusercontent.com/81631818/166250042-3957e178-6b71-46c7-b6a6-797ee92e6eb0.png) | #5A5757|
-
+|| Box header | ![5A5757](https://user-images.githubusercontent.com/81631818/166250042-3957e178-6b71-46c7-b6a6-797ee92e6eb0.png) | #5A5757 |
+|| Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
+|| Logged in<br>Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|
+|| Important words (hover)| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
 
 # Color Scheme
 
