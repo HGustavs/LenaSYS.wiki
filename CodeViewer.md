@@ -1,12 +1,31 @@
+## Color scheme to copy - test of format
+| Category | Used for | Color | hex |
+| ---------------- | ---------------- | ---------------- | -----|
+| Background colors||||
+|| Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png)    | #614875   | 
+|| Highlighted number rows   | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png)    | #9569BD   |
+|| Other content    | More content    | #ECE4F3   |
+|| Other content    | More content    | #F2F2F2   |
+|| Other content    | More content    | #5A5757   |
+|| Other content    | More content    | #C75050   |
+|| Other content    | More content    | #50A750   |
+|| Other content    | More content    | #FFFFFF   |
+| Text colors||||
+|| Other content    | More content    | #645E7D   |
+|| Other content    | More content    | #B550C7   |
+|| Other content    | More content    | #5072C7   |
+|| Other content    | More content    | #000000   |
+| Border color||||
+|| Other content    | More content    | #FF4444   |
+| Icon color||||
+|| Other content    | More content    | #FFFFFF   |
+
+
 # Color Scheme
 
 ![](https://raw.githubusercontent.com/HGustavs/LenaSYS/d688983a1459cbece6fe321a0c5dea0c2ba14247/Wiki/CodeViewer/Color%20scheme%20HEX.jpg)
 
-## Color scheme to copy - test of format
-| Category | Used for | Color | hex |
-| ---------------- | ---------------- | ---------------- | -----:|
-| Background colors||||
-|  | <ul><li>Top header</li><li>Number rows</li><li>Important words</li></ul>     | ![image](https://user-images.githubusercontent.com/81631818/166225056-72a5e676-0211-44eb-b7a7-2c0df5bedc37.png)    | #614875   | 
+
 
 # Color Scheme - dark mode
 ### Lena SYS start - dark mode
