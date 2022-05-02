@@ -18,6 +18,8 @@
 || Regular text | ![000000](https://user-images.githubusercontent.com/81631818/166252195-3eacc64e-453b-4c81-9609-7ea89c3ccd06.png) | #000000|
 | Border color||||
 || Important words | ![FF4444](https://user-images.githubusercontent.com/81631818/166252332-d72524b8-fcc3-40d5-98f4-16a985590c8e.png) | #FF4444|
+| Icon color||||
+|| PNG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
 
 
 # Color Scheme
