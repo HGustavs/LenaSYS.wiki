@@ -2,6 +2,12 @@
 
 ![](https://raw.githubusercontent.com/HGustavs/LenaSYS/d688983a1459cbece6fe321a0c5dea0c2ba14247/Wiki/CodeViewer/Color%20scheme%20HEX.jpg)
 
+## Color scheme to copy - test of format
+| Category | Used for | Color | hex |
+| ---------------- | ---------------- | ---------------- | -----:|
+| Background colors||||
+|  | <ul><li>Top header</li><li>Number rows</li><li>Important words</li></ul>     | ![image](https://user-images.githubusercontent.com/81631818/166225056-72a5e676-0211-44eb-b7a7-2c0df5bedc37.png)    | #614875   | 
+
 # Color Scheme - dark mode
 ### Lena SYS start - dark mode
 No difference between light or dark mode
