@@ -1,4 +1,4 @@
-# Color Scheme - light modeccc
+# Color Scheme - light mode
 | Category | Used for | Color | hex | Example | Example | Example
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
 | Background colors||||
@@ -23,8 +23,8 @@
 
 
 # Color Scheme - Dark mode
-| Category | Used for | Color | Hex | Screenshot
-| ---------------- | ---------------- | ---------------- | ----------------| ----------------|
+| Category | Used for | Color | Hex | Example | Example | Example
+| ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
 | Border colors||||
 || Top navigation bar <br> Row number | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #5d4a72 | ![image](https://user-images.githubusercontent.com/81631818/166646598-d045f5f1-7433-4bbe-87f0-94e455fd99f8.png) 
 || Codeview navigation bar | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #464646   |
