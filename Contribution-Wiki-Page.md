@@ -5,6 +5,12 @@ These two files are intended to be used by writing the web address http://localh
 ## Contents of contribution.php
 Very simple html database storage. Very short.
 
+## Contents of contributionservice.php
+This file does a series of PDO sql querries toward the contibution data base file (BGHdata_2021_05) that contribution.js uses to display information. These queries data are stored in arrays that are then stored in a array called $array. $array is then accessed by contribution.js as a variable called data. The queries in contributionservice are the primary load time drain in the contribution page. 
+
+### 'count'
+the count array stores one array for every day of the course. Each of these daily arrays contains four numbers. The number of loc's comment's commit's and event's that have been made on the day in question by the user in question. In order to get this information we make three queries. Each searching for entries in their relevant databases between their date ranges and with the correct user. These queries then have for each loops. These loops sort trough the rows retrieved by the queries. Every iteration of a foreach adds +1 to a container in a array. The container in question will be the date of that day. The a while loop inserts the values in the arrays created by the foureach loops into a new compined array called count.
+
 ## Contents of contribution.js
 Uses lots and lots of "str += PHPCode" to meticulously write the php declarations for every graph and chart. 
 
