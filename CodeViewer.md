@@ -3,7 +3,7 @@
 | ---------------- | ---------------- | ---------------- | -----| -----|
 | Background colors||||
 || Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | 
-![image](https://user-images.githubusercontent.com/81631818/166646314-30007e61-a26a-449a-958c-194d70f2ad17.png) |
+![image](https://user-images.githubusercontent.com/81631818/166646314-30007e61-a26a-449a-958c-194d70f2ad17.png)
 || Highlighted number rows | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #9569BD   |
 || Highlighted code | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #ECE4F3 |
 || Regular code | ![F2F2F2](https://user-images.githubusercontent.com/81631818/166249688-b428a1cc-0216-4eb2-9a92-c44c20d8bcf9.png) | #F2F2F2 |
