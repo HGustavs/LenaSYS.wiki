@@ -27,24 +27,24 @@
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
 | Border colors||||
 || Top navigation bar <br> Row number | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #5d4a72 | ![image](https://user-images.githubusercontent.com/81631818/166646598-d045f5f1-7433-4bbe-87f0-94e455fd99f8.png) | BILD | BILD
-|| Codeview navigation bar | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #464646   | | BILD | BILD | BILD
+|| Codeview navigation bar | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #464646   | BILD | BILD | BILD
 | Background colors ||||
-|| Description <br> Code <br> Preview   | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #121212 |
-|| Background for example in description  | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #1e1e1e |
-|| Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
-|| Logged in<br>Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|
-|| Select words in code | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #5b789c|
+|| Description <br> Code <br> Preview   | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #121212 | BILD | BILD | BILD
+|| Background for example in description  | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #1e1e1e | BILD | BILD | BILD
+|| Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 | BILD | BILD | BILD
+|| Logged in<br>Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750| BILD | BILD | BILD
+|| Select words in code | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #5b789c| BILD | BILD | BILD
 | Text colors||||
-|| Text in description (with 87% opacity) | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
-|| Text in navigation bar | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
+|| Text in description (with 87% opacity) | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF| BILD | BILD | BILD
+|| Text in navigation bar | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF| BILD | BILD | BILD
 | Tag colors||||
-|| HTML| ![645E7D](https://user-images.githubusercontent.com/81631818/166251602-93e9a846-725d-43b3-a418-3267a0b91228.png) | #645E7D|
-|| Head | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #90caf9|
-|| Style | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #90caf9|
-|| Body | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #vet inte|
-|| Script | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #vet inte|
+|| HTML| ![645E7D](https://user-images.githubusercontent.com/81631818/166251602-93e9a846-725d-43b3-a418-3267a0b91228.png) | #645E7D| BILD | BILD | BILD
+|| Head | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #90caf9| BILD | BILD | BILD
+|| Style | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #90caf9| BILD | BILD | BILD
+|| Body | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #vet inte| BILD | BILD | BILD
+|| Script | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #vet inte| BILD | BILD | BILD
 | Icon color||||
-|| PNG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
+|| PNG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF| BILD | BILD | BILD
 
 **************************
 # Color Scheme - dark mode
