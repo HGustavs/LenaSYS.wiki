@@ -1,5 +1,5 @@
 # Color Scheme - light mode
-| Category | Used for | Color | hex | Exmaples
+| Category | Used for | Color | hex | Example
 | ---------------- | ---------------- | ---------------- | -----| -----|
 | Background colors||||
 || Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | 
