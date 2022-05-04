@@ -1,6 +1,6 @@
 # Color Scheme - light mode
-| Category | Used for | Color | hex |
-| ---------------- | ---------------- | ---------------- | -----|
+| Category | Used for | Color | hex | Exmaples
+| ---------------- | ---------------- | ---------------- | -----| -----|
 | Background colors||||
 || Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | 
 || Highlighted number rows | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #9569BD   |
