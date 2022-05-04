@@ -2,9 +2,9 @@
 | Category | Used for | Color | hex | Example
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------|
 | Background colors||||
-|| Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | ![image](https://user-images.githubusercontent.com/81631818/166646598-d045f5f1-7433-4bbe-87f0-94e455fd99f8.png)
+|| Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | ![image](https://user-images.githubusercontent.com/81631818/166695952-064bbad0-eb1f-4110-b5c2-7547459a508d.png) ![image](https://user-images.githubusercontent.com/81631818/166696157-a88612b0-a782-4bd1-81be-3ad160af4353.png)
 || Highlighted number rows | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #9569BD   |
-|| Highlighted code | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #ECE4F3 |
+|| Highlighted code | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #ECE4F3 | 
 || Regular code | ![F2F2F2](https://user-images.githubusercontent.com/81631818/166249688-b428a1cc-0216-4eb2-9a92-c44c20d8bcf9.png) | #F2F2F2 |
 || Box header | ![5A5757](https://user-images.githubusercontent.com/81631818/166250042-3957e178-6b71-46c7-b6a6-797ee92e6eb0.png) | #5A5757 |
 || Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
