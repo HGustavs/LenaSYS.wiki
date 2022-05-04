@@ -1,4 +1,4 @@
-# Color Scheme - light mode
+# Color Scheme - light modeccc
 | Category | Used for | Color | hex | Example | Example | Example
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
 | Background colors||||
