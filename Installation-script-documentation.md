@@ -21,10 +21,10 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `$username = getUsername($putFileHere);`
 
 ## updateProgressBar
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** To update the progress bar for each sstep of installation completed.
+> <br><br>**Param:** `$cSteps` holds the number of total steps to be completed and `$tSteps` holds the number of the completed steps.
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `updateProgressBar($completedSteps, $totalSteps);`
 
 ## isAllCredentialsFilled
 > **Use:** 
