@@ -12,53 +12,58 @@ This is documentation related to issue [New install script #12058](https://githu
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## getUsername
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## updateProgressBar
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## isAllCredentialsFilled
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## deleteUser
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## deleteDatabase
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## getInstallDirectory
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## addTestData
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
+
+## copyTestFiles
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+> <br><br>**Example of use:**
 
 ## functionName
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
+> <br><br>**Example of use:**
