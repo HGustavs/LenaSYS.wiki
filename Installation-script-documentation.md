@@ -2,11 +2,17 @@ This is documentation related to issue [New install script #12058](https://githu
 
 # install.php
 
-This is documentation related to issue [New install script #12058](https://github.com/HGustavs/LenaSYS/issues/12058).
+## functionName()
+> **Used for:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
 
-# install.php
+## functionName()
+> **Used for:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
 
-functionName()
-> Used for
-> Param
-> Returns
+## functionName()
+> **Used for:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
