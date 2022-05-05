@@ -39,10 +39,10 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `deleteUser($connection, $username);`
 
 ## deleteDatabase
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** Deletes / drop database to be able to overwrite the old one.
+> <br><br>**Param:** `$connection` contains the mysql host serverName, the root user and the root password and `$databaseName` is the entered name of the database.
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `deleteDatabase($connection, $databaseName);`
 
 ## getInstallDirectory
 > **Use:** 
