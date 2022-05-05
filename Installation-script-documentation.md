@@ -33,10 +33,10 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `$isAllCredentialsFilled = isAllCredentialsFilled();`
 
 ## deleteUser
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** Deletes / overwrites a user from the mysql.user database if the user already exists.
+> <br><br>**Param:** `$connection` contains the mysql host serverName, the root user and the root password and `$username` contains the username.
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `deleteUser($connection, $username);`
 
 ## deleteDatabase
 > **Use:** 
