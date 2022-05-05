@@ -2,6 +2,8 @@ This is documentation related to issue [New install script #12058](https://githu
 
 # install.php
 
-| Function name | Used for | Param | Returns 
+| Function name | name() 
 | ---------------- | ---------------- | ---------------- | ----------------|
-| Background colors||||
+| Used for ||||
+| Param ||||
+| Returns ||||
