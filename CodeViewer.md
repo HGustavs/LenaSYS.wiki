@@ -41,8 +41,8 @@
 || HTML| ![EF9A9A](https://user-images.githubusercontent.com/81631818/166893319-eaf6e050-bfe5-4355-b220-c8325d9d5ae9.png) | #EF9A9A |<img width="90" alt="Skärmavbild 2022-05-04 kl  16 53 12" src="https://user-images.githubusercontent.com/81618770/166708525-d83bf3ce-1321-43fc-bee0-080150eacbb4.png">| BILD | BILD
 || Head | ![90CAF9](https://user-images.githubusercontent.com/81631818/166893399-26fef405-d498-41fd-a78b-229921ec27e3.png) | #90caf9|<img width="92" alt="Skärmavbild 2022-05-04 kl  16 53 16" src="https://user-images.githubusercontent.com/81618770/166708568-2790c833-a746-42ba-8677-33534e7bd8d7.png">| BILD | BILD
 || Style | ![90CAF9](https://user-images.githubusercontent.com/81631818/166893416-9fd94a6b-0ba1-4abf-9b42-ad4c47d12581.png) | #90caf9|<img width="92" alt="Skärmavbild 2022-05-04 kl  16 53 20" src="https://user-images.githubusercontent.com/81618770/166708625-4790ea66-666b-42d2-84cf-832895a4ca0d.png">| BILD | BILD
-|| Body | COLOR IMG | #vet inte| BILD | BILD | BILD
-|| Script | COLOR IMG | #vet inte| BILD | BILD | BILD
+|| Body | COLOR IMG | - | BILD | BILD | BILD
+|| Script | COLOR IMG | - | BILD | BILD | BILD
 | Icon color||||
 || PNG<br>SVG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|<img width="255" alt="Skärmavbild 2022-05-04 kl  16 44 37" src="https://user-images.githubusercontent.com/81618770/166706492-ea7a8669-c4f7-4de1-9a3c-e498ed056cbf.png">| BILD | BILD
 
