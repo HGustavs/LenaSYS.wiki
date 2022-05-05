@@ -27,10 +27,10 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `updateProgressBar($completedSteps, $totalSteps);`
 
 ## isAllCredentialsFilled
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** Checks if all credentials are filled out on the first page of the installer.
+> <br><br>**Param:** -
+> <br><br>**Returns:** `bool` which return false if information is missing and true in all other cases.
+> <br><br>**Example of use:** `$isAllCredentialsFilled = isAllCredentialsFilled();`
 
 ## deleteUser
 > **Use:** 
