@@ -45,22 +45,22 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `deleteDatabase($connection, $databaseName);`
 
 ## getInstallDirectory
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** Used to get the path and redirect the user to the installation.
+> <br><br>**Param:** -
+> <br><br>**Returns:** The path to the installation.
+> <br><br>**Example of use:** `$lenaInstall = getInstallDirectory();`
 
 ## addTestData
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** Adds testdata from a specified file.
+> <br><br>**Param:** `$file` contains the sql filename without the file ending (.sql) and `$connection` contains the mysql host serverName, the root user and the root password.
+> <br><br>**Returns:** - 
+> <br><br>**Example of use:** `addTestData("testdata", $connection);`
 
 ## copyTestFiles
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+> **Use:** Used to copy test files.
+> <br><br>**Param:** `$fromDir` contains the directory where the files are from while `$destDir` contains the destination directory.
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
 
 ## functionName
 > **Use:** 
