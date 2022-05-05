@@ -4,15 +4,15 @@ This is documentation related to issue [New install script #12058](https://githu
 
 ## cdirname
 > **Use:** Creates a new path where all windows '\\' has been changed to unix '/'. Used to know where the file should be put and adds the value of variable $pulFileHere.
-> <br><br>**Param:** $path, $level. $path holds a `String` with the path and $level contains an `int` for how many levels the path has to lenasys.
+> <br><br>**Param:** `$path` holds a `String` with the path and `$level` contains an `int` for how many levels the path has to lenasys.
 > <br><br>**Returns:** The directory path of installation to be used.
 > <br><br>**Example of use:**  `$putFileHere = cdirname(getcwd(), 2);`
 
 ## isPermissionsSat
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:**
+> **Use:** Checks if permissions (file owner and group) have been specified / entered.
+> <br><br>**Param:** `$crntFilePath` which contains the directory path.
+> <br><br>**Returns:** `bool` which is false if directory could not be created or if the directory has been removed while true otherwise.
+> <br><br>**Example of use:** `isPermissionsSat($putFileHere)`
 
 ## getUsername
 > **Use:** 
