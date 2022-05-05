@@ -7,3 +7,9 @@ This is documentation related to issue [New install script #12058](https://githu
 | Used for ||||
 | Param ||||
 | Returns ||||
+
+| Function name | name() 
+| ---------------- | ---------------- |
+| Used for ||||
+| Param ||||
+| Returns ||||
