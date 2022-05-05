@@ -4,7 +4,7 @@ This is documentation related to issue [New install script #12058](https://githu
 
 | Function name | name() 
 | ---------------- | ---------------- |
-| Used for ||||
+| <- Used for <- ||||
 | Param ||||
 | Returns ||||
 
