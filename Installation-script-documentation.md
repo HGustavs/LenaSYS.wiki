@@ -8,12 +8,57 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Returns:** The directory path of installation to be used.
 > <br><br>**Example of use:**  `$putFileHere = cdirname(getcwd(), 2);`
 
-## functionName()
+## isPermissionsSat
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
 
-## functionName()
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
+> **Use:** 
+> <br><br>**Param:**
+> <br><br>**Returns:**
+
+## functionName
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
