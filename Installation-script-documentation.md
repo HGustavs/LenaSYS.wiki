@@ -3,7 +3,7 @@ This is documentation related to issue [New install script #12058](https://githu
 # install.php
 
 | Function name | name() 
-| ---------------- | ---------------- | ---------------- | ----------------|
+| ---------------- | ---------------- |
 | Used for ||||
 | Param ||||
 | Returns ||||
