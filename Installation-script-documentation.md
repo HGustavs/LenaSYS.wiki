@@ -60,7 +60,8 @@ This is documentation related to issue [New install script #12058](https://githu
 > **Use:** Used to copy test files.
 > <br><br>**Param:** `$fromDir` contains the directory where the files are from while `$destDir` contains the destination directory.
 > <br><br>**Returns:** -
-> <br><br>**Example of use:** `copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
+> <br><br>**Example of use:**
+> <br>`copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
 
 ## functionName
 > **Use:** 
