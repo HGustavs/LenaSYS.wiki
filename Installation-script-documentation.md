@@ -15,55 +15,55 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `isPermissionsSat($putFileHere)`
 
 ## getUsername
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:**
+> **Use:** Used to set value of `$username`.
+> <br><br>**Param:** `$currentPath` is used to get username from the path.
+> <br><br>**Returns:** A username or null.
+> <br><br>**Example of use:** `$username = getUsername($putFileHere);`
 
 ## updateProgressBar
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## isAllCredentialsFilled
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## deleteUser
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## deleteDatabase
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## getInstallDirectory
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## addTestData
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## copyTestFiles
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
 
 ## functionName
 > **Use:** 
 > <br><br>**Param:**
 > <br><br>**Returns:**
-> <br><br>**Example of use:**
+> <br><br>**Example of use:** ``
