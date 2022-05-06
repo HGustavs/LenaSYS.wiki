@@ -1,6 +1,7 @@
 This is documentation related to issue [New install script #12058](https://github.com/HGustavs/LenaSYS/issues/12058).
 
 # install.php
+File links to both install_entry.js and install_defer.js.
 
 ## cdirname
 > **Use:** Creates a new path where all windows '\\' has been changed to unix '/'. Used to know where the file should be put and adds the value of variable $pulFileHere.
