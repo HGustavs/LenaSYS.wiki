@@ -2,11 +2,11 @@ This is documentation related to issue [New install script #12058](https://githu
 
 # Overview
 > install.php links to both install_entry.js and install_defer.js.
-> install_entry.js
-> install_defer.js
+> <br><br> install_entry.js
+> <br><br> install_defer.js
 
-<br><br>
-# install.php
+
+<br> # install.php
 
 ## cdirname
 > **Use:** Creates a new path where all windows '\\' has been changed to unix '/'. Used to know where the file should be put and adds the value of variable $pulFileHere.
