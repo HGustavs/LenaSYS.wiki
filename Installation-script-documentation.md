@@ -141,3 +141,34 @@ This is documentation related to issue [New install script #12058](https://githu
 > **Returns:** `secondText` which conatians the last row of text in the "--READ THIS BEFORE YOU START--" box
 > <img src="https://user-images.githubusercontent.com/81626616/167126383-d0322541-58d4-4b38-815d-75e4e3d260df.png" width="523px"> <br> 
 > **Example of use:**  `setSecondPermissionText(fOperatingSystem, fFilePath)`
+
+## selectText
+> **Use:** Function to select and copy text inside code boxes at end of installation.
+>
+> **Param:** 
+>
+> * `containerid` holds an `String` which identifes the codebox used to copy code
+> 
+> **Returns:** -
+>
+> **Example of use:**  `selectText(containerid)`
+
+## hideCopiedAgain
+> **Use:** Hide 'copied' text, used by selectText()
+>
+> **Param:** 
+>
+> * `text` holds an `String` which identifes the codebox used to copy code
+> 
+> **Returns:** -
+>
+> **Example of use:**  `hideCopiedAgain(containerid)`
+
+## toggleInstallationProgress
+> **Use:** Hide 'copied' text, used by selectText()
+>
+> **Param:** -
+> 
+> **Returns:** -
+>
+> **Example of use:**  `toggleInstallationProgress()`
