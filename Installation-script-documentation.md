@@ -62,6 +62,9 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Returns:** -
 > <br><br>**Example of use:** `copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
 
+
+# install.php
+
 ## functionName
 > **Use:** 
 > <br><br>**Param:**
