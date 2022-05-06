@@ -162,7 +162,7 @@ This is documentation related to issue [New install script #12058](https://githu
 > 
 > **Returns:** -
 >
-> **Example of use:**  `hideCopiedAgain(containerid)`
+> **Example of use:**  `hideCopiedAgain(text)`
 
 ## toggleInstallationProgress
 > **Use:** Hide 'copied' text, used by selectText()
