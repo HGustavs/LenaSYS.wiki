@@ -118,8 +118,14 @@ This is documentation related to issue [New install script #12058](https://githu
 > <img src="https://user-images.githubusercontent.com/81626616/167121567-2cc45a28-c190-4e38-b4eb-a4762f6ec6bd.png" width="523px"> <br>
 > **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem);`
 
+***
+
+**NOTE: The two following commands are in a way highly redundant, as they basically server the same purpose.**
+
+***
+
 ## setFirstPermissionText
-> **Use:** Sets the the second text for permission-modal, called by getPermissionModalText() (using fp os not own)
+> **Use:** Sets the the first text for permission-modal, called by getPermissionModalText() (using fp os not own)
 >
 > **Param:** 
 >
@@ -130,4 +136,15 @@ This is documentation related to issue [New install script #12058](https://githu
 > <img src="https://user-images.githubusercontent.com/81626616/167124675-9ce77940-c090-4d1d-b51e-a4a8573ae12a.png" width="523px"> <br>
 > **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem)`
 
+## setSecondPermissionText
+> **Use:** Sets the the second text for permission-modal, called by getPermissionModalText() (using fp os not own)
+>
+> **Param:** 
+>
+> * `fFilePath` holds an `String` which identifes the file path 
+> *  `fOperatingSystem` holds a `String` which identifies the operative system
+> 
+> **Returns:** `secondText` which conatians the last row of text in the "--READ THIS BEFORE YOU START--" box
+> <img src="https://user-images.githubusercontent.com/81626616/167126383-d0322541-58d4-4b38-815d-75e4e3d260df.png" width="523px"> <br> 
 
+> **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem)`
