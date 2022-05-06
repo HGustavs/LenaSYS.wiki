@@ -2,9 +2,9 @@ This is documentation related to issue [New install script #12058](https://githu
 
 
 # Connections
-> install.php links to both install_entry.js and install_defer.js. (more comming...)
-> <br><br> install_entry.js (comming...)
-> <br><br> install_defer.js (comming...)
+> install.php links to both install_entry.js and install_defer.js.
+> <br><br> install_entry.js
+> <br><br> install_defer.js
 
 
 
