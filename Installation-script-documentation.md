@@ -1,12 +1,14 @@
 This is documentation related to issue [New install script #12058](https://github.com/HGustavs/LenaSYS/issues/12058).
 
+
 # Overview
 > install.php links to both install_entry.js and install_defer.js.
 > <br><br> install_entry.js
 > <br><br> install_defer.js
 
 
-<br> # install.php
+
+# install.php
 
 ## cdirname
 > **Use:** Creates a new path where all windows '\\' has been changed to unix '/'. Used to know where the file should be put and adds the value of variable $pulFileHere.
@@ -68,7 +70,12 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Returns:** -
 > <br><br>**Example of use:** `copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
 
-<br><br>
+
+
+
+
+
+
 # install_entry.js
 
 ## functionName
