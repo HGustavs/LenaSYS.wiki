@@ -5,6 +5,7 @@ This is documentation related to issue [New install script #12058](https://githu
 > install_entry.js
 > install_defer.js
 
+<br><br>
 # install.php
 
 ## cdirname
@@ -66,8 +67,6 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Param:** `$fromDir` contains the directory where the files are from while `$destDir` contains the destination directory.
 > <br><br>**Returns:** -
 > <br><br>**Example of use:** `copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
-
-
 
 <br><br>
 # install.php
