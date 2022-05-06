@@ -13,7 +13,7 @@ This is documentation related to issue [New install script #12058](https://githu
 ## cdirname
 > **Use:** Creates a new path where all windows '\\' has been changed to unix '/'. Used to know where the file should be put and adds the value of variable $pulFileHere.
 > <br><br>**Param:** <ul><li> `$path` holds a `String` with the path </li><li> and `$level` contains an `int` for how many levels the path has to lenasys. </li></ul>
-> <br> **Returns:** The directory path of installation to be used.
+> <br>**Returns:** The directory path of installation to be used.
 > <br><br>**Example of use:**  `$putFileHere = cdirname(getcwd(), 2);`
 
 ## isPermissionsSat
@@ -30,7 +30,7 @@ This is documentation related to issue [New install script #12058](https://githu
 
 ## updateProgressBar
 > **Use:** To update the progress bar for each sstep of installation completed.
-> <br><br>**Param:** <ul><li> `$cSteps` holds the number of total steps to be completed </li><li> `$tSteps` holds the number of the completed steps </li><ul>
+> <br><br>**Param:** <ul><li> `$cSteps` holds the number of total steps to be completed </li><li> `$tSteps` holds the number of the completed steps </li></ul>
 > <br>**Returns:** -
 > <br><br>**Example of use:** `updateProgressBar($completedSteps, $totalSteps);`
 
@@ -42,13 +42,13 @@ This is documentation related to issue [New install script #12058](https://githu
 
 ## deleteUser
 > **Use:** Deletes / overwrites a user from the mysql.user database if the user already exists.
-> <br><br>**Param:** `$connection` contains the mysql host serverName, the root user and the root password and `$username` contains the username.
-> <br><br>**Returns:** -
+> <br><br>**Param:** <ul><li> `$connection` contains the mysql host serverName, the root user and the root password </li><li> `$username` contains the username. </li></ul>
+> <br>**Returns:** -
 > <br><br>**Example of use:** `deleteUser($connection, $username);`
 
 ## deleteDatabase
 > **Use:** Deletes / drop database to be able to overwrite the old one.
-> <br><br>**Param:** `$connection` contains the mysql host serverName, the root user and the root password and `$databaseName` is the entered name of the database.
+> <br><br>**Param:** <ul><li> `$connection` contains the mysql host serverName, the root user and the root password </li><li> `$databaseName` is the entered name of the database. <li></ul>
 > <br><br>**Returns:** -
 > <br><br>**Example of use:** `deleteDatabase($connection, $databaseName);`
 
@@ -60,13 +60,13 @@ This is documentation related to issue [New install script #12058](https://githu
 
 ## addTestData
 > **Use:** Adds testdata from a specified file.
-> <br><br>**Param:** `$file` contains the sql filename without the file ending (.sql) and `$connection` contains the mysql host serverName, the root user and the root password.
+> <br><br>**Param:** <ul><li> `$file` contains the sql filename without the file ending (.sql) </li><li> `$connection` contains the mysql host serverName, the root user and the root password </li></ul>
 > <br><br>**Returns:** - 
 > <br><br>**Example of use:** `addTestData("testdata", $connection);`
 
 ## copyTestFiles
 > **Use:** Used to copy test files.
-> <br><br>**Param:** `$fromDir` contains the directory where the files are from while `$destDir` contains the destination directory.
+> <br><br>**Param:** <ul><li> `$fromDir` contains the directory where the files are from </li><li> `$destDir` contains the destination directory </li><ul>
 > <br><br>**Returns:** -
 > <br><br>**Example of use:** `copyTestFiles("{$putFileHere}/install/courses/1/", "{$putFileHere}/courses/1/");`
 
