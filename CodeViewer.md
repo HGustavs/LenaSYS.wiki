@@ -46,61 +46,6 @@
 | Icon color||||
 || PNG<br>SVG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|<img width="255" alt="Skärmavbild 2022-05-04 kl  16 44 37" src="https://user-images.githubusercontent.com/81618770/166706492-ea7a8669-c4f7-4de1-9a3c-e498ed056cbf.png">| BILD | BILD
 
-**************************
-# Color Scheme - dark mode
-### Lena SYS start - dark mode
-No difference between light or dark mode
-
-
-### Code viewer - dark mode
-Navigation header/bar:
-#614875
-
-Navigation header text:
-#FFF
-
-Login/logout button
-#c75050
-
-Box Button menu
-#5C5A5A
-
-Box buttons
-#FFFFFF
-
-Box background
-#2c2c2c
-
-Box heading
-#000000 (Should be changed to #FFFFFF)
-
-Box text
-#FFFFFF
-
-Important words background
-#FFFFFF (Should be changed)
-
-Important words border-top-left-right
-#FF4444
-
-Important words border-bottom
-#9971AF
-
-Important words text :hover
-#FFFFFF 
-
-Important words background :hover
-#614875 
-
-Important words text
-#000000 (Should be changed)
-
-Code box background inside description text
-#FFFFFF (Should be changed)
-
-Text code box inside description text
-#FFFFFF (Should be changed)
-
 <br><br>
 # Mock-up for CodeViewer in dark mode. 
 <img width="720" alt="correct" src="https://user-images.githubusercontent.com/81618770/165704031-9d8d2bcf-fa22-4114-b2c3-2a23933601fb.png"> <br> Reference issue: https://github.com/HGustavs/LenaSYS/issues/11449. 
