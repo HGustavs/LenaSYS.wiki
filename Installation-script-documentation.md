@@ -117,3 +117,6 @@ This is documentation related to issue [New install script #12058](https://githu
 >
 > <img src="https://user-images.githubusercontent.com/81626616/167121567-2cc45a28-c190-4e38-b4eb-a4762f6ec6bd.png" width="523px"> <br>
 > **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem);`
+
+<img src="https://user-images.githubusercontent.com/81626616/167124675-9ce77940-c090-4d1d-b51e-a4a8573ae12a.png" width="523px">
+
