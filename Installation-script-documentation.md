@@ -78,8 +78,42 @@ This is documentation related to issue [New install script #12058](https://githu
 
 # install_entry.js
 
-## functionName
-> **Use:** 
-> <br><br>**Param:**
-> <br><br>**Returns:**
-> <br><br>**Example of use:** ``
+## jsUpdateProgressBar
+> **Use:** Updates the install progress bar
+>
+> **Params:** 
+>
+> * `tSteps` holds an `int` used to track the amount of total stepand
+> * `cSteps` holds an `int` used to track the amount of steps completed
+>
+> **Returns:** -
+>
+> **Example of use:**  `jsUpdateProgressBar(totalSteps, completedSteps);`
+
+## setPermissionModalText
+> **Use:** Function to set the text of the permission-modal
+>
+> **Param:** 
+>
+> * `fOwner` holds an `String` which identifies the owner 
+> * `fFilePath` holds an `String` which identifes the file path 
+> *  `fOperatingSystem` holds a `String` which identifies the operative syste,
+> 
+> **Returns:** -
+>
+> **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem)`
+
+
+## getPermissionModalText
+> **Use:** Function to get o/s-specific text. Called by setPermissionModalText
+>
+> **Param:** 
+>
+> * `fOwner` holds an `String` which identifies the owner 
+> * `fFilePath` holds an `String` which identifes the file path 
+> *  `fOperatingSystem` holds a `String` which identifies the operative syste,
+> 
+> **Returns:** `permissionModalText` which conatians info which is shown in the "--READ THIS BEFORE YOU START--" box
+>
+> <img src="https://user-images.githubusercontent.com/81626616/167121567-2cc45a28-c190-4e38-b4eb-a4762f6ec6bd.png" width="523px"> <br>
+> **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem)`
