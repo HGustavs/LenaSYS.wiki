@@ -172,3 +172,87 @@ This is documentation related to issue [New install script #12058](https://githu
 > **Returns:** -
 >
 > **Example of use:**  `toggleInstallationProgress()`
+
+
+# install_defer.js
+`install_defer.js` handles the navigation through the installation pages and what user integration leads to what information and steps. Controls things such as that the user can not go to the next step in the process if not all forced input fileds contains entered information.
+
+## onclick (no. 1)
+> **Use:** Calls function `toggleInstallationProgress()` if button is clicked. See [LINK to `ìnstall_entry.js`] for more info.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## onclick (no. 2)
+> **Use:** Used to show and hide te the permission button.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## haveRead
+> **Use:** Used to set the value of variable `modalRead` and is called by function `getPermissionModalText`(in file install_entry.js; see [LINK to `ìnstall_entry.js`] for more info).
+> <br><br>**Param:** `isTrue` return true if the parameter has been set to true in the call and vice versa.
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `haveRead(true)` (example from ìnstall_entry.js)
+
+## focusTheRightBox
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:**
+
+## onclick (no. 3)
+> **Use:** Handles the left navigation arrow on all pages. The value of variable `leftArrow` is fetched from file `install.php` and is a `div` with an id called "leftArrow". When the `div` in file `install.php` is clicked the event is detected using the JS event handler "onclick" in file `install_defer.js`. The function sets a new value of variable `previousInputPage` (containing the page to be displayed) and calls the functions `updateInputPage` and `focusTheRightBox` (as long as it's *not* the first page of installation).
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** - (is a JS event handler)
+
+## onclick (no. 4)
+> **Use:** Handles the right navigation arrow on all pages. The value of variable `rightArrow` is fetched from file `install.php` and is a `div` with an id called "rightArrow". When the `div` in file `install.php` is clicked the event is detected using the JS event handler "onclick" in file `install_defer.js`. The user is only sent to the next page if all forced fileds on the current page have been filled out. it's only the installations' first and second page that has forced fileds to be filled out and therefore only those two pages are checked before sending the user to the next page.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## ready
+> **Use:** Allowing the user to submit using the enter key.
+> <br><br>**Param:** -
+> <br><br>**Returns:** - 
+> <br><br>**Example of use:** -
+
+## addEventListener (keydown)
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:** `ex`
+
+## updateInputPage
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:** `ex`
+
+## hideInputPage
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:** `ex`
+
+## showInputPage
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:** `ex`
+
+on clicks (should be documented?) -------
+
+## fillDBchange
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:** `ex`
+
+## createDBchange
+> **Use:** 
+> <br><br>**Param:** `` text
+> <br><br>**Returns:** 
+> <br><br>**Example of use:** `ex`
