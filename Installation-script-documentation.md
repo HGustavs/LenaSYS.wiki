@@ -97,7 +97,7 @@ This is documentation related to issue [New install script #12058](https://githu
 >
 > * `fOwner` holds an `String` which identifies the owner 
 > * `fFilePath` holds an `String` which identifes the file path 
-> *  `fOperatingSystem` holds a `String` which identifies the operative syste,
+> *  `fOperatingSystem` holds a `String` which identifies the operative system
 > 
 > **Returns:** -
 >
@@ -111,12 +111,23 @@ This is documentation related to issue [New install script #12058](https://githu
 >
 > * `fOwner` holds an `String` which identifies the owner 
 > * `fFilePath` holds an `String` which identifes the file path 
-> *  `fOperatingSystem` holds a `String` which identifies the operative syste,
+> *  `fOperatingSystem` holds a `String` which identifies the operative system
 > 
 > **Returns:** `permissionModalText` which conatians info which is shown in the "--READ THIS BEFORE YOU START--" box
 >
 > <img src="https://user-images.githubusercontent.com/81626616/167121567-2cc45a28-c190-4e38-b4eb-a4762f6ec6bd.png" width="523px"> <br>
 > **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem);`
 
+## setFirstPermissionText
+> **Use:** Sets the the second text for permission-modal, called by getPermissionModalText() (using fp os not own)
+>
+> **Param:** 
+>
+> * `fFilePath` holds an `String` which identifes the file path 
+> *  `fOperatingSystem` holds a `String` which identifies the operative system
+> 
+> **Returns:** `firstText` which conatians the first row of text in the "--READ THIS BEFORE YOU START--" box
+>
+> **Example of use:**  `setPermissionModalText(fOwner, fFilePath, fOperatingSystem)`
 <img src="https://user-images.githubusercontent.com/81626616/167124675-9ce77940-c090-4d1d-b51e-a4a8573ae12a.png" width="523px">
 
