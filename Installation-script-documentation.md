@@ -12,7 +12,7 @@ This is documentation related to issue [New install script #12058](https://githu
 
 ## cdirname
 > **Use:** Creates a new path where all windows '\\' has been changed to unix '/'. Used to know where the file should be put and adds the value of variable $pulFileHere.
-> <br><br>**Param:** `$path` holds a `String` with the path and `$level` contains an `int` for how many levels the path has to lenasys.
+> <br><br>**Param:** <ul><li> `$path` holds a `String` with the path </li><li> and `$level` contains an `int` for how many levels the path has to lenasys. </li></ul>
 > <br><br>**Returns:** The directory path of installation to be used.
 > <br><br>**Example of use:**  `$putFileHere = cdirname(getcwd(), 2);`
 
