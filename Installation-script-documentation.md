@@ -1,7 +1,7 @@
 This is documentation related to issue [New install script #12058](https://github.com/HGustavs/LenaSYS/issues/12058).
 
 
-# Overview
+# Connections
 > install.php links to both install_entry.js and install_defer.js.
 > <br><br> install_entry.js
 > <br><br> install_defer.js
