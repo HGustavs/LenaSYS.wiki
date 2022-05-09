@@ -177,13 +177,13 @@ This is documentation related to issue [New install script #12058](https://githu
 # install_defer.js
 `install_defer.js` handles the navigation through the installation pages and what user integration leads to what information and steps. Controls things such as that the user can not go to the next step in the process if not all forced input fileds contains entered information.
 
-## onclick (no. 1)
+## onclick (`showHideButton`)
 > **Use:** Calls function `toggleInstallationProgress()` if button is clicked. See [LINK to `ìnstall_entry.js`] for more info.
 > <br><br>**Param:** -
 > <br><br>**Returns:** -
 > <br><br>**Example of use:**  - (is a JS event handler)
 
-## onclick (no. 2)
+## onclick (`btn`)
 > **Use:** Used to show and hide te the permission button.
 > <br><br>**Param:** -
 > <br><br>**Returns:** -
@@ -196,63 +196,98 @@ This is documentation related to issue [New install script #12058](https://githu
 > <br><br>**Example of use:** `haveRead(true)` (example from ìnstall_entry.js)
 
 ## focusTheRightBox
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:**
+> **Use:** Ensures that the right html element is referenced when interacting with it (such as check boxes, input fileds, etc.).
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `focusTheRightBox();`
 
-## onclick (no. 3)
+## onclick (`leftArrow`)
 > **Use:** Handles the left navigation arrow on all pages. The value of variable `leftArrow` is fetched from file `install.php` and is a `div` with an id called "leftArrow". When the `div` in file `install.php` is clicked the event is detected using the JS event handler "onclick" in file `install_defer.js`. The function sets a new value of variable `previousInputPage` (containing the page to be displayed) and calls the functions `updateInputPage` and `focusTheRightBox` (as long as it's *not* the first page of installation).
 > <br><br>**Param:** -
 > <br><br>**Returns:** -
 > <br><br>**Example of use:** - (is a JS event handler)
 
-## onclick (no. 4)
+## onclick (`rightArrow`)
 > **Use:** Handles the right navigation arrow on all pages. The value of variable `rightArrow` is fetched from file `install.php` and is a `div` with an id called "rightArrow". When the `div` in file `install.php` is clicked the event is detected using the JS event handler "onclick" in file `install_defer.js`. The user is only sent to the next page if all forced fileds on the current page have been filled out. it's only the installations' first and second page that has forced fileds to be filled out and therefore only those two pages are checked before sending the user to the next page.
 > <br><br>**Param:** -
 > <br><br>**Returns:** -
 > <br><br>**Example of use:**  - (is a JS event handler)
 
-## ready
-> **Use:** Allowing the user to submit using the enter key.
+## ready > keydown
+> **Use:** Allowing the user to submit form using the enter key.
 > <br><br>**Param:** -
 > <br><br>**Returns:** - 
 > <br><br>**Example of use:** -
 
-## addEventListener (keydown)
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:** `ex`
+## document.addEventListener (`keyCode === 13`)
+> **Use:** Allows user to navigate to the next page by pressing enter. If not all forced fileds are entered styling is applied to the elements missing information and the user is denied continuance.
+> <br><br>**Param:** <ul><li>`"keydown"` is a string which states what event type to listen to, in this case "if key is pressed down"</li><li>`function(e)` receives a notification if the enter key is pressed down and allows the code for the specific event type to run.</li></ul>
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** -
 
 ## updateInputPage
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:** `ex`
+> **Use:** Swapping form / input page and hiding left or right arrow depending on which page the user is currently on. 
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `updateInputPage()`
 
 ## hideInputPage
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:** `ex`
+> **Use:** Used by function `updateInputPage` where its' purpose is to hide the current form / input page.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `hideInputPage();`
 
 ## showInputPage
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:** `ex`
+> **Use:** Used by function `updateInputPage` where its' purpose is to display a new page by sliding it in.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** `window.setTimeout(showInputPage,500);`
 
-on clicks (should be documented?) -------
+## onclick (`span`)
+> **Use:** Closes the modal when the user clicks the `span`-element.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## onclick (`window`)
+> **Use:** Closes any modal with class "modal" when the user clicks anywhere outside of the modal.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## onclick (`postInstallModalClose`) (?)
+> **Use:** 
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## onclick (`postInstallModalClose`, `window`)
+> **Use:** Closes the modal which shows after the installation when user clicks anywhere outside of the modal.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+
+## onclick (`writeOver1`)
+> **Use:** Runs function `focusTheRightBox` when the first box (box with id "writeOver1" in install.php) is checked.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
+<br> ![image](https://user-images.githubusercontent.com/81631818/167350444-8c2d6feb-d337-4fed-a0b1-ccfd437aa105.png)
+
+## onclick (`writeOver2`)
+> **Use:** Runs function `focusTheRightBox` when the second box (box with id "writeOver1" in install.php) is checked.
+> <br><br>**Param:** -
+> <br><br>**Returns:** -
+> <br><br>**Example of use:**  - (is a JS event handler)
 
 ## fillDBchange
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:** `ex`
+> **Use:** Hides the boxes to check when the "testdata" box (string displayed is next to this box is "Create new database.") is un-checked.
+> <br><br>**Param:** `checkbox` is the "testdata box".
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** -
 
 ## createDBchange
-> **Use:** 
-> <br><br>**Param:** `` text
-> <br><br>**Returns:** 
-> <br><br>**Example of use:** `ex`
+> **Use:** Shows the boxes to check when the "testdata" box (string displayed is next to this box is "Create new database.") is checked.
+> <br><br>**Param:** `checkbox` is the "testdata box".
+> <br><br>**Returns:** -
+> <br><br>**Example of use:** -
