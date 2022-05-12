@@ -1,7 +1,18 @@
+There are three different permissions levels, these are:
+* W - `write`
+* R - `read`
+* ST - `student teacher`
+
+Deppending on the user, one may have access to different features of lenasys.
+
+
+
 # Students (Name, Email, UserID, Password)
+_Permission `R`_
+
 |Name|Email|UserID|Password|
 | ----- | ------- | -------- | ----------- |
-|G1-Maria Johansson| a99marjo@student.his.se| a99marjo|password|
+|G1-Maria Johansson| a99marjo@student.his.se| a99marjo|password| 
 |G1-Erik Johansson| a99erijo@student.his.se| a99erijo| password|
 |G1-Anna Andersson| a99annan@student.his.se| a99annan| password|
 |G1-Lars Johansson| a99larjo@student.his.se| a99larjo| password|
@@ -12,6 +23,7 @@
 
 
 # Teachers (Name, Email, UserID, Password)
+_Permission `W`_
 |Name|Email|UserID|Password|
 | ----- | ------- | -------- | ----------- |
 |G1-Joey Stenhus| joey.s@his.se| stei |password|
@@ -20,16 +32,19 @@
 |G1 - Martin Brobygge| martin.b@his.se| brom| password|
 
 # Teacher assistent (Name, Email, UserID, Password)
+_Permission `R`_
 |Name|Email|UserID|Password|
 | ----- | ------- | -------- | ----------- |
 |G1 - Keanu Reeves| keree@student.his.se| keree| password|
 
 # Designer (Name, Email, UserID, Password)
+_Permission `W`_
 |Name|Email|UserID|Password|
 | ----- | ------- | -------- | ----------- |
 |G1 - Meryl Streep| mestr@student.his.se| mestr|password|
 
 # Observer (Name, Email, UserID, Password)
+_Permission `R`_
 |Name|Email|UserID|Password|
 | ----- | ------- | -------- | ----------- |
 |G1 - Alicia Vikander| alvik@student.his.se| alvik| password|
