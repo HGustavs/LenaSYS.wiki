@@ -14,7 +14,7 @@ The colour selector in diagram dugga has been updated frequently, it has since b
 
 <img src="https://user-images.githubusercontent.com/81613484/168552186-28807d99-8fc9-4999-8ace-22f35ef92393.png" alt="old color palette" width="300"/>
 
->_Image 2: Displaying the palette after a colour blind options had been added._
+>_Image 2: Displaying the palette after colour blind options had been added._
 ***
 
 ## Motivation behind the palette:
