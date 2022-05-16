@@ -1,9 +1,10 @@
-# Diagram dugga general overlook
 As new developers take over the project a lot of the functionality might not be straight forward, this wiki is intended to clarify and give a general outlook of all of the diagram duggas functionalites.
 
 <img width="960" alt="diagramDugga" src="https://user-images.githubusercontent.com/81613484/168597537-d0ef9807-d56f-484e-9f43-f6c0ca0e160b.png">
 
 > _Image 1: General overview of Diagram dugga_
+
+
 
 
 
@@ -18,18 +19,20 @@ General information- and Instructions panel are a way to showcase general inform
 
 > _Image 3: Image showcasing the dropdown where these files can be chosen from"._
 
+
+
 ## Toolbar
 The toolbar exhibits 15 functionalities.
 
-### Pointer
+### - Pointer
 <img width="21" alt="pointer" src="https://user-images.githubusercontent.com/81613484/168607378-ee198e45-e3dd-40cb-bc4a-ba8681cbf39b.png"> The pointer allows user to select single objects and drag across the diagram. It can be enabled by pressing "1" on the keyboard.
 
 
-### Box selection
+### - Box selection
 <img width="21" alt="boxSelection" src="https://user-images.githubusercontent.com/81613484/168608290-dee5aa04-b5de-4d03-bca2-4226ff9b6bd0.png"> The box selection tool allows user to select multiple objects simultaneously. By doing this you can delete multiple objects at the same time or  or change the colour of multiple objects by selecting them and opening the options panel giving them a chosen colour from the color palette .
 
 
-### Entities
+### - Entities
 <img width="49" alt="entities'" src="https://user-images.githubusercontent.com/81613484/168609127-7b052258-2a41-40d0-ae8e-86f12729e1c8.png"> By long-pressing this (if the option is given) user can chose between placing an ER-entity or UML class onto the diagram. 
 
 When an ER-entity is chosen and the option panel is opened it allows for changing of type from ER to UML and vice versa, changing of label, the state of the entity (weak/normal) and colour change by pressing save or hitting the enter button. The UML-classes may change type from UML to ER by pressing save, add/remove attributes, add/remove functions and change colour of the class. The Objects may also be locked/unlocked and this functionality will inhibit the entity to be moved or dragged around in the diagram.
@@ -40,52 +43,52 @@ When an ER-entity is chosen and the option panel is opened it allows for changin
 > _Image  4: Shows the options for ER- and UML-entities in the option-panel_
 
 
-### Relation/Inheritance
+### - Relation/Inheritance
 
 <img width="48" alt="relation" src="https://user-images.githubusercontent.com/81613484/168611725-d4219a31-44ad-49c5-8d95-fa1608acff60.png"> Allows user to place ER-relations and UML-inheritence in the diagram by long pressing the button. By opening the option panel the ER-relation has the options to change type into an UML-inheritance and vice versa, Change the name on it, change to weak/normal and change its colour. The UML-inheritance allows for type change and the option to switch between a disjoin and overlapping inheritance.
 
 
-### Attributes
+### - Attributes
 <img width="25" alt="attribute" src="https://user-images.githubusercontent.com/81613484/168616067-16a99f18-e732-452b-9292-ebd70e058026.png"> Allows for user to place an ER-attribute onto the diagram. By selecting the ER-attribute and opening the options panel the user may change the name, variant (normal, weak key, multiple, candidate, primary, computed) and colour change.
 
 
-### Line
+### - Line
 <img width="28" alt="line" src="https://user-images.githubusercontent.com/81613484/168619028-d40f3021-3af8-404a-b9df-0cd6ae440dd4.png"> Line allows for users to create lines between entities, attributes, relations, inheritance etc if such a connection is allowed.
 
 
-### Zoom in
+### - Zoom in
 <img width="22" alt="+" src="https://user-images.githubusercontent.com/81613484/168620482-55aa944a-3de1-43b8-98be-8e4da7a9ca2b.png">Allows user to zoom into the diagram
 
 
 
-### Zoom out
+### - Zoom out
 <img width="23" alt="-" src="https://user-images.githubusercontent.com/81613484/168620528-d1af8508-9e69-4956-8fa3-7e33d3dc69c1.png"> Allows user to zoom out of the diagram
 
 
-### Zoom reset
+### - Zoom reset
 <img width="19" alt="1to1" src="https://user-images.githubusercontent.com/81613484/168620550-494f7dde-ebce-485c-a17f-4102317be6f2.png"> Allows user to reset the zoom factor to 1x
 
 
-### Camera, Reset view
+### - Camera, Reset view
 <img width="28" alt="camera" src="https://user-images.githubusercontent.com/81613484/168620578-4531b5d9-f62b-4883-8937-e0927e1f8071.png"> Resets the zoom view so that all elements are showing.
 
 
-### Redo
+### - Redo
 <img width="22" alt="redo" src="https://user-images.githubusercontent.com/81613484/168622006-f418297b-13e8-4e15-ac4f-f4a12f098070.png"> Redoes the change if a change has been made in the diagram and reverts it.
 
 
-### Undo
+### - Undo
 <img width="21" alt="undo" src="https://user-images.githubusercontent.com/81613484/168622077-05e0e453-ff6d-46e6-b2d9-1e9b70b0565b.png"> Undoes the change if a change has been made in the diagram.
 
 
-### Replay
+### - Replay
 <img width="21" alt="replay" src="https://user-images.githubusercontent.com/81613484/168622133-5c778599-931e-46c5-8f77-d61139c06198.png"> Allows the user to see all their changes in replay like a movie if changes have been made. In this mode there is a button for play/pausing, replaying and exiting out of replay mode (which can also be exited by pressing escape-key).
 
 <img width="325" alt="replaymode'" src="https://user-images.githubusercontent.com/81613484/168625882-01dc08a0-729c-4770-9dc1-3a3ca251b081.png">
 
 > _Image 5: Demonstrates the replay mode._
 
-### ER-table
+### - ER-table
 <img width="28" alt="ertable" src="https://user-images.githubusercontent.com/81613484/168622176-a4e49884-99a1-4de0-9980-212d1aeba292.png"> To access this functionality the user must first: 
 1. Press an object on the diagram 
 2. Open the options panel
@@ -95,29 +98,31 @@ When an ER-entity is chosen and the option panel is opened it allows for changin
 
 > _Image 6: Demonstrates the ER-tabloe functionality._
 
-### Error check
+### - Error check
 <img width="29" alt="errorcheck" src="https://user-images.githubusercontent.com/81613484/168622203-df7b6b7d-0c6d-4efb-aef3-c70bc6c466b5.png"> Allows for error checking between ilicit connections. This option can be turned off by the teacher in "Edit dugga" so that the students don't always have access to it. To view this option, log in. 
 
 <img width="341" alt="error" src="https://user-images.githubusercontent.com/81613484/168625378-24e7127f-4cc3-41ca-8015-8a170f5097b7.png">
 
 > _Image 7: Displays the error check functionality._
 
+
+
 ## Options panel
 The options panel is the yellow bar sticking out at the right side of the screen. It exhibits all of the available options. The property-box inside of the panel changes based on which object alternatively functionality is selected (_see section toolbar for more information on single objects/functionality_) 
 
 
-### Grid
+### - Grid
 The grid button puts a grid on the diagram.
 
 <img width="607" alt="grid" src="https://user-images.githubusercontent.com/81613484/168629368-75209cf7-234b-486a-8e11-606898b8ba73.png">
 
 > _Image 8: Showcases the grid._
 
-### Snap to grid
+### - Snap to grid
 This feature allows for the objects to  be moved by snapping to the grid boxes.
 
 
-### Ruler
+### - Ruler
 Adds/removes the ruler attached to the diagram
 
 <img width="532" alt="ruler" src="https://user-images.githubusercontent.com/81613484/168629858-9074d5bb-7dc7-4e0c-ace4-210bec779761.png">
@@ -125,7 +130,7 @@ Adds/removes the ruler attached to the diagram
 > _Image 9: Displays the ruler._
 
 
-### A4 template
+### - A4 template
 Adds/removes an A4-sized paper to the diagram which can be placed vertically/portrait or horizontally/landscape. 
 
 <img width="386" alt="a4" src="https://user-images.githubusercontent.com/81613484/168630660-a21174a0-06fb-4e40-afd3-4a930a22b615.png"> 
@@ -133,15 +138,15 @@ Adds/removes an A4-sized paper to the diagram which can be placed vertically/por
 > _Image 10: Shows the two different A4 template options which pops up after the user has pressed the A4-template button._
 
 
-
-
-### Export
+### - Export
 - With history - Downloads the diagram with history
 - Without history - Downloads the diagram without history
 
 
-### Import 
+### - Import 
 Import allows the user to load a diagram file.
+
+
 
 ## Buttons
 These buttons are placed at the bottom of the diagram (you migh want to adjust the zoom on your overall browser window). 
