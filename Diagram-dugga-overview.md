@@ -99,7 +99,7 @@ When an ER-entity is chosen and the option panel is opened it allows for changin
 > _Image 6: Demonstrates the ER-tabloe functionality._
 
 ### - Error check
-<img width="29" alt="errorcheck" src="https://user-images.githubusercontent.com/81613484/168622203-df7b6b7d-0c6d-4efb-aef3-c70bc6c466b5.png"> Allows for error checking between ilicit connections. This option can be turned off by the teacher in "Edit dugga" so that the students don't always have access to it. To view this option, log in. 
+<img width="29" alt="errorcheck" src="https://user-images.githubusercontent.com/81613484/168622203-df7b6b7d-0c6d-4efb-aef3-c70bc6c466b5.png"> Allows for error checking between ilicit connections. This option can be turned off by the teacher in "Edit dugga" so that the students don't always have access to it but the teacher does. To view this option, log in. 
 
 <img width="341" alt="error" src="https://user-images.githubusercontent.com/81613484/168625378-24e7127f-4cc3-41ca-8015-8a170f5097b7.png">
 
@@ -108,7 +108,7 @@ When an ER-entity is chosen and the option panel is opened it allows for changin
 
 
 ## Options panel
-The options panel is the yellow bar sticking out at the right side of the screen. It exhibits all of the available options. The property-box inside of the panel changes based on which object alternatively functionality is selected (_see section toolbar for more information on single objects/functionality_) 
+The options panel is the yellow bar sticking out at the right side of the screen. It exhibits all of the available options. The property-box inside of the panel changes based on which object alternatively functionality is selected (_see section toolbar for more information on single objects/functionality_). However, if nothing is selected it exhibits options for the diagram such as:
 
 
 ### - Grid
