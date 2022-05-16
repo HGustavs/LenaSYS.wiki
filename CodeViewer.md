@@ -1,9 +1,6 @@
 # Color Scheme - light mode
 
-<a href="https://www.google.com/" target="_blank">![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168618383-af556fdd-4c74-4cc3-b761-0d3797c4c76a.png)</a>
-
-
-
+[CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168618383-af556fdd-4c74-4cc3-b761-0d3797c4c76a.png)
 
 | Category | Used for | Color | hex | Example | Example | Example |
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
@@ -13,8 +10,8 @@
 || Highlighted code | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #ECE4F3 | 
 || Regular code | ![F2F2F2](https://user-images.githubusercontent.com/81631818/166249688-b428a1cc-0216-4eb2-9a92-c44c20d8bcf9.png) | #F2F2F2 |
 || Box header | ![5A5757](https://user-images.githubusercontent.com/81631818/166250042-3957e178-6b71-46c7-b6a6-797ee92e6eb0.png) | #5A5757 |
-|| Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
-|| Logged in<br>Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|
+|| Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
+|| Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|
 || Important words (hover)| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
 | Text colors||||
 || Titles and numbers<br>Important words<br>Buttons| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
