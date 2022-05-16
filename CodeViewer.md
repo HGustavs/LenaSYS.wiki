@@ -1,5 +1,9 @@
 # Color Scheme - light mode
-![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168618383-af556fdd-4c74-4cc3-b761-0d3797c4c76a.png)
+
+<a href="https://www.openstreetmap.org/#map=14/21.0544/105.8194" rel="noreferrer">![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168618383-af556fdd-4c74-4cc3-b761-0d3797c4c76a.png)</a>
+
+
+
 
 | Category | Used for | Color | hex | Example | Example | Example |
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
