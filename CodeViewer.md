@@ -1,5 +1,5 @@
 # Color Scheme - light mode
-![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168611334-4be9c1e9-de8c-4a3e-8eb6-4ba52b3c4e12.png)
+![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168618383-af556fdd-4c74-4cc3-b761-0d3797c4c76a.png)
 
 | Category | Used for | Color | hex | Example | Example | Example |
 | ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
