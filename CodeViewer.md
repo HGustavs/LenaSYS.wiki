@@ -1,6 +1,6 @@
 # Color Scheme - light mode
 
-<a href="https://coolors.co/b8d8d8-7a9e9f-4f6367-eef5db-fe5f55" target="_blank">![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168763934-4fa8cb15-6d6b-4c23-b542-27b8ec3880f3.png)</a>
+<a href="https://coolors.co/b8d8d8-7a9e9f-4f6367-eef5db-fe5f55" rel="noreferrer" target="_blank">![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168763934-4fa8cb15-6d6b-4c23-b542-27b8ec3880f3.png)</a>
 
 
 
