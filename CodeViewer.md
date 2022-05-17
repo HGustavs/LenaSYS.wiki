@@ -1,5 +1,13 @@
 # Color Scheme - light mode - latest version
 
+## Background
+> None of the HTML tag colors can be found in root.
+> | `icons` | `.box`  | `.codeborder` | `header` | `.buttonmenu2` |   
+> | --------| --------| --------------| ---------| ---------------|
+> | #FFFFFF | #F2F2F2 | #614875       | #614875  | #464646        |
+![codeviewer-background-colors](https://user-images.githubusercontent.com/81631818/168793280-d79c12ab-9dcd-4003-9d53-774500730ce9.png)
+
+
 ## HTML tags
 > None of the HTML tag colors can be found in root.
 > | `<script>` | `line numbers` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
