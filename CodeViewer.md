@@ -1,6 +1,7 @@
 # Color Scheme - light mode - latest version
 
 ## HTML tags
+None of the HTML tag colors can be found in root.
 
 > | `<script>` | `line numbers` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
 > | -----------| ---------------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|--------|
