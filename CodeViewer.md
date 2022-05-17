@@ -29,30 +29,6 @@
 
 
 
-# Color Scheme - light mode - previous version
-
-| Category | Used for | Color | hex | Example | Example | Example |
-| ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
-| Background colors||||
-|| Top header<br>Number rows<br>Important words | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | Top header ![image](https://user-images.githubusercontent.com/81631818/166695952-064bbad0-eb1f-4110-b5c2-7547459a508d.png) | Number rows ![image](https://user-images.githubusercontent.com/81631818/166893996-bf503842-8758-4602-bd88-959bf566c241.png) | Important words (?) -- 
-|| Highlighted number rows | ![9569BD](https://user-images.githubusercontent.com/81631818/166241796-aa5ab5ad-3aec-43d9-996e-08e1c8dad16e.png) | #9569BD   |
-|| Highlighted code | ![ECE4F3](https://user-images.githubusercontent.com/81631818/166249134-90037992-521d-4d7c-a3df-a5d845159045.png) | #ECE4F3 | 
-|| Regular code | ![F2F2F2](https://user-images.githubusercontent.com/81631818/166249688-b428a1cc-0216-4eb2-9a92-c44c20d8bcf9.png) | #F2F2F2 |
-|| Box header | ![5A5757](https://user-images.githubusercontent.com/81631818/166250042-3957e178-6b71-46c7-b6a6-797ee92e6eb0.png) | #5A5757 |
-|| Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |
-|| Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|
-|| Important words (hover)| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
-| Text colors||||
-|| Titles and numbers<br>Important words<br>Buttons| ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
-|| Comments| ![645E7D](https://user-images.githubusercontent.com/81631818/166251602-93e9a846-725d-43b3-a418-3267a0b91228.png) | #645E7D|
-|| Data type (Var, Int, etc) | ![B550C7](https://user-images.githubusercontent.com/81631818/166251787-5e909d28-c779-4416-bb18-8fb9b1c01a9a.png) | #B550C7|
-|| Keywords | ![5072C7](https://user-images.githubusercontent.com/81631818/166252030-d756b715-dbe4-46a3-aba7-b954347c026c.png) | #5072C7|
-|| Regular text | ![000000](https://user-images.githubusercontent.com/81631818/166252195-3eacc64e-453b-4c81-9609-7ea89c3ccd06.png) | #000000|
-| Border color||||
-|| Important words | ![FF4444](https://user-images.githubusercontent.com/81631818/166252332-d72524b8-fcc3-40d5-98f4-16a985590c8e.png) | #FF4444|
-| Icon color||||
-|| PNG<br>SVG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|
-
 
 # Color Scheme - Dark mode
 | Category | Used for | Color | Hex | Example | Example | Example
