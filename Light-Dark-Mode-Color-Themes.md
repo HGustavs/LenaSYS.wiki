@@ -5,6 +5,8 @@
 
 > Below guidelines are from previous years and may not be what is used today. Read more about this here: https://github.com/HGustavs/LenaSYS/issues/11977.
 
+> To see the color scheme for code viewer visit this wiki page: https://github.com/HGustavs/LenaSYS/wiki/CodeViewer.
+
 
 
 # Light theme for LenaSYS in general (?)
