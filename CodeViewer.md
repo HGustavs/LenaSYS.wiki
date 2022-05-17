@@ -2,7 +2,15 @@
 
 ## HTML tags
 
+> | `<script>` | `line numbers` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
+> | -----------| ---------------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|--------|
+> | #FF8000    | #D8D8D8        | #0000FF  | #FF0000  | #FF1493    | #0033BB            | #008000   | #941535  | #9932CC | #A3A300 |
+
 <a href="https://coolors.co/b8d8d8-7a9e9f-4f6367-eef5db-fe5f55">![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168763934-4fa8cb15-6d6b-4c23-b542-27b8ec3880f3.png)</a>
+
+
+
+
 
 # Color Scheme - light mode - previous version
 
