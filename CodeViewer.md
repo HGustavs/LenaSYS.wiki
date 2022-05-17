@@ -16,6 +16,14 @@
 
 ![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168781838-a3cdcd60-7c10-4bb5-a61d-d49e7475f240.png) 
 
+## States
+> None of the HTML tag colors can be found in root.
+> | `.impono` | `.impo`               | `.normtext:hover` | `.html .hi` / `.hi:hover`                                               |  
+> | ----------| ----------------------| ------------------| ------------------------------------------------------------------------|
+> | #9569BD   | rgba(186,96,255,0.09) | #rgba(0,0,0,0.1)  | #9569BD                                                                 |
+> |           |                       |                   | class `html`is added in method `highlightHtml()`in file `codeviewer.js` |
+![codeviewer-states (2)](https://user-images.githubusercontent.com/81631818/168824915-f3608e20-aef9-428b-b37f-2218a094a3b8.png)
+
 
 
 
