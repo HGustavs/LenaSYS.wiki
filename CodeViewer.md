@@ -1,4 +1,4 @@
-# Color Scheme - light mode - latest version
+# Color Scheme - light mode
 
 ## Background
 > None of the HTML tag colors can be found in root.
