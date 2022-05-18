@@ -32,34 +32,6 @@
 
 
 
-
-
-
-# Color Scheme - Dark mode
-| Category | Used for | Color | Hex | Example | Example | Example
-| ---------------- | ---------------- | ---------------- | ----------------| ----------------| ----------------| ----------------|
-| Border colors||||
-|| Top navigation bar <br> Row number | ![614875](https://user-images.githubusercontent.com/81631818/166240315-eea3a547-6045-4ac0-a788-eef9458c72d0.png) | #614875 | <img width="374" alt="Skärmavbild 2022-05-04 kl  16 27 52" src="https://user-images.githubusercontent.com/81618770/166703377-6d135704-ad87-43e5-9313-b08f524102d3.png">|<img width="27" alt="Skärmavbild 2022-05-04 kl  16 31 30" src="https://user-images.githubusercontent.com/81618770/166703837-f9051f54-ab6a-4e6c-a690-de6eb781ddb9.png">| BILD..
-|| Codeview navigation bar | ![464646](https://user-images.githubusercontent.com/81631818/166892458-98ace125-aac1-4279-b619-caa4b04da24c.png) | #464646|<img width="257" alt="Skärmavbild 2022-05-04 kl  16 32 38" src="https://user-images.githubusercontent.com/81618770/166704052-3acdd8e7-37eb-4a70-9433-682a976985dc.png">| BILD.. | BILD..
-| Background colors ||||
-|| Description <br> Code <br> Preview | ![121212](https://user-images.githubusercontent.com/81631818/166892587-1f52f5a8-8b80-495f-b2be-50573deeb35f.png) | #121212 |<img width="222" alt="Skärmavbild 2022-05-04 kl  16 33 21" src="https://user-images.githubusercontent.com/81618770/166704239-9e09e223-ff16-4989-8a58-6f618ca104a8.png">| BILD.. | BILD..
-|| Background for example in description  | ![1E1E1E](https://user-images.githubusercontent.com/81631818/166892992-0768d456-a2e7-4ed1-b2e7-2f22ced3dbaf.png) | #1e1e1e |<img width="260" alt="Skärmavbild 2022-05-04 kl  16 34 23" src="https://user-images.githubusercontent.com/81618770/166706673-34f3a692-7cd5-4104-ae2a-b22eb11ed5cd.png">| BILD | BILD
-|| Logged out<br>Log out (hover)| ![C75050](https://user-images.githubusercontent.com/81631818/166250334-a09b7c04-28b4-4e5f-b38e-a27f136e2af7.png) | #C75050 |<img width="103" alt="Skärmavbild 2022-05-04 kl  16 35 50" src="https://user-images.githubusercontent.com/81618770/166705269-180393bc-9281-4b7d-a71a-a8a469ccef77.png">| BILD.. | BILD..
-|| Logged in<br>Log in (hover)| ![50A750](https://user-images.githubusercontent.com/81631818/166250552-dfe46a26-26b7-4b87-8a85-31abf0079cfc.png) | #50A750|<img width="83" alt="Skärmavbild 2022-05-04 kl  16 36 47" src="https://user-images.githubusercontent.com/81618770/166705353-45e60d79-5cba-4c5d-b682-f97587fc474f.png">| BILD | BILD
-|| Select words in code | ![5B789C](https://user-images.githubusercontent.com/81631818/166893108-a4336343-d275-4b56-9904-548ccd8629da.png) | #5b789c|<img width="141" alt="Skärmavbild 2022-05-04 kl  16 39 56" src="https://user-images.githubusercontent.com/81618770/166705506-0db44027-e432-432a-8398-e3c185fdaf7e.png">| BILD | BILD
-| Text colors||||
-|| Text in description (with 87% opacity) | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|<img width="367" alt="Skärmavbild 2022-05-04 kl  16 47 06" src="https://user-images.githubusercontent.com/81618770/166707279-8d7f9459-0a93-4ff8-8a41-f21c14a51cb5.png">| BILD | BILD
-|| Text in navigation bar | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|<img width="144" alt="Skärmavbild 2022-05-04 kl  16 52 01" src="https://user-images.githubusercontent.com/81618770/166708185-4a102083-df3b-43c4-a14d-896dec839a76.png">| BILD | BILD
-| Tag colors||||
-|| HTML| ![EF9A9A](https://user-images.githubusercontent.com/81631818/166893319-eaf6e050-bfe5-4355-b220-c8325d9d5ae9.png) | #EF9A9A |<img width="90" alt="Skärmavbild 2022-05-04 kl  16 53 12" src="https://user-images.githubusercontent.com/81618770/166708525-d83bf3ce-1321-43fc-bee0-080150eacbb4.png">| BILD | BILD
-|| Head | ![90CAF9](https://user-images.githubusercontent.com/81631818/166893399-26fef405-d498-41fd-a78b-229921ec27e3.png) | #90caf9|<img width="92" alt="Skärmavbild 2022-05-04 kl  16 53 16" src="https://user-images.githubusercontent.com/81618770/166708568-2790c833-a746-42ba-8677-33534e7bd8d7.png">| BILD | BILD
-|| Style | ![90CAF9](https://user-images.githubusercontent.com/81631818/166893416-9fd94a6b-0ba1-4abf-9b42-ad4c47d12581.png) | #90caf9|<img width="92" alt="Skärmavbild 2022-05-04 kl  16 53 20" src="https://user-images.githubusercontent.com/81618770/166708625-4790ea66-666b-42d2-84cf-832895a4ca0d.png">| BILD | BILD
-|| Body | COLOR IMG | - | BILD | BILD | BILD
-|| Script | COLOR IMG | - | BILD | BILD | BILD
-| Icon color||||
-|| PNG<br>SVG | ![FFFFFF](https://user-images.githubusercontent.com/81631818/166250726-09c1b98e-30a5-4690-aba8-70e9df2125a1.png) | #FFFFFF|<img width="255" alt="Skärmavbild 2022-05-04 kl  16 44 37" src="https://user-images.githubusercontent.com/81618770/166706492-ea7a8669-c4f7-4de1-9a3c-e498ed056cbf.png">| BILD | BILD
-
-<br><br>
 # Mock-up for CodeViewer in dark mode. 
 <img width="720" alt="correct" src="https://user-images.githubusercontent.com/81618770/165704031-9d8d2bcf-fa22-4114-b2c3-2a23933601fb.png"> <br> Reference issue: https://github.com/HGustavs/LenaSYS/issues/11449. 
 
