@@ -5,22 +5,21 @@
 > | `icons` | `.box`  | `.codeborder` | `header` | `.buttonmenu2` |   
 > | --------| --------| --------------| ---------| ---------------|
 > | #FFFFFF | #F2F2F2 | #614875       | #614875  | #464646        |
-![codeviewer-background-colors](https://user-images.githubusercontent.com/81631818/168793280-d79c12ab-9dcd-4003-9d53-774500730ce9.png)
+![backgrounds](https://user-images.githubusercontent.com/81631818/168992651-12b1f5d0-5423-4700-b028-a9e3ad831752.png)
 
 ## Constant elements
 > | `line numbers` | `icons`                       |
 > | ---------------| ------------------------------|
 > | #D8D8D8        | #FFFFFF                       |
 > |                | color is set in the .svg file |
-![codeviewer_static_elements](https://user-images.githubusercontent.com/81631818/168982146-0c2b7cbf-b1c9-4549-9c98-90a4da86139e.png)
-
+![constants](https://user-images.githubusercontent.com/81631818/168992708-5cdb990f-571e-44d3-a5c6-a23ab435f737.png)
 
 ## HTML tags
 > None of the HTML tag colors can be found in root.
 > | `<script>` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
 > | -----------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|--------|
 > | #FF8000    | #0000FF  | #FF0000  | #FF1493    | #0033BB            | #008000   | #941535  | #9932CC | #A3A300 |
-![codeviewer_html-tags](https://user-images.githubusercontent.com/81631818/168983139-950d8ecc-ef9e-41bb-8a6f-9fb14aab2201.png)
+![html-tags](https://user-images.githubusercontent.com/81631818/168992753-cf563c25-a001-42fe-9158-5c24960addab.png)
 
 ## States
 > None of the HTML tag colors can be found in root.
@@ -28,7 +27,7 @@
 > | ----------| ----------------------| ------------------| ------------------------------------------------------------------------|
 > | #9569BD   | rgba(186,96,255,0.09) | #rgba(0,0,0,0.1)  | #9569BD                                                                 |
 > |           |                       |                   | class `html`is added in method `highlightHtml()`in file `codeviewer.js` |
-![codeviewer-states (2)](https://user-images.githubusercontent.com/81631818/168824915-f3608e20-aef9-428b-b37f-2218a094a3b8.png)
+![states](https://user-images.githubusercontent.com/81631818/168992781-1b9563ba-ebdd-4741-95b9-b13ec803a903.png)
 
 
 
