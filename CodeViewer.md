@@ -17,11 +17,10 @@
 
 ## HTML tags
 > None of the HTML tag colors can be found in root.
-> | `<script>` | `line numbers` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
-> | -----------| ---------------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|--------|
-> | #FF8000    | #D8D8D8        | #0000FF  | #FF0000  | #FF1493    | #0033BB            | #008000   | #941535  | #9932CC | #A3A300 |
-
-![CodeViewer-color_scheme-light_mode](https://user-images.githubusercontent.com/81631818/168781838-a3cdcd60-7c10-4bb5-a61d-d49e7475f240.png) 
+> | `<script>` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
+> | -----------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|--------|
+> | #FF8000    | #0000FF  | #FF0000  | #FF1493    | #0033BB            | #008000   | #941535  | #9932CC | #A3A300 |
+![codeviewer_html-tags](https://user-images.githubusercontent.com/81631818/168983139-950d8ecc-ef9e-41bb-8a6f-9fb14aab2201.png)
 
 ## States
 > None of the HTML tag colors can be found in root.
