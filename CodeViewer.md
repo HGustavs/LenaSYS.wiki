@@ -12,7 +12,8 @@ Below is the currently implemented color schemes for both light mode (left png) 
 > | theme | `line numbers` | `icons`                       |
 > | ------| ---------------| ------------------------------|
 > | light | #D8D8D8        | #FFFFFF                       |
-> | dark  |                | color is set in the .svg file |
+> | dark  |                |                               |
+> |       |                | color is set in the .svg file |
 ![constants](https://user-images.githubusercontent.com/81631818/168992708-5cdb990f-571e-44d3-a5c6-a23ab435f737.png)
 
 ## HTML tags
