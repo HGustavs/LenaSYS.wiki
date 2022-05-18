@@ -9,25 +9,25 @@ Below is the currently implemented color schemes for both light mode (left png) 
 ![backgrounds](https://user-images.githubusercontent.com/81631818/168992651-12b1f5d0-5423-4700-b028-a9e3ad831752.png)
 
 ## Constant elements
-> | `line numbers` | `icons`                       |
-> | ---------------| ------------------------------|
-> | #D8D8D8        | #FFFFFF                       |
-> |                | color is set in the .svg file |
+> | theme | `line numbers` | `icons`                       |
+> | ------| ---------------| ------------------------------|
+> | light | #D8D8D8        | #FFFFFF                       |
+> | dark  |                | color is set in the .svg file |
 ![constants](https://user-images.githubusercontent.com/81631818/168992708-5cdb990f-571e-44d3-a5c6-a23ab435f737.png)
 
 ## HTML tags
-> None of the HTML tag colors can be found in root.
-> | `<script>` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`    |    
-> | -----------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|--------|
-> | #FF8000    | #0000FF  | #FF0000  | #FF1493    | #0033BB            | #008000   | #941535  | #9932CC | #A3A300 |
+> | theme | `<script>` | `<link>` | `<html>` | `<header>` | `attribute values` | `<title>` | `<body>` | `<h1>`   | `p`     |    
+> | ------| -----------| ---------| ---------| -----------| -------------------| ----------| ---------|----------|---------|
+> | light | #FF8000    | #0000FF  | #FF0000  | #FF1493    | #0033BB            | #008000   | #941535  | #9932CC  | #A3A300 |
+> | dark  |            |          |          |            |                    |           |          |          |         |
 ![html-tags](https://user-images.githubusercontent.com/81631818/168992753-cf563c25-a001-42fe-9158-5c24960addab.png)
 
 ## States
-> None of the HTML tag colors can be found in root.
-> | `.impono` | `.impo`               | `.normtext:hover` | `.html .hi` / `.hi:hover`                                               |  
-> | ----------| ----------------------| ------------------| ------------------------------------------------------------------------|
-> | #9569BD   | rgba(186,96,255,0.09) | #rgba(0,0,0,0.1)  | #9569BD                                                                 |
-> |           |                       |                   | class `html`is added in method `highlightHtml()`in file `codeviewer.js` |
+> | theme | `.impono` | `.impo`               | `.normtext:hover` | `.html .hi` / `.hi:hover`                                               |  
+> | ------| ----------| ----------------------| ------------------| ------------------------------------------------------------------------|
+> | light | #9569BD   | rgba(186,96,255,0.09) | #rgba(0,0,0,0.1)  | #9569BD                                                                 |
+> | dark  |           |                       |                   |                                                                         |
+> |       |           |                       |                   | class `html`is added in method `highlightHtml()`in file `codeviewer.js` |
 ![states](https://user-images.githubusercontent.com/81631818/168992781-1b9563ba-ebdd-4741-95b9-b13ec803a903.png)
 
 
