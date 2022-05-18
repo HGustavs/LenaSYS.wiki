@@ -1,4 +1,6 @@
 # Color Schemes
+Following is only color schemes for codeviewer. To see the the color schemes for LenaSYS in general see https://github.com/HGustavs/LenaSYS/wiki/Light-Dark-Mode-Color-Themes.
+
 Below is the currently implemented color schemes for both light mode (left png) and dark mode (right png). If there are no marks on the png on the right it means that there are no differences compared to the light theme.
 
 ## Background
