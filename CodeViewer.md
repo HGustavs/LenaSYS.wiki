@@ -5,7 +5,7 @@ Below is the currently implemented color schemes for both light mode (left png) 
 > | theme | `icons` | `.box`  | `.codeborder` | `header` | `.buttonmenu2` |   
 > | ------| --------| --------| --------------| ---------| ---------------|
 > | light | #FFFFFF | #F2F2F2 | #614875       | #614875  | #464646        |
-> | dark  |         |         |               |          |                |
+> | dark  |         | #121212 |               |          |                |
 ![backgrounds](https://user-images.githubusercontent.com/81631818/168992651-12b1f5d0-5423-4700-b028-a9e3ad831752.png)
 
 ## Constant elements
