@@ -1,4 +1,5 @@
-# Color Scheme - light mode
+# Color Schemes
+Below is the currently implemented color schemes for both light mode (left png) and dark mode (right png). If there are no marks on the png on the right it means that there are no differences compared to the light theme.
 
 ## Background
 > None of the HTML tag colors can be found in root.
