@@ -34,6 +34,7 @@ The templates column in duggaed shows which file a dugga is using.
 24. shapes_dugga
 25. transforms-dugga
 26. XMLAPI.report1
+27. svg-dugga (see Revision 2)
 
 ### List of non dugga files in templates - used by Webbprogrammering of type "code"
 1. exampledugga, exampledugga1, ...., exampledugga7(most likely the HTML5 example 1-8)
@@ -52,7 +53,7 @@ The templates column in duggaed shows which file a dugga is using.
 Many duggas are not completly unique. In the case that there are two duggas in one showcase it means that they most likely have a lot of code in common and one of them was created as a split of the other. They aren't exactly the same but for this showcase the functionality mentioned is the same for both of them.
 
 
-### 3d-dugga & dugga5
+### 3d-dugga & dugga5 (see Revision 2 for updates)
 Images are taken from the Demo-Course, 3D Dugga which uses the 3d-dugga template
 #### The dugga page view
 ![3d_dugga](https://user-images.githubusercontent.com/102533453/168563636-7fd16bd7-b6a9-49c0-b045-50bcb3e85b29.png)
@@ -84,7 +85,7 @@ userAnswer like
 VALUES ('78','2','1','3','2002',NULL,NULL,'2 97732 2002 01010101 5 5 1366 768 1349 662','2015-01-15 09:12:51',NULL,'97732',NULL,1,0,NULL,'0',NULL,'0',NULL,NULL,NULL,'0','n4nPEAJs','UWbvbEQ','1','2');`
 ***
 
-### boxmodell
+### boxmodell (see Revision 2 for updates)
 Images are taken from Demo-Course, Boxmodell
 #### The dugga page view
 ![box_page](https://user-images.githubusercontent.com/102533453/168573946-b09bf51c-f43f-402c-87c9-6f35e6fafc45.png)
@@ -197,7 +198,7 @@ VALUES ('44','2','9','17','2014',NULL,NULL,'2 97732 2014 17 C,','2018-05-17 10:2
 ***
 
 ### Duggas without a dedicated write up
-Not all duggas got a dedicated write up. This is mainly because they are missing functionality or they can't be clearly tested. The ones that could be tested is those belonging to this section of code in testdata.sql. there is another section of code for variants inside demoCourseData.sql which contain the rest of the variants. Those remaining variants mainly use placeholders since there isn't any functionality yet developed for them. 
+Not all duggas got a dedicated write up. This is mainly because they are missing functionality or they can't be clearly tested. The ones that could be tested is those belonging to this section of code in testdata.sql. There is another section of code for variants inside demoCourseData.sql which contain the rest of the variants. Those remaining variants mainly use placeholders since there isn't any functionality yet developed for them (not true see Revision 2 below). 
 ~~~
 INSERT INTO variant (vid,quizID,param,variantanswer,modified,creator) VALUES (1,1,'{\"tal\":\"2\"}','{"danswer":\"00000010 0 2\"}',NOW(),2);
 INSERT INTO variant (vid,quizID,param,variantanswer,modified,creator) VALUES (2,1,'{\"tal\":\"5\"}','{\"danswer\":\"00000101 0 5\"}',NOW(),2);
@@ -238,3 +239,47 @@ INSERT INTO variant (vid,quizID,param,modified,creator) VALUES (23,12,'{\"target
 * shapes_dugga  - blank
 * XMLAPI.report1 - like generic_dugga_file_recieve
 
+### Revision 2
+More duggas now function because they have parameters or that the errors preventing them executing were fixed.
+Some duggas contain documentation in their javascript file in order to get the dugga to function properly. Here are some sql queries that will work for that dugga
+
+#### 3d-dugga & dugga5
+~~~
+3d-dugga:
+INSERT INTO variant (vid,quizID,param,variantanswer,modified,creator) VALUES (24,13,'{"vertice":[{"x":"200","y":"200","z":"0"},{"x":"-400","y":"-400","z":"0"},{"x":"400","y":"-400","z":"0"}],"triangles":["0,1,2"]}','{Variant}',NOW(),2);
+dugga5:
+INSERT INTO variant (vid,quizID,param,variantanswer,modified,creator) VALUES (37,26,'{"vertice":[{"x":"400","y":"0","z":"0"},{"x":"-400","y":"0","z":"0"},{"x":"400","y":"0","z":"0"},{"x":"400","y":"0","z":"-800"}],"triangles":["0,1,2","1,2,3"]}','{Variant}',NOW(),2);
+~~~
+dugga5:
+![dugga5](https://user-images.githubusercontent.com/102533453/169813060-1bcd4582-6cd3-4a81-aca0-efef82039e90.png)
+It is possible to click the canvas in order enable the animations.
+
+***
+
+#### boxmodell
+~~~
+INSERT INTO variant (vid,quizID,param,modified,creator) VALUES (26,15,'{"instructions":"Move and resize the box with id greger until it matches the required format.","query":"Make the greger-box 100px x 100px and with a 25px left side margin and 50px bottom padding"}',NOW(),2);
+~~~
+boxmodell:
+![box_dugga](https://user-images.githubusercontent.com/102533453/169813671-f3b9a3df-1dfc-4da8-8934-c703c003b992.png)
+The dugga previously did not work due to an error when trying to access an undefined variable. This dugga is still missing proper parameters and the ones in the javascript don't appear to be what is needed for the dugga to function.
+
+***
+
+#### svg-dugga
+~~~
+INSERT INTO variant (vid,quizID,param,variantanswer,modified,creator) VALUES (50,39,'{\"variant\":\"SVG-Dugga\"}','{Variant}',NOW(),2);
+
+INSERT INTO userAnswer (aid,cid,quiz,variant,moment,grade,uid,useranswer,submitted,marked,vers,creator,score,timesGraded,timeUsed,totalTimeUsed,stepsUsed,totalStepsUsed,feedback,gradeExpire,gradeLastExported,seen_status,hash,password, timesSubmitted, timesAccessed) 
+VALUES ('109','1894','39','50','3028',NULL,NULL,'1894 52432 3028 |#=#|<h3 style="font-family: Arial, Sans-Serif">Default userAnswer loaded</h3>\n<svg viewBox="0 0 225 150" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMidYMin meet">\n   <rect x="0" y="0" width="225" height="150" fill="blue" />\n   <line x1="0" y1="75" x2="225" y2="75" stroke="yellow" stroke-width="15" />\n   <rect x="70" y="0" width="15" height="150" fill="yellow" />\n</svg> |#=#|Default svg. hash: 9988961D hashpw: b76870c9 |#=#|9988961D','2022-05-19 14:17:02',NULL,'52432',NULL,NULL,0,NULL,'0',NULL,'0',NULL,NULL,NULL,'0','9988961D','b76870c9','1','1');
+~~~
+
+svg-dugga
+![svg_dugga](https://user-images.githubusercontent.com/102533453/169815052-f6441022-aed1-4f41-8332-a7b1b6695a81.png)
+
+Dropdown menu
+![svg_dropdown](https://user-images.githubusercontent.com/102533453/169815061-6d9510db-9a80-474c-ba61-8e0a2970339f.png)
+
+The dropdown menu contains 8 default items created in the javascript file and if the user is a superuser or if they have submitted an answer there is also a 9th option with the name of the users hash. 
+
+Important note is that the useranswer is devided in four parts with the string |#=#| this is used to seperate the different parts of the useranswer from each other. The first part is information added to the userAnswer in dugga.js which contain information like course id, course version and moment id and ends when the first |#=#| appears. The second part is the svg editor which starts at the first |#=#| character and ends at the second, the third part is the css editor and the final part is the name or hash of the submission. Thus the order is `[info] |#=#| [svg editor] |#=#| css editor |#=#| hash/name`. It would have been possible to use more conventional naming to devide the sections but using a certain identical string makes it possible to use the javascript split function to easily get the blocks without complicated regex.
