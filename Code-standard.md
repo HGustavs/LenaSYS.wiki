@@ -40,7 +40,7 @@ Execution Order
 var retdata;
 var tokens = [];            			// Array to hold the tokens.  <-- we declare arrays with [] comment for important data
 var dmd=0;
-var isdropped=false;   <-- We use false for false and not 0 or null 
+var isDropped=false;   // We use false for false and not 0 or null 
 var genSettingsTabMenuValue = "wordlist";
 var codeSettingsTabMenuValue = "implines";				
 var querystring = parseGet(); 		// Reads data from url get link <-- all comments are on the same column vertically
