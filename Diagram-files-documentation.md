@@ -17,7 +17,7 @@ This file is also in charge of creating a container where the elements get added
 There is also a options panel on the right side of the screen that similarly to the tollbar have buttons that are clickable.
 
 ## diagram.js
-This file mainly manages user inputs as well as initializing different properties in the diagram in Diagram Dugga. The user inputs range from keyboard shortcuts for the toolbar buttons and actions on the diaram canvas involving the mouse. Mouse actions such as clicking an element, clicking and draging an element, etc.
+This file mainly manages user inputs as well as initializing different properties in the diagram in Diagram Dugga. The user inputs range from keyboard shortcuts for the toolbar buttons and actions on the diagram canvas involving the mouse. Mouse actions such as clicking an element, clicking and dragging an element, etc. More extensive documentation at [Extended documentation diagram.js](https://github.com/HGustavs/LenaSYS/wiki/Extended-documentation-diagram.js).
 
 
 # diagram_IOHandler suit
