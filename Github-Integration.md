@@ -5,8 +5,8 @@ lorem
 ## Contents
 
 #### Integration
-* [Create new course](#create-new-course)
-* [Update entire course](#update-entire-course)
+* [Create New Course](#create-new-course)
+* [Update Course](#update-entire-course)
 * Update moment
 * Update code example
 
@@ -19,7 +19,7 @@ lorem
 
 ## Integration
 
-### Create new course
+### Create New Course
 
 When a new course is created with a github URL, the function fetchLatestCommit in courseed.js runs. 
 
@@ -45,7 +45,7 @@ Once that is done, getCourseID saves the latest commit as a variable. It then ch
 
 insertIntoSQLite takes the course id, URL and latest commit and inserts them into the table gitRepos in the SQLite database. If this fails an error message will be displayed. 
 
-### Update entire course
+### Update Course
 
 To update a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to getLatestCommit.php. If the post fails, error messages are shown.
 
