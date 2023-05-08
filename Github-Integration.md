@@ -47,7 +47,7 @@ insertIntoSQLite takes the course id, URL and latest commit and inserts them int
 
 ### Update entire course
 
-By updating a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to getLatestCommit.php. If the post fails, error messages are shown.
+To update a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to getLatestCommit.php. If the post fails, error messages are shown.
 
 #### refreshGithubRepo()
 
