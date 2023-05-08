@@ -1,0 +1,76 @@
+## Overview
+
+lorem
+
+## Contents
+
+#### Integration
+* [Create new course](#create-new-course)
+* [Update entire course](#update-entire-course)
+* Update moment
+* Update code example
+
+#### SQLite
+* 
+#### Markdown 
+* 
+
+***
+
+## Integration
+
+### Create new course
+
+When a new course is created with a github URL, the function fetchLatestCommit in courseed.js runs. 
+
+#### fetchLatestCommit()
+
+fetchLatestCommit takes the URL inserted by the user and sends it with a POST to getLatestCommit.php. As an action it sends the value getCourseID. There are also error functions that will notify the user if the POST would be unsuccessful.
+
+The URL is then sent to getLatestCommit.php, which receives the URL and the action value to call the function getCourseID. 
+
+#### getCourseID()
+
+getCourseID starts by selecting the course id from the course that was recently created and added into the MySQL database. To find this the query uses the URL that was sent to getLatestCommit.php. To make this query we have to bind the parameters (the URL). But because of the way the URL is handled in MySQL databases we first have to translate it by changing all the “/” signs to “& #47;”. This way the query will be able to find a match in the database and select the requested course id. The course id is then saved in a variable.
+The next step is then to get the latest commit from the URL. This is done in the function getCommit.
+
+#### getCommit()
+
+The getCommit function uses php DomDocument to get the file contents from the URL. It then looks through the entire file, searching for all elements that are of the type <a>. For each of these elements, it gets the class attribute and then compares it with a specified class name. If there’s a match, it gets the href attribute and saves it as a variable.
+If the value is valid, a part of the link is replaced (using a regex) with nothing. This is because we only want to save the numbers and letters that represent the latest commit that has been done in the repo. This value is then returned.  
+
+Once that is done, getCourseID saves the latest commit as a variable. It then checks if both the course id and the latest commits are valid. If that’s the case, it then sends the course id, latest commit and the URL to the SQLite database with the function insertIntoSQLite. If both values are not valid, it will display error messages. 
+
+#### insertIntoSQLite()
+
+insertIntoSQLite takes the course id, URL and latest commit and inserts them into the table gitRepos in the SQLite database. If this fails an error message will be displayed. 
+
+### Update entire course
+
+By updating a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to getLatestCommit.php. If the post fails, error messages are shown.
+
+#### refreshGithubRepo()
+
+In getLatestCommit.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by selecting the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function getCommit (as described above) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
+If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in FetchGithubRepo.php is called, refreshing the metadata of the course (this is what fetches and updates all the files from github in the course). 
+
+***
+
+## Fetch
+
+FetchGithubRepo.js and FetchGithubRepo.php is used to fetch data from github. The php file uses a github link to fetch the data. The link is then translated and split up in four parts, the fourth part is then used to create directory for the repo. We use a foreach loop to go through all the directories and files. We create new directories in the loop and store the files in the correct directory. Finally we insert the repo into the sqlite database.
+
+## Database
+
+In basic.php there is a function that creates a .db file and writes sqlite code in that same file. That sqlite is used for storing the information from the fetched github repo.
+RegEx for markdown
+
+We implemented regex for github markdown style in markdown.js.
+
+## Frontend
+
+We added refresh buttons to courses in sectioned.js. The buttons that are going to be used to re-download the github repo/github files but only the changes that don’t already exist.
+
+## Create course
+
+Added a field when creating a new course where you can add a github link in courseed.php. This link is then sent to FetchGithubRepo.php with the use of a function in courseed.js.
