@@ -31,7 +31,7 @@ The URL is then sent to getLatestCommit.php, which receives the URL and the acti
 
 #### getCourseID()
 
-getCourseID starts by selecting the course id from the course that was recently created and added into the MySQL database. To find this the query uses the URL that was sent to getLatestCommit.php. To make this query we have to bind the parameters (the URL). But because of the way the URL is handled in MySQL databases we first have to translate it by changing all the “/” signs to “& #47;”. This way the query will be able to find a match in the database and select the requested course id. The course id is then saved in a variable.
+getCourseID starts by selecting the course id from the course that was recently created and added into the MySQL database. To find this the query uses the URL that was sent to getLatestCommit.php. To make this query we have to bind the parameters (the URL). But because of the way the URL is handled in MySQL databases we first have to translate it by changing all the “/” signs to “& #47;” (without spaces). This way the query will be able to find a match in the database and select the requested course id. The course id is then saved in a variable.
 The next step is then to get the latest commit from the URL. This is done in the function getCommit.
 
 #### getCommit()
