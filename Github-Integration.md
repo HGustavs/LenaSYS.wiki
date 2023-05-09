@@ -11,7 +11,7 @@ lorem
 * Update code example
 
 #### SQLite
-In this picture every small circle is a coulmn and the big ones are tables
+*In this picture every small circle is a coulmn and the big ones are tables
 [Tables and columns](https://user-images.githubusercontent.com/102599614/236859351-088624a4-bd36-4e12-8b5d-4635d922543e.png)
 #### Markdown 
 * 
