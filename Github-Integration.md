@@ -1,3 +1,6 @@
+Link to the documentation template: [Template Markdown](https://github.com/HGustavs/LenaSYS/blob/g3-2023-v6/github_integration_doc_template.md)
+*This link needs to be changed once the v6 branch has been merged into master!*
+
 ## Overview
 
 lorem
