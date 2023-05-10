@@ -11,8 +11,8 @@ lorem
 * Update code example
 
 #### SQLite
-*In this picture every small circle is a coulmn and the big ones are tables
-[Tables and columns](https://user-images.githubusercontent.com/102599614/236859351-088624a4-bd36-4e12-8b5d-4635d922543e.png)
+* [Tables and columns](#tables-and-columns)
+
 #### Markdown 
 * 
 
@@ -26,13 +26,13 @@ When a new course is created with a github URL, the function fetchLatestCommit i
 
 #### fetchLatestCommit()
 
-fetchLatestCommit takes the URL inserted by the user and sends it with a POST to getLatestCommit.php. As an action it sends the value getCourseID. There are also error functions that will notify the user if the POST would be unsuccessful.
+fetchLatestCommit takes the URL inserted by the user and sends it with a POST to gitcommitService.php. As an action it sends the value getCourseID. There are also error functions that will notify the user if the POST would be unsuccessful.
 
-The URL is then sent to getLatestCommit.php, which receives the URL and the action value to call the function getCourseID. 
+The URL is then sent to gitcommitService.php, which receives the URL and the action value to call the function getCourseID. 
 
 #### getCourseID()
 
-getCourseID starts by selecting the course id from the course that was recently created and added into the MySQL database. To find this the query uses the URL that was sent to getLatestCommit.php. To make this query we have to bind the parameters (the URL). But because of the way the URL is handled in MySQL databases we first have to translate it by changing all the “/” signs to “& #47;” (without spaces). This way the query will be able to find a match in the database and select the requested course id. The course id is then saved in a variable.
+getCourseID starts by selecting the course id from the course that was recently created and added into the MySQL database. To find this the query uses the URL that was sent to gitcommitService.php. To make this query we have to bind the parameters (the URL). But because of the way the URL is handled in MySQL databases we first have to translate it by changing all the “/” signs to “& #47;” (without spaces). This way the query will be able to find a match in the database and select the requested course id. The course id is then saved in a variable.
 The next step is then to get the latest commit from the URL. This is done in the function getCommit.
 
 #### getCommit()
@@ -48,12 +48,18 @@ insertIntoSQLite takes the course id, URL and latest commit and inserts them int
 
 ### Update Course
 
-To update a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to getLatestCommit.php. If the post fails, error messages are shown.
+To update a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to gitcommitService.php. If the post fails, error messages are shown.
 
 #### refreshGithubRepo()
 
-In getLatestCommit.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by selecting the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function getCommit (as described above) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
+In gitcommitService.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by selecting the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function getCommit (as described above) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
 If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in FetchGithubRepo.php is called, refreshing the metadata of the course (this is what fetches and updates all the files from github in the course). 
+
+## SQLite
+
+### Tables and Columns
+In this picture every small circle is a coulmn and the big ones are tables:
+![](https://user-images.githubusercontent.com/102599614/236859351-088624a4-bd36-4e12-8b5d-4635d922543e.png)
 
 ***
 
