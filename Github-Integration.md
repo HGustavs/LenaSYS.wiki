@@ -37,7 +37,7 @@ The next step is then to get the latest commit from the URL. This is done in the
 
 #### getCommit()
 
-The getCommit function uses php DomDocument to get the file contents from the URL. It then looks through the entire file, searching for all elements that are of the type <a>. For each of these elements, it gets the class attribute and then compares it with a specified class name. If there’s a match, it gets the href attribute and saves it as a variable.
+The getCommit function uses php DomDocument to get the file contents from the URL. It then looks through the entire file, searching for all elements that are of the type <a>. For each of these elements, it gets the class attribute and then compares it with a specified class name. **Note: If the HTML structure changes on github.com, this needs to be updated as well, or this will break.** If there’s a match, it gets the href attribute and saves it as a variable.
 If the value is valid, a part of the link is replaced (using a regex) with nothing. This is because we only want to save the numbers and letters that represent the latest commit that has been done in the repo. This value is then returned.  
 
 Once that is done, getCourseID saves the latest commit as a variable. It then checks if both the course id and the latest commits are valid. If that’s the case, it then sends the course id, latest commit and the URL to the SQLite database with the function insertIntoSQLite. If both values are not valid, it will display error messages. 
