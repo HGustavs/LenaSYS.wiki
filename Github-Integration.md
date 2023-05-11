@@ -9,7 +9,8 @@ lorem
 
 #### Integration
 * [Create New Course](#create-new-course)
-* [Update Course](#update-entire-course)
+* [Refresh Github Repo in Course](#refresh-github-repo-in-course)
+* [Update Github URL in Course](#update-github-url-in-course)
 * Update moment
 * Update code example
 
@@ -43,20 +44,42 @@ The next step is then to get the latest commit from the URL. This is done in the
 The getCommit function uses php DomDocument to get the file contents from the URL. It then looks through the entire file, searching for all elements that are of the type <a>. For each of these elements, it gets the class attribute and then compares it with a specified class name. **Note: If the HTML structure changes on github.com, this needs to be updated as well, or this will break.** If there’s a match, it gets the href attribute and saves it as a variable.
 If the value is valid, a part of the link is replaced (using a regex) with nothing. This is because we only want to save the numbers and letters that represent the latest commit that has been done in the repo. This value is then returned.  
 
-Once that is done, getCourseID saves the latest commit as a variable. It then checks if both the course id and the latest commits are valid. If that’s the case, it then sends the course id, latest commit and the URL to the SQLite database with the function insertIntoSQLite. If both values are not valid, it will display error messages. 
+Once that is done, [getCourseID](#getcourseid) saves the latest commit as a variable. It then checks if both the course id and the latest commits are valid. If that’s the case, it then sends the course id, latest commit and the URL to the SQLite database with the function insertIntoSQLite. If both values are not valid, it will display error messages. 
 
 #### insertIntoSQLite()
 
 insertIntoSQLite takes the course id, URL and latest commit and inserts them into the table gitRepos in the SQLite database. If this fails an error message will be displayed. 
 
-### Update Course
+### Refresh Github Repo in Course
 
-To update a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to gitcommitService.php. If the post fails, error messages are shown.
+To refresh a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to gitcommitService.php. If the post fails, error messages are shown.
 
 #### refreshGithubRepo()
 
 In gitcommitService.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by selecting the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function getCommit (as described above) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
 If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in FetchGithubRepo.php is called, refreshing the metadata of the course. 
+
+### Update Github URL in Course
+
+To update a github URL, press the cogwheel icon next to the coursename on the homepage (courseed.php) and enter the new URL. 
+
+When a course is updated with a new Github URL, through the edit course window, the function updateGithubRepo in courseed.js runs.
+
+#### updateGithubRepo() <-- In courseed.js
+
+updateGithubRepo takes the URL and the course id inserted by the user and sends it with a POST to gitcommitService.php. As an action it sends the value updateGithubRepo. There are also error functions that will notify the user if the POST would be unsuccessful.
+
+The URL is then sent to gitcommitService.php, which receives the URL, the course id and the action value to call the function updateGithubRepo.
+
+#### updateGithubRepo() <-- In gitcommitService.php
+
+updateGithubRepo starts by calling the function [clearGitFiles](#cleargitfiles), to clear the gitFiles table in the SQLite database. updateGithubRepo then makes a UPDATE to the gitRepos table in SQLite, changing the last commit and the github URL to the ones sent from the update function in courseed.js.
+
+If the UPDATE was successful, it calls the bfs function in FetchGithubRepo.php with the option parameter "REFRESH".
+
+#### clearGitFiles()
+
+clearGitFiles is run in the function [updateGithubRepo](#updategithubrepo----in-gitcommitservicephp) above, where it takes a course id as a parameter. It simply erases all of the metadata from the table gitFiles in the SQLite database for the row that matches the received course id. 
 
 ## SQLite
 
