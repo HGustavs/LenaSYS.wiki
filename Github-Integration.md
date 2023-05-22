@@ -108,17 +108,17 @@ In this picture every small circle is a coulmn and the big ones are tables:
 
 FetchGithubRepo.js and FetchGithubRepo.php is used to fetch data from github. The php file uses a github link to fetch the data. The link is then translated and split up in four parts, the fourth part is then used to create directory for the repo. We use a foreach loop to go through all the directories and files. We create new directories in the loop and store the files in the correct directory. Finally we insert the repo into the sqlite database.
 
-#### bfs
+#### bfs()
 
-#### getGitHubURL
+#### getGitHubURL()
 
-#### insertToFileLink
+#### insertToFileLink()
 
-#### insertToMetaData
+#### insertToMetaData()
 
-#### downloadToWebServer
+#### downloadToWebServer()
 
-#### getIndexFile
+#### getIndexFile()
 
 ## Database
 
