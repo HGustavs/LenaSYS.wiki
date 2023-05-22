@@ -1,5 +1,4 @@
-Link to the documentation template: [Template Markdown](https://github.com/HGustavs/LenaSYS/blob/g3-2023-v6/github_integration_doc_template.md)
-*This link needs to be changed once the v6 branch has been merged into master!*
+Link to the documentation template: [Template Markdown](https://github.com/HGustavs/LenaSYS/blob/master/github_integration_doc_template.md)
 
 ## Overview
 
@@ -9,7 +8,7 @@ lorem
 
 #### Integration
 * [Create New Course](#create-new-course)
-* [Refresh Github Repo in Course](#refresh-github-repo-in-course)
+* [Download Github Repo in Course](#download-github-repo-in-course)
 * [Update Github URL in Course](#update-github-url-in-course)
 * Update moment
 * Update code example
@@ -30,15 +29,15 @@ When a new course is created with a github URL, the function fetchLatestCommit i
 
 #### fetchLatestCommit()
 
-fetchLatestCommit takes the URL inserted by the user and sends it with a POST to gitcommitService.php. As an action it sends the value getCourseID. There are also error functions that will notify the user if the POST would be unsuccessful.
+fetchLatestCommit takes the URL inserted by the user and sends it with a POST to gitcommitService.php. As an action it sends the value [getCourseID](#getcourseid). There are also error functions that will notify the user if the POST would be unsuccessful.
 
-The URL is then sent to gitcommitService.php, which receives the URL and the action value to call the function getCourseID. 
+The URL is then sent to gitcommitService.php, which receives the URL and the action value to call the function [getCourseID](#getcourseid). 
 
 #### getCourseID()
 
 getCourseID starts by selecting the course id from the course that was recently created and added into the MySQL database. To find this the query uses the URL that was sent to gitcommitService.php. To make this query we have to bind the parameters (the URL). But because of the way the URL is handled in MySQL databases we first have to translate it by changing all the “/” signs to “& #47;” (without spaces). This way the query will be able to find a match in the database and select the requested course id. The course id is then saved in a variable.
 
-It then checks if the course id is valid. If it is, it then sends the course id and the URL to the SQLite database with the function insertIntoSQLite. If both values are not valid, it will display error messages. 
+It then checks if the course id is valid. If it is, it then sends the course id and the URL to the SQLite database with the function [insertIntoSQLite](#insertintosqlite). If both values are not valid, it will display error messages. 
 
 #### insertIntoSQLite()
 
@@ -46,9 +45,22 @@ insertIntoSQLite takes the course id, URL and latest commit and inserts them int
 
 It also calls the bfs function in FetchGithubRepo with the option parameter "REFRESH" to get all of the metadata for the course.
 
-### Refresh Github Repo in Course
+### Download Github Repo in Course
+> *Note: All the functions in this are called "refresh" instead of download because the functionality was changed partway through the process.*
 
-To refresh a course, you press the refresh button in the navbar at the top of a course page. On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and sends it to gitcommitService.php. If the POST fails, error messages are shown.
+To refresh a course, you press the refresh button in the navbar at the top of a course page (or in the hamburger menu). On click, the function refreshGithubRepo runs in sectioned.js. This takes the course id and the current user and sends it to gitcommitService.php. If the POST fails, error messages are shown.
+
+#### refreshCheck()
+
+refreshCheck in gitcommitService.php starts by defining two deadlines in seconds, one short (5 minutes) and one long (10 minutes). It then selects the time the course last got updated from the MySQL database, by using the course ID. It takes the current time as a Unix timestamp and saves it as a variable, then uses the time returned from the database and converts that to a Unix timestamp as well. 
+
+If the user received from sectioned.js is a superuser, it then takes the current time minus the updated time and checks if it's less than the short deadline. If it returns true, the user is notified that too little time has passed between downloads. Otherwise, the functions [newUpdateTime](#newupdatetime) and [refreshGithubRepo](#refreshgithubrepo) are called.
+
+If the user isn't a superuser, it checks if the times are more than the long deadline instead. If this returns true, the functions [newUpdateTime](#newupdatetime) and [refreshGithubRepo](#refreshgithubrepo) are called. Otherwise, the user is notified that too little time has passed between downloads.
+
+#### newUpdateTime()
+
+newUpdateTime takes the current time and the course ID. It then translates the current time from a Unix timestamp into a date-time format ("Y-m-d H:i:s"). It then updates the MySQL database with the current time as the new updated time, for the current course.
 
 #### refreshGithubRepo()
 
@@ -66,13 +78,13 @@ If the value is valid, a part of the link is replaced (using a regex) with nothi
 
 To update a github URL, press the cogwheel icon next to the coursename on the homepage (courseed.php) and enter the new URL. 
 
-When a course is updated with a new Github URL, through the edit course window, the function updateGithubRepo in courseed.js runs.
+When a course is updated with a new Github URL, through the edit course window, the function [updateGithubRepo](#updategithubrepo----in-courseedjs) in courseed.js runs.
 
 #### updateGithubRepo() <-- In courseed.js
 
-updateGithubRepo takes the URL and the course id inserted by the user and sends it with a POST to gitcommitService.php. As an action it sends the value updateGithubRepo. There are also error functions that will notify the user if the POST would be unsuccessful.
+updateGithubRepo takes the URL and the course id inserted by the user and sends it with a POST to gitcommitService.php. As an action it sends the value "updateGithubRepo". There are also error functions that will notify the user if the POST would be unsuccessful.
 
-The URL is then sent to gitcommitService.php, which receives the URL, the course id and the action value to call the function updateGithubRepo.
+The URL is then sent to gitcommitService.php, which receives the URL, the course id and the action value to call the function [updateGithubRepo](#updategithubrepo----in-gitcommitservicephp)(php).
 
 #### updateGithubRepo() <-- In gitcommitService.php
 
@@ -82,7 +94,7 @@ If the UPDATE was successful, it calls the bfs function in FetchGithubRepo.php w
 
 #### clearGitFiles()
 
-clearGitFiles is run in the function [updateGithubRepo](#updategithubrepo----in-gitcommitservicephp) above, where it takes a course id as a parameter. It simply erases all of the metadata from the table gitFiles in the SQLite database for the row that matches the received course id. 
+clearGitFiles is run in the function [updateGithubRepo](#updategithubrepo----in-gitcommitservicephp)(php) above, where it takes a course id as a parameter. It simply erases all of the metadata from the table gitFiles in the SQLite database for the row that matches the received course id. 
 
 ## SQLite
 
