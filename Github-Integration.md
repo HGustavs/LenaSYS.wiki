@@ -134,3 +134,10 @@ We added refresh buttons to courses in sectioned.js. The buttons that are going 
 ## Create course
 
 Added a field when creating a new course where you can add a github link in courseed.php. This link is then sent to FetchGithubRepo.php with the use of a function in courseed.js.
+
+## Linking directory to course moment
+
+To link a chosen downloaded directory folder to the given moment within a course, a dropdown showing all directories within the _"courses/{courseid}/Github"_ path is done, this is fetched using the glob function within PHP and using the course id in the form of $cid that is retrieved via getOPG. After selecting the directory you wish to tie to the moment, a function is ran called "updateGithubDir()"
+
+#### updateGithubDir() 
+This function takes in three parameters, a $pdo to create a $query to the database, a $githubDir which is the selected directory to tie to the moment and $lid which is the unique value in the listentries table, where one $lid represents one entry within a course. 
