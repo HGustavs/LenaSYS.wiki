@@ -120,8 +120,6 @@ insertToMetaData() is ran to feed the fetched data to the "gitFiles" SQLite tabl
 #### downloadToWebServer()
 downloadToWebServer() is ran to download the individual files from the given GitHub repository to the webserver, here a path is created following the structure of _"LenaSYS/courses/{courseid}/Github/{filename}"_ and inserted here is each file and directory that was traversed within bfs()
 
-#### getIndexFile()
-
 ## Database
 
 In basic.php there is a function that creates a .db file and writes sqlite code in that same file. That sqlite is used for storing the information from the fetched github repo.
