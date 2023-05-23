@@ -104,7 +104,9 @@ In this picture every small circle is a coulmn and the big ones are tables:
 
 ***
 
-## Fetch
+## gitfetchService.php
+> *Note: A lot of the references in issues and commentation mentions FetchGithubRepo.php, this was the first name of this file before refactoring was done.*
+
 #### bfs()
 bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH" or "DOWNLOAD" depending on what the current use is. Because this is ran against an API-URL, more on that within "getGitHubURL()", we are currently facing a barrier in place regarding how many calls we can do to the API before we get temporarily blocked, within this function exists a long commented out block regarding how to implement a user api key to bypass this barrier. This traversal is done via two arrays, one for URL:s that have been traversed and one for URL:s that are destined to be traversed. Within the actual traversal the underlying functions are called to handle their individual parts, be it downloading files to the web server or inserting the information to a relevant database table. 
 
