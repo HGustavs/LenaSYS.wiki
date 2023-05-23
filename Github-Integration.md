@@ -140,4 +140,13 @@ Added a field when creating a new course where you can add a github link in cour
 To link a chosen downloaded directory folder to the given moment within a course, a dropdown showing all directories within the _"courses/{courseid}/Github"_ path is done, this is fetched using the glob function within PHP and using the course id in the form of $cid that is retrieved via getOPG. After selecting the directory you wish to tie to the moment, a function is ran called "updateGithubDir()"
 
 #### updateGithubDir() 
-This function takes in three parameters, a $pdo to create a $query to the database, a $githubDir which is the selected directory to tie to the moment and $lid which is the unique value in the listentries table, where one $lid represents one entry within a course. 
+This function takes in three parameters, a $pdo to create a $query to the database, a $githubDir which is the selected directory to tie to the moment and $lid which is the unique value in the listentries table, where one $lid represents one entry within a course. It then inserts the value of $githubDir into the correct entry in the listentries table.
+
+An issue arose with getting the correct listentries id ($lid) to send from the backend sectioned.js into the frontend sectioned.php, this is solved by having a function ran onClick on the button opening the dropdown to select a directory. This function looks like this
+
+#### getLidFromButton()
+
+This function takes in the $lid parameter as a value and simply puts that value into a hidden submit on the form with the dropdown, to hide the value but be able to use it when calling a $_POST which then sends the $lid into the updateGithubDir() function. 
+
+
+####
