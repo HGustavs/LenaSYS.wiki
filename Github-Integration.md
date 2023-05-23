@@ -43,7 +43,7 @@ It then checks if the course id is valid. If it is, it then sends the course id 
 
 insertIntoSQLite takes the course id, URL and latest commit and inserts them into the table gitRepos in the SQLite database. If this fails an error message will be displayed.
 
-It also calls the bfs function in FetchGithubRepo with the option parameter "REFRESH" to get all of the metadata for the course.
+It also calls the bfs function in gitfetchService with the option parameter "REFRESH" to get all of the metadata for the course.
 
 ### Download Github Repo in Course
 > *Note: All the functions in this are called "refresh" instead of download because the functionality was changed partway through the process.*
@@ -66,7 +66,7 @@ newUpdateTime takes the current time and the course ID. It then translates the c
 
 In gitcommitService.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by selecting the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function [getCommit](#getcommit) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
 
-If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in FetchGithubRepo.php is called, with the option parameter "DOWNLOAD" to get the metadata and download all of the files for the course.
+If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in gitfetchService.php is called, with the option parameter "DOWNLOAD" to get the metadata and download all of the files for the course.
 
 #### getCommit()
 
@@ -90,7 +90,7 @@ The URL is then sent to gitcommitService.php, which receives the URL, the course
 
 updateGithubRepo starts by calling the function [clearGitFiles](#cleargitfiles), to clear the gitFiles table in the SQLite database. updateGithubRepo then makes a UPDATE to the gitRepos table in SQLite, changing the last commit and the github URL to the ones sent from the update function in courseed.js.
 
-If the UPDATE was successful, it calls the bfs function in FetchGithubRepo.php with the option parameter "REFRESH".
+If the UPDATE was successful, it calls the bfs function in gitfetchService.php with the option parameter "REFRESH".
 
 #### clearGitFiles()
 
@@ -135,7 +135,7 @@ We added refresh buttons to courses in sectioned.js. The buttons that are going 
 
 ## Create course
 
-Added a field when creating a new course where you can add a github link in courseed.php. This link is then sent to FetchGithubRepo.php with the use of a function in courseed.js.
+Added a field when creating a new course where you can add a github link in courseed.php. This link is then sent to gitfetchService.php with the use of a function in courseed.js.
 
 ## Linking directory to course moment
 
