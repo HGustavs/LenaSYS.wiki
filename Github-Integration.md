@@ -64,7 +64,7 @@ newUpdateTime takes the current time and the course ID. It then translates the c
 
 #### refreshGithubRepo()
 
-In gitcommitService.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by selecting the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function [getCommit](#getcommit) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
+In gitcommitService.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by calling the function [clearGitFiles](#cleargitfiles), to clear the gitFiles table in the SQLite database. Then it selects the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function [getCommit](#getcommit) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
 
 If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in gitfetchService.php is called, with the option parameter "DOWNLOAD" to get the metadata and download all of the files for the course.
 
@@ -94,7 +94,7 @@ If the UPDATE was successful, it calls the bfs function in gitfetchService.php w
 
 #### clearGitFiles()
 
-clearGitFiles is run in the function [updateGithubRepo](#updategithubrepo----in-gitcommitservicephp)(php) above, where it takes a course id as a parameter. It simply erases all of the metadata from the table gitFiles in the SQLite database for the row that matches the received course id. 
+clearGitFiles is run in the function [refreshGithubRepo](#refreshgithubrepo) and [updateGithubRepo](#updategithubrepo----in-gitcommitservicephp)(php), where it takes a course id as a parameter. It simply erases all of the metadata from the table gitFiles in the SQLite database for the row that matches the received course id. 
 
 ## SQLite
 
