@@ -109,12 +109,16 @@ In this picture every small circle is a coulmn and the big ones are tables:
 FetchGithubRepo.js and FetchGithubRepo.php is used to fetch data from github. The php file uses a github link to fetch the data. The link is then translated and split up in four parts, the fourth part is then used to create directory for the repo. We use a foreach loop to go through all the directories and files. We create new directories in the loop and store the files in the correct directory. Finally we insert the repo into the sqlite database.
 
 #### bfs()
+bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH" or "DOWNLOAD" depending on what the current use is. 
 
 #### getGitHubURL()
+getGithubURL() uses the explode function to extract the username and repository from a normal GitHub URL, which looks like this _"https://github.com/{username}/{repository}"_ and translate it to an API-URL which looks like this _"https://api.github.com/repos/{username}/{repository}/contents/"_. This is done because the two different URLs is different in structure.
 
 #### insertToFileLink()
+insertToFileLink() is ran to feed the fetched data to the "fileLink" SQL table, with an ordinary $pdo we insert the "cid", "name", "path" and "size" data into the table. 
 
 #### insertToMetaData()
+insertToMetaData() is ran to feed the fetched data to the "gitFiles" SQLite table, with the same approach as "insertToFileLink()", but here we insert the "cid", "name", "type", "url", "download_url", "sha" and "path" into the table.
 
 #### downloadToWebServer()
 
