@@ -105,14 +105,11 @@ In this picture every small circle is a coulmn and the big ones are tables:
 ***
 
 ## Fetch
-
-FetchGithubRepo.js and FetchGithubRepo.php is used to fetch data from github. The php file uses a github link to fetch the data. The link is then translated and split up in four parts, the fourth part is then used to create directory for the repo. We use a foreach loop to go through all the directories and files. We create new directories in the loop and store the files in the correct directory. Finally we insert the repo into the sqlite database.
-
 #### bfs()
-bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH" or "DOWNLOAD" depending on what the current use is. 
+bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH" or "DOWNLOAD" depending on what the current use is. Because this is ran against an API-URL, more on that within "getGitHubURL()", we are currently facing a barrier in place regarding how many calls we can do to the API before we get temporarily blocked, within this function exists a long commented out block regarding how to implement a user api key to bypass this barrier. This traversal is done via two arrays, one for URL:s that have been traversed and one for URL:s that are destined to be traversed. Within the actual traversal the underlying functions are called to handle their individual parts, be it downloading files to the web server or inserting the information to a relevant database table. 
 
 #### getGitHubURL()
-getGithubURL() uses the explode function to extract the username and repository from a normal GitHub URL, which looks like this _"https://github.com/{username}/{repository}"_ and translate it to an API-URL which looks like this _"https://api.github.com/repos/{username}/{repository}/contents/"_. This is done because the two different URLs is different in structure.
+getGitHubURL() uses the explode function to extract the username and repository from a normal GitHub URL, which looks like this _"https://github.com/{username}/{repository}"_ and translate it to an API-URL which looks like this _"https://api.github.com/repos/{username}/{repository}/contents/"_. This is done because the two different URLs is different in structure.
 
 #### insertToFileLink()
 insertToFileLink() is ran to feed the fetched data to the "fileLink" SQL table, with an ordinary $pdo we insert the "cid", "name", "path" and "size" data into the table. 
@@ -121,6 +118,7 @@ insertToFileLink() is ran to feed the fetched data to the "fileLink" SQL table, 
 insertToMetaData() is ran to feed the fetched data to the "gitFiles" SQLite table, with the same approach as "insertToFileLink()", but here we insert the "cid", "name", "type", "url", "download_url", "sha" and "path" into the table.
 
 #### downloadToWebServer()
+downloadToWebServer() is ran to download the individual files from the given GitHub repository to the webserver, here a path is created following the structure of _"LenaSYS/courses/{courseid}/Github/{filename}"_ and inserted here is each file and directory that was traversed within bfs()
 
 #### getIndexFile()
 
