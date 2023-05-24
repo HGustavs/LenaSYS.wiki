@@ -11,7 +11,7 @@ lorem
 * [Download Github Repo in Course](#download-github-repo-in-course)
 * [Update Github URL in Course](#update-github-url-in-course)
 * Update moment
-* Update code example
+* [Create and Update Code-examples](#Create-and-Update-Code-examples-from-the-selected-Github-folder)
 
 #### SQLite
 * [Tables and columns](#tables-and-columns)
