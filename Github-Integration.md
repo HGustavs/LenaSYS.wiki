@@ -152,3 +152,24 @@ This function takes in the $lid parameter as a value and simply puts that value 
 
 
 ####
+
+
+## Create and Update Code-examples from the selected Github folder
+### Triggered by the refresh button on moment and the automatic refresh
+When the refresh button is pressed the onclick runs the function refreshMoment with a parameter of item['lid']
+lid is the lisentriesid for the button.
+
+#### refreshMoment(momentID) sectioned.js
+This function calls the createExamples function and is a remenant from an earlier version and this is why createExamples instead could be moved to the onclick. We pass the momentID from the button and value true to the createExamples function.
+
+#### createExamples(momentID, isManual) sectioned.js
+This function uses ajax to make a post to sectionedservice.php to CREGITEX with the lid.
+lid is the listentries id for that button where the refreshbutton was pressed so the CREGITEX knows wich button/moment was triggered to be updated.
+The input parameter is used to tell if the createExamples were triggered manually or automatic and what lid to start the create/update of code-examples from.
+
+#### CREGITEX sectionedservice.php
+This will create a codeexample if there is no code example or update a code-example if there is.
+An update is divided into three parts and compares what is in the webbserver for the selected moment with what the sqlite db has for information about the github repo.
+1. Hide the code-example if all the files related to that code-example is deleted from github and the course is updated with the new github data.
+2. Remove the box if a code-example has more than 2 files and one of those files are removed from the new github commit.
+3. Add a box if a new file is added to the code-example from the new github commit.
