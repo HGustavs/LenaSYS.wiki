@@ -52,7 +52,7 @@ To refresh a course, you press the refresh button in the navbar at the top of a 
 
 #### refreshCheck()
 
-refreshCheck in gitcommitService.php starts by defining two deadlines in seconds, one short (5 minutes) and one long (10 minutes). It then selects the time the course last got updated from the MySQL database, by using the course ID. It takes the current time as a Unix timestamp and saves it as a variable, then uses the time returned from the database and converts that to a Unix timestamp as well. 
+refreshCheck in gitcommitService.php starts by defining two deadlines in seconds, one short (5 minutes) and one long (10 minutes). **Note: The global variables for these deadlines are located at the top of the gitcommitService.php file.** It then selects the time the course last got updated from the MySQL database, by using the course ID. It takes the current time as a Unix timestamp and saves it as a variable, then uses the time returned from the database and converts that to a Unix timestamp as well. 
 
 If the user received from sectioned.js is a superuser, it then takes the current time minus the updated time and checks if it's less than the short deadline. If it returns true, the user is notified that too little time has passed between downloads. Otherwise, the functions [newUpdateTime](#newupdatetime) and [refreshGithubRepo](#refreshgithubrepo) are called.
 
