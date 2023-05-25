@@ -111,6 +111,16 @@ In this picture every small circle is a coulmn and the big ones are tables:
 #### bfs()
 bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH" or "DOWNLOAD" depending on what the current use is. Because this is ran against an API-URL, more on that within "getGitHubURL()", we are currently facing a barrier in place regarding how many calls we can do to the API before we get temporarily blocked, within this function exists a long commented out block regarding how to implement a user api key to bypass this barrier. This traversal is done via two arrays, one for URL:s that have been traversed and one for URL:s that are destined to be traversed. Within the actual traversal the underlying functions are called to handle their individual parts, be it downloading files to the web server or inserting the information to a relevant database table. 
 
+#### getIndexFile()
+In the beginning of the method bfs(), a function called getIndexFile() is called in order to search if a githubrepo contains a file called "index.txt" at the root of the repo.  The result is saved in a variable called "filesToIgnore". This is done by using curl to the URL of where the index-file should be placed and by checking that the HTTP response code is 200.  If the response code is 200, then the contents of the index-file is retrieved aswell. This file serves the same purpose as a .gitignore file. This file is meant to contain the names of files in the githubrepo, separated by a new line, which is to be filtered out of the download to LenaSys. This method returns an array containing the entries of the index file if it exists, otherwise it returns false. Further down in the method bfs(), depending on the value of the variable "filesToIgnore", it either only downloads files which are not listed in the index-file, otherwise it will simply download all the files in the githubrepo. In bfs(), each file fetched from the githubrepo is crossmatched with the entries of "filesToIgnore" using the php-method "in_array()".
+Below is an example of how an index-file should look:
+
+```
+Example1.html
+File_to_be_ignored.css
+Foo.css
+```
+
 #### getGitHubURL()
 getGitHubURL() uses the explode function to extract the username and repository from a normal GitHub URL, which looks like this _"https://github.com/{username}/{repository}"_ and translate it to an API-URL which looks like this _"https://api.github.com/repos/{username}/{repository}/contents/"_. This is done because the two different URLs is different in structure.
 
