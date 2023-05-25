@@ -10,6 +10,7 @@ lorem
 * [Create New Course](#create-new-course)
 * [Download Github Repo in Course](#download-github-repo-in-course)
 * [Update Github URL in Course](#update-github-url-in-course)
+* [Fetch Github Repo](#fetch-github-repo
 * Update moment
 * [Create and Update Code-examples](#Create-and-Update-Code-examples-from-the-selected-Github-folder)
 
@@ -104,7 +105,7 @@ In this picture every small circle is a coulmn and the big ones are tables:
 
 ***
 
-## gitfetchService.php
+## Fetch Github Repo
 > *Note: A lot of the references in issues and commentation mentions FetchGithubRepo.php, this was the first name of this file before refactoring was done.*
 
 #### bfs()
