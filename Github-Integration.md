@@ -10,7 +10,7 @@ lorem
 * [Create New Course](#create-new-course)
 * [Download Github Repo in Course](#download-github-repo-in-course)
 * [Update Github URL in Course](#update-github-url-in-course)
-* [Fetch Github Repo](#fetch-github-repo
+* [Fetch Github Repo](#fetch-github-repo)
 * Update moment
 * [Create and Update Code-examples](#Create-and-Update-Code-examples-from-the-selected-Github-folder)
 
