@@ -5,12 +5,11 @@ I have been documenting the relationship between the functionality in diagram.ph
 
 image1 is the appearance panel that you can find in diagram.php where the user actions update the  display. 
 <img width="242" alt="Screenshot 2024-04-03 at 16 39 27" src="https://github.com/HGustavs/LenaSYS/assets/129367092/b9b4578d-9397-43bf-afad-8bd977edc1a2">
-
 diagram.php: Appearance. Filepath: DuggaSys/diagram.php
 
 
 
-Class Diagram
+Class Diagram:
 
 Image2 is the class diagram that shows classes and attributes based on user settings. The Appearance class has properties like relationName, backgroundColor, etc., set by the user.
 <img width="917" alt="Screenshot 2024-04-03 at 18 21 13" src="https://github.com/HGustavs/LenaSYS/assets/129367092/72643808-7d58-4d53-acb4-ccdbdaf78a25">
