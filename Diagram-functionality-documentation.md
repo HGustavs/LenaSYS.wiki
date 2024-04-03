@@ -12,6 +12,7 @@ For example an implementation in the diagram.js is to be able to move multiple s
 
 ![Screenshot 2024-04-03 140855](https://github.com/HGustavs/LenaSYS/assets/164863298/dab597a1-b4e2-41ce-a07b-24e7e318c038)
 
+> _Image 2: Image showcasing how to access "Edit dugga".
 Image 1 - Moving multiple objects - diagram.php
 
 
