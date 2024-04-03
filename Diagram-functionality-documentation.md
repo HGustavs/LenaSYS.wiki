@@ -1,4 +1,4 @@
-When new developers enter the project some confusion can arise to what type of functionality certain diagrams use. This Wikipage gives an overall explenation of the different diagrams and how it's implemented with various functions.
+When new developers enter the project some confusion can arise to what type of functionality certain diagrams use. This Wikipage gives an overall explanation of the different diagrams and how it's implemented with various functions.
 
 # Diagrams
 
