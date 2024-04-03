@@ -110,3 +110,20 @@ The `data`, `lines`, `errorData`, etc, arrays manage the elements within the dia
 
 ### Temporary and Utility Variables
 `ghostElement`, `ghostLine` are placeholders for new elements or connections being added to the diagram. `preResizeHeight` and other similar variables are used for managing dynamic changes or interactions.
+
+# DEFAULTS (As of April 2 2024)
+
+## Element Defaults
+``EREntity, ERRelation, ERAttr, Ghost:`` These defaults are for Entity-Relationship (ER) diagram elements, including entities, relationships, attributes, and a placeholder (Ghost) for new elements during their placement phase. Each has properties like name, kind, fill, stroke, width, height, and specific to ER elements, a type and possibly state, attributes, functions, and canChangeTo which lists what other types it can morph into.
+
+``UMLEntity, UMLRelation:`` Defaults for Unified Modeling Language (UML) elements, including classes and relationships such as inheritance. They include similar properties to ER elements but are tailored for UML diagrams, including attributes and functions for UMLEntity.
+
+``IEEntity, IERelation:`` Defaults for Information Engineering (IE) elements, focusing on entities and their relationships. Similar to UML and ER defaults, but designed for IE diagrams with attributes and functions.
+
+``SDEntity:`` Defaults for State Diagram (SD) elements, with properties to represent the state, including attributes and functions.
+
+``UMLInitialState, UMLFinalState, UMLSuperState:`` Specialized defaults for UML state diagram elements, denoting initial and final states, as well as superstates, with specific dimensions and colors.
+
+``sequenceActorAndObject, sequenceActivation, sequenceLoopOrAlt:`` Defaults for sequence diagram elements, including actors/objects, activations, and loops or alternatives, each with specific properties like actorOrObject for sequenceActorAndObject and alternatives, altOrLoop for sequenceLoopOrAlt.
+
+`defaultLine`: Defines the default appearance and type of lines connecting elements within the diagram, with kind specifying the line's style.
