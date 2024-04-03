@@ -2,23 +2,23 @@
 The file manages user inputs and initializing different properties of the diagram in Diagram Dugga. 
 The purpose of this file is to create a canvas where a user can create different types of diagrams, these being ER, IE, UML, State and Sequence. The program allows the user to intreact with it using the mouse and keyboard. With the keyboard the user can access shortcuts instead of accessing the toolbar via mouse. The mouse functionallity include clicking an element, clicking and dragging an element, etc. 
 
-# The classes of Diagrams.js
-### Point (As of April 2 2024)
+# The classes of Diagrams.js (As of April 2 2024)
+### Point 
 The class Point is used as a parameter in the file. The class has a x and y-cordinate, by default set to 0. Point contains the function `add()`, this will add another instance of Point’s values to its own.
 
-### StateChange (As of April 2 2024)
+### StateChange 
 This class is used for whenever a state has been changed in the canvas, this could be when a element has been resized. It represents a change that is stored in the StateMachine. 
 
 The class contains a static object called `ChangeTypes`, this variable lists all the different possible scenarios that a state can posses. This could be: `ELEMENT_CREATED` or `ELEMENT_MOVED_AND_RESIZED`. There can be several instances of ChangeType inside one StateChange. StateChange also contains the function `appendValuesFrom()`. The function be using the StateChange as a parameter, the function will copy all of the states and the flags will be merge into this one. It will not copy the id-key, since the key is blacklisted.
 
-### StateChangeFactory (As of April 2 2024)
+### StateChangeFactory 
 This class will create a new element-object, this will have return a StateChange with the appropriate values set for each types.
 
 
 #### Methods
 The method `ElementCreated()` takes unique values from the default and returns a new StateChange with the element ids and those values. The method `ElementDeleted()` will for every object in the array, get id and add it to the array ids. The method `ElementsMoved()` is a bit more complex, but the method will update the StateChange values with new the new x and y-coordinates. `ElementsResized()` changes the StateChange for all elements that were resized. `ElementsMovedAndResized()` will update the StateChange with the new width and height as well as the new x and y-position. `ElementAttributesChanged()` will use a list of changed objects and for attribut in it, it will add it to the values of a StateChange. For the method `LineAdded()`, it will get the keys and set the values for the line and return a new StateChange. `LinesRemoved()` will remove lines, and will return a new StateChange. The same can be said for `ElementsAndLinesDeleted`. For the method `ElementsAndLinesCreated()`, it will take all the elements and lines created as input, it will then filter out the unique keys from elements and lines respectively. The keys will be values that will be respectively pushed to a new StateChange with their ID and timestamp. 
 
-### StateMachine (As of April 3 2024)
+### StateMachine 
 The StateMachine-class handles storage and usage history allowing undoing and redoing changes. 
 
 The StateMachine class is designed to manage and manipulate the state of the diagram program. The StateMachine is capable of tracking changes to diagram elements and lines over time, allowing for operations such as undo, redo, and playback of changes. 
@@ -47,3 +47,66 @@ Resets the diagram to the initial state that was stored upon the StateMachine's 
 ##### `replay`
 Plays back the history of changes from a specified starting point or from the beginning if no start point is provided. It uses a timer to apply each state change sequentially with a delay, visually simulating the changes over time on the diagram.
 This StateMachine class is a comprehensive system for managing diagram states, providing robust functionality for undoing, redoing, and replaying state changes, which is crucial for interactive diagramming tools that require precise state management and the ability to inspect and revert changes dynamically.
+
+# Enums (As of April 2 2024)
+### Keybinds
+Self explanatory. Defines keyboard shortcuts for various actions within the system, such as stepping through the history (undo/redo), deleting elements, switching between different modes (like pointer or box selection), zooming in/out, toggling settings (grid, dark mode, etc.), and specific actions like creating different types of entities or relationships. 
+
+### Mouse Modes
+Enumerates the current input modes available to the user, such as selecting, box selection, placing elements, or creating edges, directly affecting how mouse inputs are interpreted by the program.
+
+### Element Types
+Lists all the different types of elements that can be created within the diagram, including entities, relations, attributes, and special types for different methodologies (ER, UML, IE, SD), as well as notes and sequence diagram elements. This enumeration is critical for the tool's ability to construct and differentiate between various diagram elements.
+
+### Element Types Names
+Similar to elementTypes, but uses string names instead of numeric IDs for each element type. This could be used for displaying names in the UI or for serialization purposes.
+
+### Pointer States
+Defines the different states the cursor can be in when interacting with elements in the diagram, such as clicking on different parts of elements (containers, nodes, lines, etc.).
+
+### Message Types
+Specifies categories for user feedback messages (error, warning, success), which can be used to display popup notifications or alerts to the user based on the outcome of their actions.
+
+### Attribute, Entity, and Relation States
+Describes available styles or states for attributes, entities, and relations, such as normal, weak, or primary for attributes, and similar for entities and relations. These states affect how elements are drawn and may also influence interaction logic.
+
+### Entity, Relation, and Line Types
+Outlines the different types of entities, relations, and lines that can exist within the diagram, again segmented by methodology (ER, UML, IE, SD). This includes the appearance and behavior of these elements and the options available for connecting elements with lines, including cardinality and special icons or markers to denote the nature of the relationship.
+
+### Inheritance States
+Defines states for representing inheritance in UML and IE methodologies, indicating whether inherited entities are disjoint or overlapping, which influences how inheritance relationships are visualized and interpreted.
+
+### Line Kinds and Cardinality
+Enumerates options for the appearance of lines (normal, double, dashed, recursive) and the cardinality markers that can be placed on lines (many, one), allowing for a detailed specification of relationships between entities.
+
+### Line Icons
+Provides options for icons that can be displayed at the end of lines in UML, IE, and SD diagrams, offering visual cues about the nature of the relationships (e.g., aggregation, composition, inheritance).
+
+# Global Variables (As of April 2 2024)
+
+### Data and HTML Building Variables
+Variables for storing service data, constructing strings for HTML content, defining SVG definitions, and referencing the main diagram container.
+
+### Interaction Variables
+Variables like `deltaX`, `deltaY`, `startX`, `startY`, etc, are used to track mouse movements, starting positions, and dimensions during interactions like dragging or resizing elements. Meanwhile, `deleteBtnX`, `deleteBtnY`, `deleteBtnSize`, etc, are specifics for handling deletion actions and interface elements. The variables `hasRecursion`, `startNodeLeft`, `startNodeRight`, etc, flag conditions and states during interaction.
+
+### Zoom Variables
+The variables manage zoom functionality, with `desiredZoomfact`, `zoomfact`, `zoomOrigo`, `camera`, etc, controlling the zoom level, origin point for zooming, and the camera's position in the coordinate system. `zoomAllowed` is a control flag to manage zoom interactions, especially for touchpad use.
+
+### Constants
+Define fixed values used throughout the application, like `elementwidth`, `elementheight`, `textheight`,`colors`, `strokeColors`, etc, which determine the appearance of diagram elements and the UI.
+
+### Diagram Element and Interaction Management
+Arrays to store diagram elements (entities, relationships) and their labels. `context`, `previousContext`, `contextLine`, `previousContextLine`, etc, track the current and previous selections and interactions within the diagram.
+
+### Input and Selection States
+Variables like `ctrlPressed`, `altPressed`, `escPressed` indicate if certain control keys are pressed. `boxSelectionInUse`, `propFieldState`, etc, signal the use of specific interaction modes like box selection.
+
+### Diagram Configuration and Settings
+`diagramType` defines which types of diagrams are permitted. `settings` encompasses configurations for the ruler, grid, and miscellaneous settings including zoom behavior and replay functionality.
+
+### Diagram Data Management 
+The `data`, `lines`, `errorData`, etc, arrays manage the elements within the diagram, including tracking errors and specific attributes related to different types of diagram elements.
+
+### Temporary and Utility Variables
+`ghostElement`, `ghostLine` are placeholders for new elements or connections being added to the diagram. `preResizeHeight` and other similar variables are used for managing dynamic changes or interactions.
