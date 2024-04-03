@@ -30,32 +30,57 @@ Pointer allows the user navigate the workspace - select and move different objec
 
 Box Selection function allows to select multiple elements within the selected area. It can be activated by left-click on a mouse on the Box Selection icon or using keyboard by pressing "2". To select multiple elements user needs to click on the start point of the area which user needs to be selected ant drag the marked area over the elements. After marking the elements they could be deleted or moved.
 
+<img width="667" alt="Screenshot 2024-04-03 at 21 21 15" src="https://github.com/HGustavs/LenaSYS/assets/129263559/afb3dd1c-a759-4cb9-8bbd-e94306dba42f">
+
+
 ### ER Entity
 <img width="200" alt="Screenshot 2024-04-03 at 16 32 54" src="https://github.com/HGustavs/LenaSYS/assets/129263559/bb0279d2-a1e8-4f1c-a607-a9d0f6cea2bb">
 
 ER entity function allows the user to add ER-entity to the diagram. Each ER-entity represents an object which is representation of concepts or data. Each entity can hold a name of an object. ER entity is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty square which indicates ER-entity or using keyboard by pressing "3" . 
 
 By double-clicking on entity, "Options" panel comes on the right side of the screen with options : Type (ER, IE, UML, SD), Name, Variant (weak, normal) and Color (11 colors). Changes can be saved by clicking "Save". 
+
 <img width="616" alt="Screenshot 2024-04-03 at 16 42 32" src="https://github.com/HGustavs/LenaSYS/assets/129263559/c70643bf-5421-4358-be20-448c2f1a8c3d">
 
 An entity can be "Locked/Unlocked", preventing its movement or the placement of other entities too closely.
-<img width="633" alt="Screenshot 2024-04-03 at 16 49 44" src="https://github.com/HGustavs/LenaSYS/assets/129263559/8cf47606-6373-46b9-8b04-d0075e686849">
+
+<img width="504" alt="Screenshot 2024-04-03 at 21 22 51" src="https://github.com/HGustavs/LenaSYS/assets/129263559/ef7edd4f-e8ef-40f2-b4f8-a92ce87f8eec">
 
 
 ### ER Relations
 <img width="197" alt="Screenshot 2024-04-03 at 16 52 02" src="https://github.com/HGustavs/LenaSYS/assets/129263559/49218b35-e8e1-4982-9b4f-1ec375b03afd">
 
-ER Relations represents relationship between entities. Relationship can have a name and by double-clicking on it it provides same "Options" panel as ER ER entity. ER Relations is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty "diamond" which indicates ER-entity or using keyboard by pressing "4". 
+ER Relations represents association/relation between entities. Relations can have a name and by double-clicking on it it provides same "Options" panel as ER ER entity. ER Relations is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty "diamond" which indicates ER-relation or using keyboard by pressing "4". 
+
 <img width="493" alt="Screenshot 2024-04-03 at 16 56 55" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d922b875-e0e4-497c-8d47-03c79564687e">
 
 
+<img width="41" alt="Screenshot 2024-04-03 at 21 26 39" src="https://github.com/HGustavs/LenaSYS/assets/129263559/0a20494f-681f-4f79-be37-8dc88fc5200a">
+An attribute allows user to create attributes for entities. Attribute can be selected by double-clicking on the "oval". By double-clicking on en attribute, "Options" panel comes on the right side of the screen with options: Name, Variant(normal, weakKey, multiple, candidate, primary, computed) and it can be save and/or locked/unlocked. 
+
+<img width="487" alt="Screenshot 2024-04-03 at 21 30 40" src="https://github.com/HGustavs/LenaSYS/assets/129263559/1544dda4-e20d-4743-92e4-9d03da2b5f38">
+
+
+
 ### Line
+<img width="44" alt="Screenshot 2024-04-03 at 21 12 26" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d6904ee1-8ef5-438d-bd31-163792257e7d">
+
+Line represents connection between elements. Line can be activated by clicking on en icon or using keyboard by pressing "7". By double-clicking on the line, "Options" panel comes on the right side of the screen with option: Kinds(normal, double, recursive). 
+
+<img width="559" alt="Screenshot 2024-04-03 at 21 34 47" src="https://github.com/HGustavs/LenaSYS/assets/129263559/6d284d2b-8e4b-43d4-b480-2eb165ecd8b1">
+
+
+Other tools which are not used for ER-diagram:
 ### UML initial states
 ### Sequence lifeline
 ### Notes
 
+
 ## Camera:
 ### Reset view
+<img width="50" alt="Screenshot 2024-04-03 at 21 36 49" src="https://github.com/HGustavs/LenaSYS/assets/129263559/e6083b45-bf42-40de-9582-b543dc05ba2e">
+
+Reset view tool centers the camera to reset the view to the original size. This can be done by clicking on the Reset view icon or clicking on a "HOME" button. 
 
 ## History:
 ### Reset diagram 
