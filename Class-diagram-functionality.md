@@ -1,0 +1,1 @@
+When new developers enter the project some confusion can arise to what type of functionality certain diagrams use. This Wikipage gives a overall explenation of the diagram.php file and how its implemented with various functions. 
