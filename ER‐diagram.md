@@ -21,9 +21,34 @@ The main page of the application:
 ## Modes:
 
 ### Pointer
+<img width="42" alt="Screenshot 2024-04-03 at 16 05 52" src="https://github.com/HGustavs/LenaSYS/assets/129263559/78916596-cd0b-4517-a9ef-ac40286e0fef">
+
+Pointer allows the user navigate the workspace - select and move different objects (entities, relations, lines, notes...). Pointer can be activated by left-click on a mouse on the Pointer icon or using keyboard by pressing "1".
+
 ### Box Selection
-### ER Entities
+<img width="42" alt="Screenshot 2024-04-03 at 16 30 41" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d9c2ac8d-a20b-4bd8-b938-fd472be973e9">
+
+Box Selection function allows to select multiple elements within the selected area. It can be activated by left-click on a mouse on the Box Selection icon or using keyboard by pressing "2". To select multiple elements user needs to click on the start point of the area which user needs to be selected ant drag the marked area over the elements. After marking the elements they could be deleted or moved.
+
+### ER Entity
+<img width="200" alt="Screenshot 2024-04-03 at 16 32 54" src="https://github.com/HGustavs/LenaSYS/assets/129263559/bb0279d2-a1e8-4f1c-a607-a9d0f6cea2bb">
+
+ER entity function allows the user to add ER-entity to the diagram. Each ER-entity represents an object which is representation of concepts or data. Each entity can hold a name of an object. ER entity is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty square which indicates ER-entity or using keyboard by pressing "3" . 
+
+By double-clicking on entity, "Options" panel comes on the right side of the screen with options : Type (ER, IE, UML, SD), Name, Variant (weak, normal) and Color (11 colors). Changes can be saved by clicking "Save". 
+<img width="616" alt="Screenshot 2024-04-03 at 16 42 32" src="https://github.com/HGustavs/LenaSYS/assets/129263559/c70643bf-5421-4358-be20-448c2f1a8c3d">
+
+An entity can be "Locked/Unlocked", preventing its movement or the placement of other entities too closely.
+<img width="633" alt="Screenshot 2024-04-03 at 16 49 44" src="https://github.com/HGustavs/LenaSYS/assets/129263559/8cf47606-6373-46b9-8b04-d0075e686849">
+
+
 ### ER Relations
+<img width="197" alt="Screenshot 2024-04-03 at 16 52 02" src="https://github.com/HGustavs/LenaSYS/assets/129263559/49218b35-e8e1-4982-9b4f-1ec375b03afd">
+
+ER Relations represents relationship between entities. Relationship can have a name and by double-clicking on it it provides same "Options" panel as ER ER entity. ER Relations is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty "diamond" which indicates ER-entity or using keyboard by pressing "4". 
+<img width="493" alt="Screenshot 2024-04-03 at 16 56 55" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d922b875-e0e4-497c-8d47-03c79564687e">
+
+
 ### Line
 ### UML initial states
 ### Sequence lifeline
