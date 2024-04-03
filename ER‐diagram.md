@@ -16,33 +16,33 @@ The main page of the application:
 
 <img width="1413" alt="main" src="https://github.com/HGustavs/LenaSYS/assets/129263559/24a432b3-59d5-4d0e-9257-8becb652619e">
 
-### Toolbar for diagram
+# Toolbar for diagram
 
-# Modes:
+## Modes:
 
-## Pointer
-## Box Selection
-## ER Entities
-## ER Relations
-## Line
-## UML initial states
-## Sequence lifeline
-## Notes
+### Pointer
+### Box Selection
+### ER Entities
+### ER Relations
+### Line
+### UML initial states
+### Sequence lifeline
+### Notes
 
-# Camera:
-## Reset view
+## Camera:
+### Reset view
 
-# History:
-## Reset diagram 
-## Redo
-## Undo
-## Enter replay mode
+## History:
+### Reset diagram 
+### Redo
+### Undo
+### Enter replay mode
 
-# ER Table
-## Toggle ER-Table
+## ER Table
+### Toggle ER-Table
 
-# Testcase
-## Toggle test-cases
+## Testcase
+### Toggle test-cases
 
 
 ### Technical Description
