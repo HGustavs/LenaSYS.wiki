@@ -12,9 +12,6 @@ The ER Diagram Tool is a web-based application that allows users to create and e
 ###  Exporting diagrams
 
 
-<img width="1413" alt="main" src="https://github.com/HGustavs/LenaSYS/assets/129263559/413e9e9e-65a2-4ab0-adea-c4bc231002e9">
-
-
 ## Technical Description
 The ER Diagram Tool is implemented using the following technologies:
 
