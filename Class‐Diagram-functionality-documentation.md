@@ -17,3 +17,7 @@ Image 3 shows how these different choices of example diagrams are created while 
 
 ![b7a84abb198ee018e7c44c2aa2d85216](https://github.com/HGustavs/LenaSYS/assets/164863298/a79fd1b5-410d-4cc3-a831-9266eb3347c1)
 > diagram.php: diagramDropDownToggle.
+
+
+![60f18020b803db94abe5c3baab88f7ce](https://github.com/HGustavs/LenaSYS/assets/164863298/564d8d44-c10b-4751-a550-084de2c28c72)
+> diagram.php: toggleDiagramDropdown()
