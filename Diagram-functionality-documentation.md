@@ -4,5 +4,8 @@ When new developers enter the project some confusion can arise to what type of f
 
 ## diagram.php
 
-
 ## diagram.js
+
+## diagram_IOHandler
+
+## diagram_IOHandler.php
