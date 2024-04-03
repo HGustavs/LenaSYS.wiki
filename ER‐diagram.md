@@ -3,16 +3,49 @@
 ##   Current Functionality
 The ER Diagram Tool is a web-based application that allows users to create and edit ER (Entity-Relationship) diagrams. The tool offers the following features:
 
-###  Adding and editing entities, attributes, and relationships
-###  Adding and editing cardinality constraints (1-to-1, 1-to-many, many-to-many)
-###  Adding and editing notes
-###  Grid and snap-to-grid functionality
-###  Ruler for measuring distances
-###  Undo and redo functionality
-###  Exporting diagrams
+* Adding and editing entities, attributes, and relationships
+* Adding and editing cardinality constraints (1-to-1, 1-to-many, many-to-many)
+* Adding and editing notes
+* Camera functionality
+* Grid and snap-to-grid functionality
+* Ruler for measuring distances
+* Undo and redo functionality
+* Exporting diagrams
+
+The main page of the application:
+
+<img width="1413" alt="main" src="https://github.com/HGustavs/LenaSYS/assets/129263559/24a432b3-59d5-4d0e-9257-8becb652619e">
+
+### Toolbar for diagram
+
+## Modes:
+
+# Pointer
+# Box Selection
+# ER Entities
+# ER Relations
+# Line
+# UML initial states
+# Sequence lifeline
+# Notes
+
+## Camera:
+# Reset view
+
+## History:
+# Reset diagram 
+# Redo
+# Undo
+# Enter replay mode
+
+## ER Table
+# Toggle ER-Table
+
+## Testcase
+# Toggle test-cases
 
 
-## Technical Description
+### Technical Description
 The ER Diagram Tool is implemented using the following technologies:
 
 * HTML, CSS, and JavaScript for the front-end
