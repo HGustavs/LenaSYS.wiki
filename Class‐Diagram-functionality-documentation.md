@@ -13,7 +13,7 @@ This file is used to create diagrams of various types. Specifically for class di
 > diagram.php: Class diagram example.
 
 
-Image 3 shows how these different choices of example diagrams are created while image 4 gives a insight in how they are implemented.
+Image 3 shows how these different choices of example diagrams are created in the diagram.php file while image 4 gives a insight in how they are used in the toggleDiagramDropdown() function in diagram.js file.
 
 ![b7a84abb198ee018e7c44c2aa2d85216](https://github.com/HGustavs/LenaSYS/assets/164863298/a79fd1b5-410d-4cc3-a831-9266eb3347c1)
 > diagram.php: diagramDropDownToggle.
