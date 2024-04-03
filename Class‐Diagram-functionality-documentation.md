@@ -1,5 +1,31 @@
 When new developers enter the project some confusion can arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling class diagrams and how it's implemented with various functions in DuggaSys.
 
+## appearance panel
+I have been documenting the relationship between the functionality in diagram.php and how its architecture is defined in the class diagram. So I looked into diagram.php more deeply and saw a function that seemed right for handling data such as the relation's name, type, font, and colors.
+
+image1 is the appearance panel that you can find in diagram.php where the user actions update the  display. 
+<img width="242" alt="Screenshot 2024-04-03 at 16 39 27" src="https://github.com/HGustavs/LenaSYS/assets/129367092/b9b4578d-9397-43bf-afad-8bd977edc1a2">
+diagram.php: Appearance. Filepath: DuggaSys/diagram.php
+
+
+Class Diagram
+
+Image2 is the class diagram that shows classes and attributes based on user settings. The Appearance class has properties like relationName, backgroundColor, etc., set by the user.
+<img width="917" alt="Screenshot 2024-04-03 at 18 21 13" src="https://github.com/HGustavs/LenaSYS/assets/129367092/72643808-7d58-4d53-acb4-ccdbdaf78a25">
+diagram.php: Class diagram example. Filepath: DuggaSys/diagram.php
+
+
+Code example:
+
+The code shows how diagram.php could look like.
+Image3 is an example that illustrates how diagram.php works with the class diagram, showing how user actions affect what the diagram.php file displays.
+<img width="1165" alt="Screenshot 2024-04-03 at 18 25 41" src="https://github.com/HGustavs/LenaSYS/assets/129367092/99f37e08-a5fa-490f-9a2b-28fd9eb0351d">
+diagram.php: PHP code example. Filepath: DuggaSys/diagram.php.
+
+
+
+
+
 ## Option panel
 
 The diagram.php file is used to create diagrams of various types. Specifically for class diagrams it contains functionality such as loading a set of example diagrams that can be UML, EI or ER diagram. If UML diagram is loaded it creates an example set of classes, enteties and conditions with its own variables and functions that can be manipualted for change depending on the system to be explained. This example can be seen in image 1 and 2.
