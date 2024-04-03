@@ -7,7 +7,7 @@ When new developers enter the project some confusion can arise to what type of f
 ## diagram.js
 This file essentially serves as the control center for user interactions within Duggas diagram. It's responsible for interpreting and managing a wide range of user inputs, spanning from simple keyboard shortcuts to intricate mouse actions on the diagram canvas. For instance, it handles the logic behind what happens when you click on buttons in the toolbar or perform actions like clicking an element, dragging it around, or resizing it. Essentially, it's the engine that translates user actions from the diagram.php into meaningful operations within the application. 
 
-For example an implementation in the diagram.js is to be able to move multiple selected objects without the need for external keys(see Image 1 below). This was implemented and fixed by the closed issue #11667 where the implementation is shown in image 2 below. 
+For example an implementation in the diagram.js is to be able to move multiple selected objects without the need for external keys (see Image 1). This was implemented and fixed by the closed issue #11667 where the implementation is shown in image 2 below. 
 
 
 ![Screenshot 2024-04-03 140855](https://github.com/HGustavs/LenaSYS/assets/164863298/dab597a1-b4e2-41ce-a07b-24e7e318c038)
