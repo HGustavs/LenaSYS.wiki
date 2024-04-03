@@ -10,6 +10,12 @@ This file essentially serves as the control center for user interactions within 
 For example an implementation in the diagram.js is to be able to move multiple selected objects without the need for external keys(see Image 1 below). This was implemented and fixed by the closed issue #11667 where the implementation is shown in image 2 below. 
 
 
+![Screenshot 2024-04-03 140855](https://github.com/HGustavs/LenaSYS/assets/164863298/dab597a1-b4e2-41ce-a07b-24e7e318c038)
+
+Image 1 - Moving multiple objects
+
+
+
 ![e8213e802c082106fd01ea4ba66a0a26](https://github.com/HGustavs/LenaSYS/assets/164863298/1a8552c9-0fb3-44d4-ba6f-74d2a4de23ab)
 
 Image 2 - [Fixed issue #11667](https://github.com/HGustavs/LenaSYS/pull/11755/commits/baf3d3d7adc76206a7c0e59121c96cf345ed76fe) 
