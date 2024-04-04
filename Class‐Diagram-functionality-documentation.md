@@ -1,5 +1,11 @@
 When new developers enter the project some confusion can arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling class diagrams and how it's implemented with various functions in DuggaSys.
 
+## Creative functions
+
+# UML Class
+
+# UML inheritance
+
 ## appearance panel
 I have been documenting the relationship between the functionality in diagram.php and how its architecture is defined in the class diagram. So I looked into diagram.php more deeply and saw a function that seemed right for handling data such as the relation's name, type, font, and colors.
 
@@ -52,5 +58,3 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 
 ![Screenshot 2024-04-04 114445](https://github.com/HGustavs/LenaSYS/assets/164863298/9f810386-aa37-479c-b606-ff9ea63fb71f)
 > Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
-
-## Creative functions
