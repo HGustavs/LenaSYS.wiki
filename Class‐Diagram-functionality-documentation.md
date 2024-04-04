@@ -45,3 +45,5 @@ Image 6 shows how these different choices of example diagrams are created in the
 
 ![60f18020b803db94abe5c3baab88f7ce](https://github.com/HGustavs/LenaSYS/assets/164863298/564d8d44-c10b-4751-a550-084de2c28c72)
 > Image 7: toggleDiagramDropdown(). Filepath: DuggaSys/diagram.js
+
+## IO-Handeling
