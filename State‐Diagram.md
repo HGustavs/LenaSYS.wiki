@@ -62,4 +62,8 @@ https://github.com/HGustavs/LenaSYS/pull/14193
 
 ### State transition
 
+The "line" functionality in the toolbar on the left-hand side is used to create arrows/lines between the different state-chart elements.
+
+![Skärmbild 2024-04-04 162046](https://github.com/HGustavs/LenaSYS/assets/129264882/c1fbeaaf-da62-4ddb-8f2a-91abe9088235)
+
 
