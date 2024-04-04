@@ -104,6 +104,7 @@ ER Relations represents association/relation between entities. Relations can hav
 
 
 <img width="41" alt="Screenshot 2024-04-03 at 21 26 39" src="https://github.com/HGustavs/LenaSYS/assets/129263559/0a20494f-681f-4f79-be37-8dc88fc5200a">
+
 An attribute allows user to create attributes for entities. Attribute can be selected by double-clicking on the "oval". By double-clicking on en attribute, "Options" panel comes on the right side of the screen with options: Name, Variant(normal, weakKey, multiple, candidate, primary, computed) and it can be save and/or locked/unlocked. 
 
 <img width="487" alt="Screenshot 2024-04-03 at 21 30 40" src="https://github.com/HGustavs/LenaSYS/assets/129263559/1544dda4-e20d-4743-92e4-9d03da2b5f38">
@@ -132,15 +133,62 @@ Reset view tool centers the camera to reset the view to the original size. This 
 
 ## History:
 ### Reset diagram 
+<img width="50" alt="Screenshot 2024-04-04 at 09 16 36" src="https://github.com/HGustavs/LenaSYS/assets/129263559/83f21cb7-e780-422f-9af5-e1bee7d3a2cd">
+
+Reset diagram tool resets the diagram to the default view. Tool can be activated by clicking on the icon.
+
 ### Redo
+<img width="44" alt="Screenshot 2024-04-04 at 09 19 04" src="https://github.com/HGustavs/LenaSYS/assets/129263559/5e644803-49c2-42ae-9a29-25d2d5edc350">
+
+Redo tool redoes the last change. For example if "Undo" actions needs to be reset. It can be activated by clicking on the icon or by pressing "CTRL + Y" on the keyboard. 
+
 ### Undo
+<img width="44" alt="Screenshot 2024-04-04 at 09 22 54" src="https://github.com/HGustavs/LenaSYS/assets/129263559/e4403da7-c2d4-4557-9458-fd59844a0356">
+
+Undo toll undoes the last change. It can be activated by clicking on the icon or by pressing "CTRL + Z" on the keyboard. 
+
 ### Enter replay mode
+<img width="44" alt="Screenshot 2024-04-04 at 09 24 09" src="https://github.com/HGustavs/LenaSYS/assets/129263559/82e1e8cd-30b6-4573-b88f-2f03496fbf7b">
+
+Replay mode shows the sequence of changes under the diagram creating process. "Play" button allows user to start/pause the replay. "Replay" button allows user to repeat the action. "Exit" button exits the replay mode. It can be also exited by pressing "escape" button on the keyboard.  
+<img width="990" alt="Screenshot 2024-04-04 at 09 31 39" src="https://github.com/HGustavs/LenaSYS/assets/129263559/c63c8629-14d0-4a51-83fb-ec5d6fbd7445">
+
+The "Delay" option allows user to delay the process (0.1s, 0.25s, 0.5s, 0.75s, 1s, 1.25s, 1.5s, 1.75s, 2s). It can be enabled by dragging the cursor to the left or right.
+The "Change" option allows the user to follow changes one after another at their own chosen speed. It can be enabled by dragging the cursor to the left or right.
+<img width="456" alt="Screenshot 2024-04-04 at 09 40 27" src="https://github.com/HGustavs/LenaSYS/assets/129263559/2f8690c0-0e0a-4f14-a2d5-58775aa32aa9">
+
 
 ## ER Table
 ### Toggle ER-Table
+<img width="47" alt="Screenshot 2024-04-04 at 09 42 21" src="https://github.com/HGustavs/LenaSYS/assets/129263559/54487ddf-43a5-406c-8ba1-35f5e857784d">
+
+Toggle ER-Table function shows a relation data table with all properties included. After clicking on the icon or pressing "E" on the keyboard properties can be seen on the right side of the screen in the "Options" container.
+
+<img width="934" alt="Screenshot 2024-04-04 at 09 47 47" src="https://github.com/HGustavs/LenaSYS/assets/129263559/3a796545-37bf-476f-971b-478832e8cc2f">
+
 
 ## Testcase
 ### Toggle test-cases
+<img width="46" alt="Screenshot 2024-04-04 at 09 48 58" src="https://github.com/HGustavs/LenaSYS/assets/129263559/40f16c1e-e01f-4e16-acd1-1c30a54ae6a6">
+
+It is used for state diagrams.
+
+
+## Check
+### Toggle error-check
+<img width="48" alt="Screenshot 2024-04-04 at 09 54 20" src="https://github.com/HGustavs/LenaSYS/assets/129263559/a34405c1-c3ec-4d6e-be08-bed1db7c729e">
+
+
+Toggle error-check shows errors on the ER-diagram. After clicking on the icon or pressing "H" on the keyboard mistakes will be shown with the red boarder on the ER-diagram. 
+<img width="637" alt="Screenshot 2024-04-04 at 09 53 12" src="https://github.com/HGustavs/LenaSYS/assets/129263559/7d800f86-3eaa-4cac-9a4c-81d3f99703d3">
+
+
+## Save
+### Save current diagram
+<img width="50" alt="Screenshot 2024-04-04 at 10 04 04" src="https://github.com/HGustavs/LenaSYS/assets/129263559/0530349a-d86c-423c-a203-008d57670cef">
+
+By clicking on "Save current diagram" button a table with required name for the diagram shows up. After clicking on "Save" diagram will be saved in ????????
+<img width="321" alt="Screenshot 2024-04-04 at 10 06 36" src="https://github.com/HGustavs/LenaSYS/assets/129263559/2f6d89c2-fc51-4012-a28f-198fb5183a92">
 
 
 ### Technical Description
