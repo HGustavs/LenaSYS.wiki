@@ -47,3 +47,5 @@ Image 6 shows how these different choices of example diagrams are created in the
 > Image 7: toggleDiagramDropdown(). Filepath: DuggaSys/diagram.js
 
 ## IO-Handeling
+
+For input and output handeling the diagram_IOHandler.php file handels features like loading, uploading and usage of example canvas with the implemenentations made in the diagram_IOHandler.js file. The diagram_IOHandler.php file essentially acts as a user interface for diagrams where directories can be created etc. For example one could upload a pre-created class diagram and use it here, altough its not specifically created for class diagrams, instead various of other formats can be used.
