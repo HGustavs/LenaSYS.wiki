@@ -3,10 +3,10 @@ When new developers enter the project some confusion can arise to what type of f
 ## appearance panel
 I have been documenting the relationship between the functionality in diagram.php and how its architecture is defined in the class diagram. So I looked into diagram.php more deeply and saw a function that seemed right for handling data such as the relation's name, type, font, and colors.
 
-image1 is the appearance panel that you can find in diagram.php where the user actions update the  display. 
+Image 1 shows the appearance panel that you can find in diagram.php where the user actions update the  display. 
 <img width="242" alt="Screenshot 2024-04-03 at 16 39 27" src="https://github.com/HGustavs/LenaSYS/assets/129367092/b9b4578d-9397-43bf-afad-8bd977edc1a2">
 
-diagram.php: Appearance. Filepath: DuggaSys/diagram.php
+Image 1: Appearance. Filepath: DuggaSys/diagram.php
 
 
 
