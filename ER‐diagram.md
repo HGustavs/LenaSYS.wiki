@@ -87,14 +87,7 @@ By clicking on "Save current diagram" button a table with required name for the 
 
 
 ## Current Functions (Duggasys/diagram.php)
-* `setElementPlacementType(type)`: <br> Sets the type of ER-Diagram element to be placed when using the placement tool. A function called setElementPlacementType with a parameter type set to a default value of elementTypes.EREntity. Inside the function, it assigns the value of the parameter type to the variable elementTypeSelected. 
-
-`
-function setElementPlacementType(type = elementTypes.EREntity)
-{
-    elementTypeSelected = type;
-}
-`
+* `setElementPlacementType(type)`: <br> Sets the type of ER-Diagram element to be placed when using the placement tool.
 
 * `togglePlacementType(parentType, childType)`: <br> Toggles the visibility of specific ER-Diagram element types within the placement tool.
 
