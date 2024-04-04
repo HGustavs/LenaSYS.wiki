@@ -5,8 +5,7 @@ The ER Diagram Tool is a web-based application that allows users to create and e
 
 * Adding and editing entities, attributes, and relationships
 * Adding and editing cardinality constraints (1-to-1, 1-to-many, many-to-many)
-* Adding and editing notes
-* Exporting diagrams
+* Import/Export diagrams
 
 The main page of the application:
 
@@ -22,6 +21,7 @@ The main page of the application:
 ER entity function allows the user to add ER-entity to the diagram. Each ER-entity represents an object which is representation of concepts or data. Each entity can hold a name of an object. ER entity is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty square which indicates ER-entity or using keyboard by pressing "3" . 
 
 By double-clicking on entity, "Options" panel comes on the right side of the screen with options : Type (ER, IE, UML, SD), Name, Variant (weak, normal) and Color (11 colors). Changes can be saved by clicking "Save". 
+Issue reference: #13116, #12358
 
 <img width="616" alt="Screenshot 2024-04-03 at 16 42 32" src="https://github.com/HGustavs/LenaSYS/assets/129263559/c70643bf-5421-4358-be20-448c2f1a8c3d">
 
@@ -32,6 +32,7 @@ An entity can be "Locked/Unlocked", preventing its movement or the placement of 
 
 ### ER Relations
 <img width="197" alt="Screenshot 2024-04-03 at 16 52 02" src="https://github.com/HGustavs/LenaSYS/assets/129263559/49218b35-e8e1-4982-9b4f-1ec375b03afd">
+Issue reference: #12162
 
 ER Relations represents association/relation between entities. Relations can have a name and by double-clicking on it it provides same "Options" panel as ER ER entity. ER Relations is set by default but it can also be activated by long-pressing on the icon and selected by clicking on empty "diamond" which indicates ER-relation or using keyboard by pressing "4". 
 
@@ -50,6 +51,7 @@ An attribute allows user to create attributes for entities. Attribute can be sel
 <img width="44" alt="Screenshot 2024-04-03 at 21 12 26" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d6904ee1-8ef5-438d-bd31-163792257e7d">
 
 Line represents connection between elements. Line can be activated by clicking on en icon or using keyboard by pressing "7". By double-clicking on the line, "Options" panel comes on the right side of the screen with option: Kinds(normal, double, recursive). 
+Issue reference: #13470
 
 <img width="559" alt="Screenshot 2024-04-03 at 21 34 47" src="https://github.com/HGustavs/LenaSYS/assets/129263559/6d284d2b-8e4b-43d4-b480-2eb165ecd8b1">
 
@@ -57,8 +59,10 @@ Line represents connection between elements. Line can be activated by clicking o
 ## ER Table
 ### Toggle ER-Table
 <img width="47" alt="Screenshot 2024-04-04 at 09 42 21" src="https://github.com/HGustavs/LenaSYS/assets/129263559/54487ddf-43a5-406c-8ba1-35f5e857784d">
+Issue reference: #11996
 
 Toggle ER-Table function shows a relation data table with all properties included. After clicking on the icon or pressing "E" on the keyboard properties can be seen on the right side of the screen in the "Options" container.
+Issue reference: #13218, #13212
 
 <img width="934" alt="Screenshot 2024-04-04 at 09 47 47" src="https://github.com/HGustavs/LenaSYS/assets/129263559/3a796545-37bf-476f-971b-478832e8cc2f">
 
@@ -70,6 +74,7 @@ Toggle ER-Table function shows a relation data table with all properties include
 Toggle error-check shows errors on the ER-diagram. After clicking on the icon or pressing "H" on the keyboard mistakes will be shown with the red boarder on the ER-diagram. The message "Error Check tool is ON" shows up. By clicking again on the icon the message "Error Check tool is OFF" and mistakes are not shown anymore.
 <img width="637" alt="Screenshot 2024-04-04 at 09 53 12" src="https://github.com/HGustavs/LenaSYS/assets/129263559/7d800f86-3eaa-4cac-9a4c-81d3f99703d3">
 
+Issue reference: #12804
 
 ## Save
 ### Save current diagram
@@ -86,29 +91,15 @@ By clicking on "Save current diagram" button a table with required name for the 
 
 * `togglePlacementType(parentType, childType)`: <br> Toggles the visibility of specific ER-Diagram element types within the placement tool.
 
-* `holdPlacementButtonDown(type)`:  <br>
-  Handles the mouse button event when placing an ER-Diagram element.
-
-* `holdPlacementButtonUp()`: <br> Handles the mouse button release event when placing an ER-Diagram element.
-
 * `togglePlacementTypeBox(parentType, childType)`: <br> Toggles the visibility of the specific ER-Diagram element type selection box within the placement tool.
 
 * `toggleErTable()`: <br> Toggles the visibility of the ER-Diagram table.
 
 * `toggleErrorCheck()`: <br> Toggles the error checking feature for the ER-Diagram.
 
-* `toggleA4Template()`: <br> Toggles the A4 template for the ER-Diagram.
-
 * `toggleDiagramDropdown()`: <br> Toggles the diagram dropdown menu for the ER-Diagram.
-
-* `loadMockupDiagram()`: <br> Loads a mockup diagram for the ER-Diagram.
 
 * `importDiagram()`: <br> Imports an ER-Diagram.
 
-* `loadDiagram()`: <br> Loads an ER-Diagram from local storage.
-
-* `undoLastAction()`: <br> Undoes the last action taken on the ER-Diagram.
-
-* `redoLastAction()`: <br> Redoes the last undone action on the ER-Diagram.
 
 
