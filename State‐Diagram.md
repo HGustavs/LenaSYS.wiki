@@ -19,13 +19,20 @@ state-chart diagrams. To get a state you press and hold on the ER entity icon re
 
 ![Skärmbild 2024-04-03 113324](https://github.com/HGustavs/LenaSYS/assets/129264882/23ee0940-e09a-45a7-b6d6-d05b43800a74)
 
+
 By double klicking a state the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states possition in the diagram and stops it from being moved untill it is unlocked with the same button. 
 
 ![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
+
 The panel also allows the user to transform the selected element into one of 4 options. A UML class element, a ER entity, an IE entity or a state.
 
 ![Skärmbild 2024-04-04 155545](https://github.com/HGustavs/LenaSYS/assets/129264882/cdc85207-f3a9-4711-84e3-ec8d8c5413ad)
+
+Issue relating to changing of types in options:
+https://github.com/HGustavs/LenaSYS/issues/14058
+
+
 
 ### State elements
 
