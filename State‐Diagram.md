@@ -56,7 +56,7 @@ While with the super state you also get the option to rename the element as well
 Issue relating to clipping outline for superstate:
 https://github.com/HGustavs/LenaSYS/issues/14038 
 
-Issue relating to super states and lifelines:
+Issue relating to movement of super states and lifelines:
 https://github.com/HGustavs/LenaSYS/pull/14193
 
 
