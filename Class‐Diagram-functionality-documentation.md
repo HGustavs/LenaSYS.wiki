@@ -9,9 +9,7 @@ Image 1 shows the appearance panel that you can find in diagram.php where the us
 
 
 
-Class Diagram:
-
-Image2 is the class diagram that shows classes and attributes based on user settings. The Appearance class has properties like relationName, backgroundColor, etc., set by the user.
+Image 2 shows classes and attributes based on user settings for class diagram. The Appearance class has properties like relationName, backgroundColor, etc., set by the user.
 <img width="917" alt="Screenshot 2024-04-03 at 18 21 13" src="https://github.com/HGustavs/LenaSYS/assets/129367092/72643808-7d58-4d53-acb4-ccdbdaf78a25">
 > Image 2: Class diagram example. Filepath: DuggaSys/diagram.php
 
