@@ -4,6 +4,9 @@ When new developers enter the project some confusion can arise to what type of f
 In this section different functions relating to class diagrams are explained.
 
 ## UML Class
+This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly.
+
+
 
 ## UML inheritance
 
