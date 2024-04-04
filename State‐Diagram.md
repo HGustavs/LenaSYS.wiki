@@ -53,6 +53,12 @@ While with the super state you also get the option to rename the element as well
 
 ![Skärmbild 2024-04-04 161730](https://github.com/HGustavs/LenaSYS/assets/129264882/4c7a9d0c-204b-4e44-9486-f781c6ea76b2)
 
+Issue relating to clipping outline for superstate:
+https://github.com/HGustavs/LenaSYS/issues/14038 
+
+Issue relating to super states and lifelines:
+https://github.com/HGustavs/LenaSYS/pull/14193
+
 
 ### State transition
 
