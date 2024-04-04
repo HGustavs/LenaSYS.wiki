@@ -75,8 +75,9 @@ Toggle error-check shows errors on the ER-diagram. After clicking on the icon or
 ### Save current diagram
 <img width="50" alt="Screenshot 2024-04-04 at 10 04 04" src="https://github.com/HGustavs/LenaSYS/assets/129263559/0530349a-d86c-423c-a203-008d57670cef">
 
-By clicking on "Save current diagram" button a table with required name for the diagram shows up. After clicking on "Save" diagram will be saved in ????????
-</br>
+By clicking on "Save current diagram" button a table with required name for the diagram shows up. After clicking on "Save" diagram will be saved.
+
+<br>
 <img width="321" alt="Screenshot 2024-04-04 at 10 06 36" src="https://github.com/HGustavs/LenaSYS/assets/129263559/2f6d89c2-fc51-4012-a28f-198fb5183a92">
 
 
