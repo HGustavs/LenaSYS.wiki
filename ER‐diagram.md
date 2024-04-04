@@ -82,33 +82,33 @@ By clicking on "Save current diagram" button a table with required name for the 
 
 
 ## Current Functions (Duggasys/diagram.php)
-* setElementPlacementType(type): <br> Sets the type of ER-Diagram element to be placed when using the placement tool.
+* `setElementPlacementType(type)`: <br> Sets the type of ER-Diagram element to be placed when using the placement tool.
 
-* togglePlacementType(parentType, childType): <br> Toggles the visibility of specific ER-Diagram element types within the placement tool.
+* `togglePlacementType(parentType, childType)`: <br> Toggles the visibility of specific ER-Diagram element types within the placement tool.
 
-* holdPlacementButtonDown(type):  <br>
+* `holdPlacementButtonDown(type)`:  <br>
   Handles the mouse button event when placing an ER-Diagram element.
 
-* holdPlacementButtonUp(): <br> Handles the mouse button release event when placing an ER-Diagram element.
+* `holdPlacementButtonUp()`: <br> Handles the mouse button release event when placing an ER-Diagram element.
 
-* togglePlacementTypeBox(parentType, childType): <br> Toggles the visibility of the specific ER-Diagram element type selection box within the placement tool.
+* `togglePlacementTypeBox(parentType, childType)`: <br> Toggles the visibility of the specific ER-Diagram element type selection box within the placement tool.
 
-* toggleErTable(): <br> Toggles the visibility of the ER-Diagram table.
+* `toggleErTable()`: <br> Toggles the visibility of the ER-Diagram table.
 
-* toggleErrorCheck(): <br> Toggles the error checking feature for the ER-Diagram.
+* `toggleErrorCheck()`: <br> Toggles the error checking feature for the ER-Diagram.
 
-* toggleA4Template(): <br> Toggles the A4 template for the ER-Diagram.
+* `toggleA4Template()`: <br> Toggles the A4 template for the ER-Diagram.
 
-* toggleDiagramDropdown(): <br> Toggles the diagram dropdown menu for the ER-Diagram.
+* `toggleDiagramDropdown()`: <br> Toggles the diagram dropdown menu for the ER-Diagram.
 
-* loadMockupDiagram(): <br> Loads a mockup diagram for the ER-Diagram.
+* `loadMockupDiagram()`: <br> Loads a mockup diagram for the ER-Diagram.
 
-* importDiagram(): <br> Imports an ER-Diagram.
+* `importDiagram()`: <br> Imports an ER-Diagram.
 
-* loadDiagram(): <br> Loads an ER-Diagram from local storage.
+* `loadDiagram()`: <br> Loads an ER-Diagram from local storage.
 
-* undoLastAction(): <br> Undoes the last action taken on the ER-Diagram.
+* `undoLastAction()`: <br> Undoes the last action taken on the ER-Diagram.
 
-* redoLastAction(): <br> Redoes the last undone action on the ER-Diagram.
+* `redoLastAction()`: <br> Redoes the last undone action on the ER-Diagram.
 
 
