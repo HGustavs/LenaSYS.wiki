@@ -44,53 +44,10 @@ To create an initial state, a final state or a super state you press and hold th
 
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
 
-The code responsible for this popout menu is located in the diagram.php file in the DuggaSys repository. The code spans from line 514 to lin 558 and looks like this.
+Just like with the regular states, you can double click these elements to get the "option" menu but with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
 
-> <div> <!--state elements start--><!--Initial state button-->
-     <div id="elementPlacement9"
-          class="SDButton diagramIcons toolbarMode"
-          onclick='setElementPlacementType(9); setMouseMode(2);'
-          onmouseup='holdPlacementButtonUp()'
-          onmousedown="holdPlacementButtonDown(9)"><!--<-- UML functionality -->
-         <img src="../Shared/icons/diagram_UML_initial_state.svg" alt="UML initial state"/>
-         <span class="toolTipText"><b>UML initial state</b><br>
-             <p>Creates an initial state for UML.</p>
-             <p>The initial state represents the start of a process.</p>
-             <br>
-             <p id="tooltip-STATE_INITIAL" class="key_tooltip">Keybinding:</p>
-         </span>
-         <div id="togglePlacementTypeButton9" class="placementTypeIcon togglePlacementTypeButton">
-             <img src="../Shared/icons/diagram_toolbar_arrow.svg" alt="An arrow for expanding this menu option"/>
-         </div>
-     </div>    
-     <div id="diagramPopOut"><!--Initial state -->
-         <div id="togglePlacementTypeBox9" class="togglePlacementTypeBox togglePlacementTypeBoxEntity"><!--<-- UML functionality start-->
-             <div class="placementTypeBoxIcons activePlacementType" onclick='togglePlacementType(9,9); setElementPlacementType(9); setMouseMode(2);'>
-                 <img src="../Shared/icons/diagram_UML_initial_state.svg" alt="UML initial state"/>
-                 <span class="placementTypeToolTipText"><b>UML initial state</b><br>
-                     <p>Creates an initial state for UML.</p>
-                     <p>The initial state represents the start of a process.</p>
-                 </span>
-             </div><!--Final state -->
-             <div class="placementTypeBoxIcons" onclick='togglePlacementType(10,9); setElementPlacementType(10); setMouseMode(2);'>
-                 <img src="../Shared/icons/diagram_UML_final_state.svg" alt="UML final state"/>
-                 <span class="placementTypeToolTipText"><b>UML final state</b><br>
-                     <p>Change to UML final state</p>
-                     <p>Creates a final state for UML.</p>
-                     <p>The final state represents where a process ends.</p>
-                 </span>
-             </div><!--Super state -->
-             <div class="placementTypeBoxIcons" onclick='togglePlacementType(11,9); setElementPlacementType(11); setMouseMode(2);' >
-                 <img src="../Shared/icons/diagram_super_state.svg" alt="UML super state"/>
-                 <span class="placementTypeToolTipText"><b>UML super state</b><br>
-                     <p>Change to UML super state</p>
-                     <p>Creates a super state.</p>
-                     <p>A state that can contain substates.</p>
-                 </span>
-             </div>                           
-         </div>
-     </div>
-> </div>
+![Skärmbild 2024-04-04 161347](https://github.com/HGustavs/LenaSYS/assets/129264882/9619e700-55d7-4111-89a0-c58037d70d70)
+
 
 ### State transition
 
