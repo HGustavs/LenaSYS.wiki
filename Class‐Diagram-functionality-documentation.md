@@ -9,8 +9,10 @@ This function is used to create a class for a class diagram with a preset struct
 ![Screenshot 2024-04-04 122450](https://github.com/HGustavs/LenaSYS/assets/164863298/1b277742-3ee2-42a1-b521-1ceca9109f1b)
 > Image 1: UML Class. Filepath: DuggaSys/diagram.php
 
+
 ![Screenshot 2024-04-04 122506](https://github.com/HGustavs/LenaSYS/assets/164863298/66a72d5c-63aa-4dbe-b0a7-4bfd4e2573d7)
 > Image 2: Classes creation. Filepath: DuggaSys/diagram.php
+
 
 The functionality to place the elements or the entities are created in the diagram.js file and shown in image 3. This functionality is called from the diagram.php file which acts like a mouseplacer of a chosen UML class. 
 
