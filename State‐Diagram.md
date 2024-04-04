@@ -12,14 +12,16 @@ The State-diagram tool is a web based tool giving users the ability to create an
 
 ## Modes:
 
-### State diagram
+### State-Chart states
 
 The toolbar on the left-hand side has many different features that can be used to create
 state-chart diagrams. To get a state you press and hold on the ER entity icon represented by a big square. That will create a popout menu that includes State-chart states. 
 
 ![Skärmbild 2024-04-03 113324](https://github.com/HGustavs/LenaSYS/assets/129264882/23ee0940-e09a-45a7-b6d6-d05b43800a74)
 
+By double klicking a state the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states possition in the diagram and stops it from being moved untill it is unlocked with the same button.
 
+![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
 
 ### State elements
