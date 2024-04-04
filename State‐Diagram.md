@@ -79,6 +79,6 @@ Issue relating to the label of recursive arrow being behind its state:
 https://github.com/HGustavs/LenaSYS/pull/14214
 
 Issue relating to the saving of Straight vs Segmented lines:
-https://github.com/HGustavs/LenaSYS/pull/13780
+[#13780](https://github.com/HGustavs/LenaSYS/pull/13780)
 
 
