@@ -4,7 +4,7 @@
 
 The State-diagram tool is a web based tool giving users the ability to create and edit state chart diagrams. This wiki is made with the intent to clarify and give a general outlook of the state-chart diagram functions of the DuggaSys diagram tool. The diagram tool offers the following features used for creating State-chart diagrams:
 
-
+wdwdwdwdwd
 
 
 The toolbar on the left-hand side has many different features that can be used to create
