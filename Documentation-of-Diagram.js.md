@@ -14,7 +14,6 @@ The class contains a static object called `ChangeTypes`, this variable lists all
 ### StateChangeFactory 
 This class will create a new element-object, this will have return a StateChange with the appropriate values set for each types.
 
-
 #### Methods
 The method `ElementCreated()` takes unique values from the default and returns a new StateChange with the element ids and those values. The method `ElementDeleted()` will for every object in the array, get id and add it to the array ids. The method `ElementsMoved()` is a bit more complex, but the method will update the StateChange values with new the new x and y-coordinates. `ElementsResized()` changes the StateChange for all elements that were resized. `ElementsMovedAndResized()` will update the StateChange with the new width and height as well as the new x and y-position. `ElementAttributesChanged()` will use a list of changed objects and for attribut in it, it will add it to the values of a StateChange. For the method `LineAdded()`, it will get the keys and set the values for the line and return a new StateChange. `LinesRemoved()` will remove lines, and will return a new StateChange. The same can be said for `ElementsAndLinesDeleted`. For the method `ElementsAndLinesCreated()`, it will take all the elements and lines created as input, it will then filter out the unique keys from elements and lines respectively. The keys will be values that will be respectively pushed to a new StateChange with their ID and timestamp. 
 
@@ -143,3 +142,43 @@ The latter part of the code defines functions that manage the visibility and int
 
 ### Event Handlers for Diagram Element Placement
 For each diagram type and its associated buttons, event handlers are assigned for mouse down actions to initiate the placement of diagram elements. This interactive functionality is key to enabling users to build diagrams by selecting and placing various types of elements onto the canvas.
+
+# EVENTS (As of April 2 2024)
+
+## Window and Document Events 
+
+### Keyboard Interactions
+The code defines actions for when specific keys or combinations are pressed and released. These actions include toggling controls like zoom, grid snapping, and dark mode, selecting all elements, moving objects, changing the camera center, and more specialized functions like initiating element placement or triggering state changes.
+
+### Window Resize 
+Adjusts the diagram's layout and elements in response to window size changes to maintain the proper arrangement and visibility.
+
+## Mouse Events
+
+### General Mouse Interactions
+Handles mouse down, up, and move events across the diagramming area. This includes initiating element dragging, selecting, resizing, placing new elements, and managing the selection box for group actions.
+
+### Element and Line Interaction
+Specialized handlers for interactions with diagram elements (entities, relationships, attributes, etc.) and lines, including clicking to select, double-clicking for properties, dragging to move or resize, and more.
+
+### Zooming
+Utilizes the mouse wheel for zooming in and out of the diagram view, providing a dynamic way to inspect details or get an overview.
+
+## Diagram Interaction Logic
+
+### Element Placement and Edge Creation
+Supports placing new diagram elements (like entities, relationships, and notes) and creating edges (lines) between elements, including handling the temporary visual feedback (ghost elements and lines) for placement before confirmation.
+
+### Selection and Manipulation
+Allows for selecting one or multiple elements, moving them around, and dynamically updating properties like size and position based on user input.
+
+### Visual Feedback and Utilities
+Provides visual cues for various actions, like changing cursor styles, displaying selection boxes, and updating toolbars based on the context of the interaction.
+
+## State Management and Utility Functions
+
+### State Changes and History
+Manages changes in the diagram's state, such as element placement or property updates, enabling undo/redo functionality through a history mechanism.
+
+### Utility Functions
+Includes various utilities for calculating positions, determining selection, and handling complex interactions like label placement and line detection for interactions.
