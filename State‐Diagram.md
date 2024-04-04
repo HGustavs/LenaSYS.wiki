@@ -25,7 +25,7 @@ By double klicking a state the "options" panel pops out from the right side of t
 ![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
 Issue relating to changing of attributes in options menu:
-https://github.com/HGustavs/LenaSYS/issues/13961 
+[#13961](https://github.com/HGustavs/LenaSYS/issues/13961)
 
 
 
@@ -34,7 +34,7 @@ The panel also allows the user to transform the selected element into one of 4 o
 ![Skärmbild 2024-04-04 155545](https://github.com/HGustavs/LenaSYS/assets/129264882/cdc85207-f3a9-4711-84e3-ec8d8c5413ad)
 
 Issue relating to changing of types in options:
-https://github.com/HGustavs/LenaSYS/issues/14058
+[#14058](https://github.com/HGustavs/LenaSYS/issues/14058)
 
 
 
@@ -54,10 +54,10 @@ While with the super state you also get the option to rename the element as well
 ![Skärmbild 2024-04-04 161730](https://github.com/HGustavs/LenaSYS/assets/129264882/4c7a9d0c-204b-4e44-9486-f781c6ea76b2)
 
 Issue relating to clipping outline for superstate:
-https://github.com/HGustavs/LenaSYS/issues/14038 
+[#14038](https://github.com/HGustavs/LenaSYS/issues/14038) 
 
 Issue relating to movement of super states and lifelines:
-https://github.com/HGustavs/LenaSYS/pull/14193
+[#14192](https://github.com/HGustavs/LenaSYS/issues/14192)
 
 
 ### State transition
@@ -73,12 +73,12 @@ By double klicking the lines you get the same "option" menu but with the lines t
 Some issues involving the Line functionality of the diagram tool include:
 
 Issue relating to lines drawn between initial states and regular states:
-https://github.com/HGustavs/LenaSYS/pull/13665
+[#13649](https://github.com/HGustavs/LenaSYS/issues/13649)
 
 Issue relating to the label of recursive arrow being behind its state:
-https://github.com/HGustavs/LenaSYS/pull/14214
+[#14191](https://github.com/HGustavs/LenaSYS/issues/14191)
 
 Issue relating to the saving of Straight vs Segmented lines:
-[#13780](https://github.com/HGustavs/LenaSYS/pull/13780)
+[#13730](https://github.com/HGustavs/LenaSYS/issues/13730)
 
 
