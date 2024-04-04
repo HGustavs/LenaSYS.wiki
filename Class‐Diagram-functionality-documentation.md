@@ -53,6 +53,4 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 ![Screenshot 2024-04-04 114445](https://github.com/HGustavs/LenaSYS/assets/164863298/9f810386-aa37-479c-b606-ff9ea63fb71f)
 > Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
 
-## Entities
-
-## 
+## Creative functions
