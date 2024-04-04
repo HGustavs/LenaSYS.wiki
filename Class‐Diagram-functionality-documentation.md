@@ -5,8 +5,7 @@ I have been documenting the relationship between the functionality in diagram.ph
 
 Image 1 shows the appearance panel that you can find in diagram.php where the user actions update the  display. 
 <img width="242" alt="Screenshot 2024-04-03 at 16 39 27" src="https://github.com/HGustavs/LenaSYS/assets/129367092/b9b4578d-9397-43bf-afad-8bd977edc1a2">
-
-Image 1: Appearance. Filepath: DuggaSys/diagram.php
+> Image 1: Appearance. Filepath: DuggaSys/diagram.php
 
 
 
