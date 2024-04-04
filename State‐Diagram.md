@@ -30,6 +30,7 @@ https://github.com/HGustavs/LenaSYS/issues/13961
 
 
 The panel also allows the user to transform the selected element into one of 4 options. A UML class element, a ER entity, an IE entity or a state.
+
 ![Skärmbild 2024-04-04 155545](https://github.com/HGustavs/LenaSYS/assets/129264882/cdc85207-f3a9-4711-84e3-ec8d8c5413ad)
 
 Issue relating to changing of types in options:
