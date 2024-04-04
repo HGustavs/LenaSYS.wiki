@@ -15,9 +15,7 @@ Image 2 shows classes and attributes based on user settings for class diagram. T
 
 
 
-Code example:
 
-The code shows how diagram.php could look like.
 Image 3 shows an example that illustrates how diagram.php works with the class diagram, showing how user actions affect what the diagram.php file displays.
 <img width="1165" alt="Screenshot 2024-04-03 at 18 25 41" src="https://github.com/HGustavs/LenaSYS/assets/129367092/99f37e08-a5fa-490f-9a2b-28fd9eb0351d">
 > Image 3: PHP code example. Filepath: DuggaSys/diagram.php.
