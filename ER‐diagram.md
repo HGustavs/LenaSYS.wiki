@@ -6,10 +6,6 @@ The ER Diagram Tool is a web-based application that allows users to create and e
 * Adding and editing entities, attributes, and relationships
 * Adding and editing cardinality constraints (1-to-1, 1-to-many, many-to-many)
 * Adding and editing notes
-* Camera functionality
-* Grid and snap-to-grid functionality
-* Ruler for measuring distances
-* Undo and redo functionality
 * Exporting diagrams
 
 The main page of the application:
@@ -19,19 +15,6 @@ The main page of the application:
 # Toolbar for diagram
 
 ## Modes:
-
-### Pointer
-<img width="42" alt="Screenshot 2024-04-03 at 16 05 52" src="https://github.com/HGustavs/LenaSYS/assets/129263559/78916596-cd0b-4517-a9ef-ac40286e0fef">
-
-Pointer allows the user navigate the workspace - select and move different objects (entities, relations, lines, notes...). Pointer can be activated by left-click on a mouse on the Pointer icon or using keyboard by pressing "1".
-
-### Box Selection
-<img width="42" alt="Screenshot 2024-04-03 at 16 30 41" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d9c2ac8d-a20b-4bd8-b938-fd472be973e9">
-
-Box Selection function allows to select multiple elements within the selected area. It can be activated by left-click on a mouse on the Box Selection icon or using keyboard by pressing "2". To select multiple elements user needs to click on the start point of the area which user needs to be selected ant drag the marked area over the elements. After marking the elements they could be deleted or moved.
-
-<img width="667" alt="Screenshot 2024-04-03 at 21 21 15" src="https://github.com/HGustavs/LenaSYS/assets/129263559/afb3dd1c-a759-4cb9-8bbd-e94306dba42f">
-
 
 ### ER Entity
 <img width="200" alt="Screenshot 2024-04-03 at 16 32 54" src="https://github.com/HGustavs/LenaSYS/assets/129263559/bb0279d2-a1e8-4f1c-a607-a9d0f6cea2bb">
@@ -71,45 +54,6 @@ Line represents connection between elements. Line can be activated by clicking o
 <img width="559" alt="Screenshot 2024-04-03 at 21 34 47" src="https://github.com/HGustavs/LenaSYS/assets/129263559/6d284d2b-8e4b-43d4-b480-2eb165ecd8b1">
 
 
-### Other tools which are not used for ER-diagram:
-* UML initial states
-* Sequence lifeline
-* Notes
-
-
-## Camera:
-### Reset view
-<img width="50" alt="Screenshot 2024-04-03 at 21 36 49" src="https://github.com/HGustavs/LenaSYS/assets/129263559/e6083b45-bf42-40de-9582-b543dc05ba2e">
-
-Reset view tool centers the camera to reset the view to the original size. This can be done by clicking on the Reset view icon or clicking on a "HOME" button. 
-
-## History:
-### Reset diagram 
-<img width="50" alt="Screenshot 2024-04-04 at 09 16 36" src="https://github.com/HGustavs/LenaSYS/assets/129263559/83f21cb7-e780-422f-9af5-e1bee7d3a2cd">
-
-Reset diagram tool resets the diagram to the default view. Tool can be activated by clicking on the icon.
-
-### Redo
-<img width="44" alt="Screenshot 2024-04-04 at 09 19 04" src="https://github.com/HGustavs/LenaSYS/assets/129263559/5e644803-49c2-42ae-9a29-25d2d5edc350">
-
-Redo tool redoes the last change. For example if "Undo" actions needs to be reset. It can be activated by clicking on the icon or by pressing "CTRL + Y" on the keyboard. 
-
-### Undo
-<img width="44" alt="Screenshot 2024-04-04 at 09 22 54" src="https://github.com/HGustavs/LenaSYS/assets/129263559/e4403da7-c2d4-4557-9458-fd59844a0356">
-
-Undo toll undoes the last change. It can be activated by clicking on the icon or by pressing "CTRL + Z" on the keyboard. 
-
-### Enter replay mode
-<img width="44" alt="Screenshot 2024-04-04 at 09 24 09" src="https://github.com/HGustavs/LenaSYS/assets/129263559/82e1e8cd-30b6-4573-b88f-2f03496fbf7b">
-
-Replay mode shows the sequence of changes under the diagram creating process. "Play" button allows user to start/pause the replay. "Replay" button allows user to repeat the action. "Exit" button exits the replay mode. It can be also exited by pressing "escape" button on the keyboard.  
-<img width="990" alt="Screenshot 2024-04-04 at 09 31 39" src="https://github.com/HGustavs/LenaSYS/assets/129263559/c63c8629-14d0-4a51-83fb-ec5d6fbd7445">
-
-The "Delay" option allows user to delay the process (0.1s, 0.25s, 0.5s, 0.75s, 1s, 1.25s, 1.5s, 1.75s, 2s). It can be enabled by dragging the cursor to the left or right.
-The "Change" option allows the user to follow changes one after another at their own chosen speed. It can be enabled by dragging the cursor to the left or right.
-<img width="456" alt="Screenshot 2024-04-04 at 09 40 27" src="https://github.com/HGustavs/LenaSYS/assets/129263559/2f8690c0-0e0a-4f14-a2d5-58775aa32aa9">
-
-
 ## ER Table
 ### Toggle ER-Table
 <img width="47" alt="Screenshot 2024-04-04 at 09 42 21" src="https://github.com/HGustavs/LenaSYS/assets/129263559/54487ddf-43a5-406c-8ba1-35f5e857784d">
@@ -117,14 +61,6 @@ The "Change" option allows the user to follow changes one after another at their
 Toggle ER-Table function shows a relation data table with all properties included. After clicking on the icon or pressing "E" on the keyboard properties can be seen on the right side of the screen in the "Options" container.
 
 <img width="934" alt="Screenshot 2024-04-04 at 09 47 47" src="https://github.com/HGustavs/LenaSYS/assets/129263559/3a796545-37bf-476f-971b-478832e8cc2f">
-
-
-## Testcase
-### Toggle test-cases
-<img width="46" alt="Screenshot 2024-04-04 at 09 48 58" src="https://github.com/HGustavs/LenaSYS/assets/129263559/40f16c1e-e01f-4e16-acd1-1c30a54ae6a6">
-
-It is used for state diagrams.
-
 
 ## Check
 ### Toggle error-check
@@ -142,13 +78,6 @@ Toggle error-check shows errors on the ER-diagram. After clicking on the icon or
 By clicking on "Save current diagram" button a table with required name for the diagram shows up. After clicking on "Save" diagram will be saved in ????????
 <img width="321" alt="Screenshot 2024-04-04 at 10 06 36" src="https://github.com/HGustavs/LenaSYS/assets/129263559/2f6d89c2-fc51-4012-a28f-198fb5183a92">
 
-
-### Technical Description
-The ER Diagram Tool is implemented using the following technologies:
-
-* HTML, CSS, and JavaScript for the front-end
-* PHP for handling server-side requests
-* MySQL for storing diagram data
 
 ## Current Functions (Duggasys/diagram.php)
 * setElementPlacementType(type): <br> Sets the type of ER-Diagram element to be placed when using the placement tool.
