@@ -7,9 +7,11 @@ In this section different functions relating to class diagrams are explained.
 This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly.
 
 ![Screenshot 2024-04-04 122450](https://github.com/HGustavs/LenaSYS/assets/164863298/1b277742-3ee2-42a1-b521-1ceca9109f1b)
+> Image 1: UML Class. Filepath: DuggaSys/diagram.php
 ![Screenshot 2024-04-04 122506](https://github.com/HGustavs/LenaSYS/assets/164863298/66a72d5c-63aa-4dbe-b0a7-4bfd4e2573d7)
+> Image 2: Classes creation. Filepath: DuggaSys/diagram.php
 ![Screenshot 2024-04-04 122708](https://github.com/HGustavs/LenaSYS/assets/164863298/8771f1d6-a215-45be-9e56-9d5d6067b464)
-
+> Image 3: UML Classes implementation. Filepath: DuggaSys/diagram.js
 
 ## UML inheritance
 
