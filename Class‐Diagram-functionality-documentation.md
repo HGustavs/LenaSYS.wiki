@@ -48,4 +48,11 @@ Image 6 shows how these different choices of example diagrams are created in the
 
 ## IO-Handeling
 
-For input and output handeling the diagram_IOHandler.php file handels features like loading, uploading and usage of example canvas with the implemenentations made in the diagram_IOHandler.js file. The diagram_IOHandler.php file essentially acts as a user interface for diagrams where directories can be created etc. For example one could upload a pre-created class diagram and use it here, altough its not specifically created for class diagrams, instead various of other formats can be used.
+For input and output handeling the diagram_IOHandler.php file handels features like loading, uploading and usage of example canvas with the implemenentations made in the diagram_IOHandler.js file. The diagram_IOHandler.php file essentially acts as a user interface for diagrams where directories can be created etc. For example one could upload a pre-created class diagram and use it here, altough its not specifically created for class diagrams, instead various of other formats can be used. Image 8 shows functionality of the diagram_IOHandler.php file which could be used for a class diagram.
+
+![Screenshot 2024-04-04 114445](https://github.com/HGustavs/LenaSYS/assets/164863298/9f810386-aa37-479c-b606-ff9ea63fb71f)
+> Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
+
+## Entities
+
+## 
