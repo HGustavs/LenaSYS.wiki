@@ -48,6 +48,11 @@ Just like with the regular states, you can double click these elements to get th
 
 ![Skärmbild 2024-04-04 161347](https://github.com/HGustavs/LenaSYS/assets/129264882/9619e700-55d7-4111-89a0-c58037d70d70)
 
+While with the super state you also get the option to rename the element as well as the same color, save and lock options.
+
+
+![Skärmbild 2024-04-04 161730](https://github.com/HGustavs/LenaSYS/assets/129264882/4c7a9d0c-204b-4e44-9486-f781c6ea76b2)
+
 
 ### State transition
 
