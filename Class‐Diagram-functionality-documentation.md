@@ -1,6 +1,7 @@
 When new developers enter the project some confusion can arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling class diagrams and how it's implemented with various functions in DuggaSys.
 
 # Creative functions
+In this section different functions relating to class diagrams are explained.
 
 ## UML Class
 
