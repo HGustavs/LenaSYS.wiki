@@ -12,53 +12,6 @@ The ER Diagram Tool is a web-based application that allows users to create and e
 * Undo and redo functionality
 * Exporting diagrams
 
-## Current Functions (Duggasys/diagram.php)
-* setElementPlacementType(type): <br> Sets the type of ER-Diagram element to be placed when using the placement tool.
-
-* togglePlacementType(parentType, childType): <br> Toggles the visibility of specific ER-Diagram element types within the placement tool.
-
-* holdPlacementButtonDown(type):  <br>
-  Handles the mouse button event when placing an ER-Diagram element.
-
-* holdPlacementButtonUp(): <br> Handles the mouse button release event when placing an ER-Diagram element.
-
-* togglePlacementTypeBox(parentType, childType): <br> Toggles the visibility of the specific ER-Diagram element type selection box within the placement tool.
-
-* centerCamera(): <br> Centers the camera on the diagram.
-
-* resetDiagramAlert(): <br> Alerts the user that the diagram will be reset.
-
-* toggleErTable(): <br> Toggles the visibility of the ER-Diagram table.
-
-* toggleErrorCheck(): <br> Toggles the error checking feature for the ER-Diagram.
-
-* toggleGrid(): <br> Toggles the grid for the ER-Diagram.
-
-* toggleSnapToGrid(): <br> Toggles the snap-to-grid feature for the ER-Diagram.
-
-* toggleRuler(): <br> Toggles the ruler for the ER-Diagram.
-
-* toggleA4Template(): <br> Toggles the A4 template for the ER-Diagram.
-
-* toggleA4Vertical(): <br> Toggles the A4 template's vertical orientation.
-
-* toggleA4Horizontal(): <br> Toggles the A4 template's horizontal orientation.
-
-* toggleDarkmode(): <br> Toggles the dark mode for the ER-Diagram.
-
-* toggleDiagramDropdown(): <br> Toggles the diagram dropdown menu for the ER-Diagram.
-
-* loadMockupDiagram(): <br> Loads a mockup diagram for the ER-Diagram.
-
-* importDiagram(): <br> Imports an ER-Diagram.
-
-* loadDiagram(): <br> Loads an ER-Diagram from local storage.
-
-* undoLastAction(): <br> Undoes the last action taken on the ER-Diagram.
-
-* redoLastAction(): <br> Redoes the last undone action on the ER-Diagram.
-
-
 The main page of the application:
 
 <img width="1413" alt="main" src="https://github.com/HGustavs/LenaSYS/assets/129263559/24a432b3-59d5-4d0e-9257-8becb652619e">
@@ -197,6 +150,56 @@ The ER Diagram Tool is implemented using the following technologies:
 * HTML, CSS, and JavaScript for the front-end
 * PHP for handling server-side requests
 * MySQL for storing diagram data
+
+## Current Functions (Duggasys/diagram.php)
+* setElementPlacementType(type): <br> Sets the type of ER-Diagram element to be placed when using the placement tool.
+
+* togglePlacementType(parentType, childType): <br> Toggles the visibility of specific ER-Diagram element types within the placement tool.
+
+* holdPlacementButtonDown(type):  <br>
+  Handles the mouse button event when placing an ER-Diagram element.
+
+* holdPlacementButtonUp(): <br> Handles the mouse button release event when placing an ER-Diagram element.
+
+* togglePlacementTypeBox(parentType, childType): <br> Toggles the visibility of the specific ER-Diagram element type selection box within the placement tool.
+
+* centerCamera(): <br> Centers the camera on the diagram.
+
+* resetDiagramAlert(): <br> Alerts the user that the diagram will be reset.
+
+* toggleErTable(): <br> Toggles the visibility of the ER-Diagram table.
+
+* toggleErrorCheck(): <br> Toggles the error checking feature for the ER-Diagram.
+
+* toggleGrid(): <br> Toggles the grid for the ER-Diagram.
+
+* toggleSnapToGrid(): <br> Toggles the snap-to-grid feature for the ER-Diagram.
+
+* toggleRuler(): <br> Toggles the ruler for the ER-Diagram.
+
+* toggleA4Template(): <br> Toggles the A4 template for the ER-Diagram.
+
+* toggleA4Vertical(): <br> Toggles the A4 template's vertical orientation.
+
+* toggleA4Horizontal(): <br> Toggles the A4 template's horizontal orientation.
+
+* toggleDarkmode(): <br> Toggles the dark mode for the ER-Diagram.
+
+* toggleDiagramDropdown(): <br> Toggles the diagram dropdown menu for the ER-Diagram.
+
+* loadMockupDiagram(): <br> Loads a mockup diagram for the ER-Diagram.
+
+* importDiagram(): <br> Imports an ER-Diagram.
+
+* loadDiagram(): <br> Loads an ER-Diagram from local storage.
+
+* undoLastAction(): <br> Undoes the last action taken on the ER-Diagram.
+
+* redoLastAction(): <br> Redoes the last undone action on the ER-Diagram.
+
+
+
+
 
 ### Front-end
 The front-end of the ER Diagram Tool is built using HTML, CSS, and JavaScript. The user interface is composed of a toolbar for adding and editing elements, a canvas for creating and editing the diagram, and a panel for displaying properties and options.
