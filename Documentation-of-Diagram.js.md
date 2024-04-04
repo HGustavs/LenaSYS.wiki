@@ -127,3 +127,19 @@ The `data`, `lines`, `errorData`, etc, arrays manage the elements within the dia
 ``sequenceActorAndObject, sequenceActivation, sequenceLoopOrAlt:`` Defaults for sequence diagram elements, including actors/objects, activations, and loops or alternatives, each with specific properties like actorOrObject for sequenceActorAndObject and alternatives, altOrLoop for sequenceLoopOrAlt.
 
 `defaultLine`: Defines the default appearance and type of lines connecting elements within the diagram, with kind specifying the line's style.
+
+# INIT AND SETUP (As of April 2 2024)
+### Initialization and Setup 
+At the start, an event listener is added to the window object that triggers when the DOM (Document Object Model) is fully loaded. This listener hides a loading spinner and calls a series of functions to initialize the application, including fetching data and setting up the initial state of the diagram editor.
+
+### Global Variables and State Machine
+The code defines several global variables for managing diagram lines, attribute relations, and counters for various entities. It also initializes a state machine, which is essential for managing the state and interactions within the diagram editor. The state machine likely handles user inputs, diagram updates, and other dynamic aspects of the application.
+
+### Data Initialization Function (getData) 
+This function is responsible for setting up the diagram editor's environment. It includes fetching diagram data, adding event listeners for user interactions (like mouse down, mouse up, mouse move, and mouse wheel events), and initializing UI components such as toolbars, grid settings, rulers, and keyboard shortcuts. It appears to lay out the groundwork for user interaction with the diagramming tool.
+
+### Diagram Type Visibility and Interaction Handling 
+The latter part of the code defines functions that manage the visibility and interactivity of different diagram element placement buttons based on the diagram type (ER, UML, IE, SD, SE, NOTE). It uses conditional logic to show or hide certain UI elements (buttons for placing different kinds of diagram elements) depending on the type of diagram being edited. This setup allows for a dynamic interface that adjusts to the specific needs of the diagram type being worked on.
+
+### Event Handlers for Diagram Element Placement
+For each diagram type and its associated buttons, event handlers are assigned for mouse down actions to initiate the placement of diagram elements. This interactive functionality is key to enabling users to build diagrams by selecting and placing various types of elements onto the canvas.
