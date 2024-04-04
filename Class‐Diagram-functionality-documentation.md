@@ -7,32 +7,6 @@ In this section different functions relating to class diagrams are explained.
 
 ## UML inheritance
 
-## appearance panel
-I have been documenting the relationship between the functionality in diagram.php and how its architecture is defined in the class diagram. So I looked into diagram.php more deeply and saw a function that seemed right for handling data such as the relation's name, type, font, and colors.
-
-Image 1 shows the appearance panel that you can find in diagram.php where the user actions update the  display. 
-<img width="242" alt="Screenshot 2024-04-03 at 16 39 27" src="https://github.com/HGustavs/LenaSYS/assets/129367092/b9b4578d-9397-43bf-afad-8bd977edc1a2">
-> Image 1: Appearance. Filepath: DuggaSys/diagram.php
-
-
-
-Image 2 shows classes and attributes based on user settings for class diagram. The Appearance class has properties like relationName, backgroundColor, etc., set by the user.
-<img width="917" alt="Screenshot 2024-04-03 at 18 21 13" src="https://github.com/HGustavs/LenaSYS/assets/129367092/72643808-7d58-4d53-acb4-ccdbdaf78a25">
-> Image 2: Class diagram example. Filepath: DuggaSys/diagram.php
-
-
-
-
-Image 3 shows an example that illustrates how diagram.php works with the class diagram, showing how user actions affect what the diagram.php file displays.
-<img width="1165" alt="Screenshot 2024-04-03 at 18 25 41" src="https://github.com/HGustavs/LenaSYS/assets/129367092/99f37e08-a5fa-490f-9a2b-28fd9eb0351d">
-> Image 3: PHP code example. Filepath: DuggaSys/diagram.php.
-
-
-
-
-
-
-
 ## Option panel
 
 The diagram.php file is used to create diagrams of various types. Specifically for class diagrams it contains functionality such as loading a set of example diagrams that can be UML, EI or ER diagram. If UML diagram is loaded it creates an example set of classes, enteties and conditions with its own variables and functions that can be manipualted for change depending on the system to be explained. This example can be seen in image 4 and 5.
