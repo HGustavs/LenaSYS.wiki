@@ -69,3 +69,16 @@ The "line" functionality in the toolbar on the left-hand side is used to create 
 By double klicking the lines you get the same "option" menu but with the lines the options include "Label" where you can ad a label and decide if the arrow should represent an "include" relation between the different elements. You also get "Cardinalities" option where you can set the "start" and/or "end" cardinalities of the line. You also get the "icon" option to pick at what end the line should have arrows. As well as a "Line type" option to decide if the line should go straight from one element to the next or if it should be segmented to follow the grid of the diagram. And lastly you have the usual "save" button to confirm the changes made.
 
 ![Skärmbild 2024-04-04 162759](https://github.com/HGustavs/LenaSYS/assets/129264882/a1f12490-22d9-4241-bd1a-a586c947f987)
+
+Some issues involving the Line functionality of the diagram tool include:
+
+Issue relating to lines drawn between initial states and regular states:
+https://github.com/HGustavs/LenaSYS/pull/13665
+
+Issue relating to the label of recursive arrow being behind its state:
+https://github.com/HGustavs/LenaSYS/pull/14214
+
+Issue relating to the saving of Straight vs Segmented lines:
+https://github.com/HGustavs/LenaSYS/pull/13780
+
+
