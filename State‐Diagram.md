@@ -5,8 +5,14 @@
 The State-diagram tool is a web based tool giving users the ability to create and edit state chart diagrams. This wiki is made with the intent to clarify and give a general outlook of the state-chart diagram functions of the DuggaSys diagram tool. The diagram tool offers the following features used for creating State-chart diagrams:
 
 * Adding and editing states
-* Adding and editing initial/start nodes and final/end nodes
+* Adding and editing initial/start nodes, final/end nodes and super state
 * Adding and editing transition between states
+
+# Toolbar for diagram
+
+## Modes:
+
+### State diagram
 
 The toolbar on the left-hand side has many different features that can be used to create
 state-chart diagrams. To get a state you press and hold on the ER entity icon represented by a big square. That will create a popout menu that includes State-chart states. 
@@ -52,8 +58,10 @@ The code responsible for this popout menu is located in the diagram.php file in 
 > </div>
 
 
+### State elements
 
 To create an initial state, a final state or a super state you press and hold the initial state icon represented by a white circle. 
+
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
 
 The code responsible for this popout menu is located in the diagram.php file in the DuggaSys repository. The code spans from line 514 to lin 558 and looks like this.
@@ -103,3 +111,7 @@ The code responsible for this popout menu is located in the diagram.php file in 
          </div>
      </div>
 > </div>
+
+### State transition
+
+
