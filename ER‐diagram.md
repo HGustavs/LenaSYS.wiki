@@ -54,7 +54,7 @@ ER Relations represents association/relation between entities. Relations can hav
 
 <img width="493" alt="Screenshot 2024-04-03 at 16 56 55" src="https://github.com/HGustavs/LenaSYS/assets/129263559/d922b875-e0e4-497c-8d47-03c79564687e">
 
-
+<br>
 <img width="47" alt="Screenshot 2024-04-04 at 10 49 25" src="https://github.com/HGustavs/LenaSYS/assets/129263559/e5ba3ef5-f107-4ddc-b964-80fb6e0a72cc">
 
 An attribute allows user to create attributes for entities. Attribute can be selected by double-clicking on the "oval". By double-clicking on en attribute, "Options" panel comes on the right side of the screen with options: Name, Variant(normal, weakKey, multiple, candidate, primary, computed) and it can be save and/or locked/unlocked. 
