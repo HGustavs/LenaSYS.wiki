@@ -25,7 +25,7 @@ Issue reference: #12549
 > Image 3: Classes creation. Filepath: DuggaSys/diagram.php
 
 
-The functionality to place the elements or the entities are created in the diagram.js file and shown in image 4. This functionality is called from the diagram.php file which acts like a mouseplacer of a chosen UML class. 
+The functionality to place the elements or the entities are created in the diagram.js file and shown in image 4. This functionality is called from the diagram.php file which acts like a mouseplacer of a chosen UML class. Issue reference: #12593
 
 ![Screenshot 2024-04-04 122708](https://github.com/HGustavs/LenaSYS/assets/164863298/8771f1d6-a215-45be-9e56-9d5d6067b464)
 > Image 4: UML Classes implementation. Filepath: DuggaSys/diagram.js
