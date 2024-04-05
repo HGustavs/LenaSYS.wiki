@@ -30,9 +30,6 @@ The panel also allows the user to transform the selected element into one of 4 o
 
 ![Skärmbild 2024-04-04 155545](https://github.com/HGustavs/LenaSYS/assets/129264882/cdc85207-f3a9-4711-84e3-ec8d8c5413ad)
 
-Issue relating to changing of types in options:
-[#14058](https://github.com/HGustavs/LenaSYS/issues/14058)
-
 
 
 ### State elements
@@ -41,6 +38,7 @@ To create an initial state, a final state or a super state you press and hold th
 
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
 
+Issue 
 [#13607](https://github.com/HGustavs/LenaSYS/issues/13607)
 
 Just like with the regular states, you can double click these elements or clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu. But with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
