@@ -51,4 +51,15 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 
 ## Save
 
-# Current functions (Duggasys/diagram.php)
+# Current functions (Duggasys/diagram.php, duggasys/diagram.js)
+* `setElementPlacementType(type)`: <br> Sets the type of Class-Diagram element to be placed when using the placement tool.
+
+* `togglePlacementType(parentType, childType)`: <br> Toggles the visibility of specific Class-Diagram element types within the placement tool.
+
+* `togglePlacementTypeBox(parentType, childType)`: <br> Toggles the visibility of the specific Class-Diagram element type selection box within the placement tool.
+
+* `toggleErrorCheck()`: <br> Toggles the error checking feature for the Class-Diagram.
+
+* `toggleDiagramDropdown()`: <br> Toggles the diagram dropdown menu for the Class-Diagram.
+
+* `importDiagram()`: <br> Imports an Class-Diagram.
