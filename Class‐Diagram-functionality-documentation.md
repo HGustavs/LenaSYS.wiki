@@ -60,7 +60,9 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 > Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
 
 ## Save
-For the UML/Class diagram the current diagram.php can be saved by ctrl+s as usuall.
+### Save current diagram
+<img width="50" alt="Screenshot 2024-04-04 at 10 04 04" src="https://github.com/HGustavs/LenaSYS/assets/129263559/0530349a-d86c-423c-a203-008d57670cef">
+
 # Current functions (Duggasys/diagram.php, duggasys/diagram.js)
 * `setElementPlacementType(type)`: <br> Sets the type of Class-Diagram element to be placed when using the placement tool.
 
