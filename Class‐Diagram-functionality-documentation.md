@@ -15,6 +15,7 @@ The UML/Class diagram tool is used to create and manipulate UML and Class diagra
 
 ## UML Class
 This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly. Image 2 and 3 shows how a UML class can be created in the diagram.php file below.
+Issue reference: #12593
 
 ![Screenshot 2024-04-04 122450](https://github.com/HGustavs/LenaSYS/assets/164863298/1b277742-3ee2-42a1-b521-1ceca9109f1b)
 > Image 2: UML Class. Filepath: DuggaSys/diagram.php
@@ -25,7 +26,6 @@ This function is used to create a class for a class diagram with a preset struct
 
 
 The functionality to place the elements or the entities are created in the diagram.js file and shown in image 4. This functionality is called from the diagram.php file which acts like a mouseplacer of a chosen UML class. 
-Issue reference: #12593
 
 ![Screenshot 2024-04-04 122708](https://github.com/HGustavs/LenaSYS/assets/164863298/8771f1d6-a215-45be-9e56-9d5d6067b464)
 > Image 4: UML Classes implementation. Filepath: DuggaSys/diagram.js
