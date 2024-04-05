@@ -60,7 +60,6 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 > Image 9: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
 
 ## Save
-### Save current diagram
 <img width="50" alt="Screenshot 2024-04-04 at 10 04 04" src="https://github.com/HGustavs/LenaSYS/assets/129263559/0530349a-d86c-423c-a203-008d57670cef">
 
 When clicking this button the current diagram is saved when set to a certain name.
