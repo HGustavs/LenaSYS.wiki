@@ -219,3 +219,43 @@ A utility function to select all elements and lines in the diagram, facilitating
 ## Utility and Cleanup
 ### Clear Functions
 Functions to clear the selection context or "ghost" previews, resetting the interaction state to a default without any selection or pending creation actions.
+
+# Helper Functions
+## Coordinate Conversion
+### screenToDiagramCoordinates
+Converts screen pixel coordinates to diagram-specific coordinates, accommodating for the current zoom level and scroll position. This is crucial for accurately placing and interacting with diagram elements based on mouse input.
+
+## Enum and Type Checks
+### enumContainsPropertyValue
+Checks if a given value exists within an enumeration, allowing for type-safe operations and checks within the tool.
+
+## Geometric Calculations
+### getPoint
+Constructs a point object from x and y coordinates, useful for various geometric calculations.
+
+### getRectFromPoints
+Generates a rectangle object given the top-left and bottom-right points. This can be used for bounding box calculations among other things.
+
+### getRectFromElement
+Creates a rectangle from a diagram element, taking into account the element's position and dimensions.
+
+### rectsIntersect
+Determines if two rectangles intersect, a common operation for detecting collisions and overlaps in the diagram space.
+
+## Diagram Element and Line Interactions
+### setPos
+Moves a set of objects by a specified distance, updating their positions in the diagram. This function can respect grid snapping settings and checks for potential overlaps to prevent elements from being placed too closely together.
+
+### isKeybindValid
+Checks if a key event matches a specific keybinding, taking into account modifiers like Ctrl or Alt. This is used for handling keyboard shortcuts.
+
+### findUMLEntityFromLine, findUMLInheritanceFromLine, findEntityFromLine, findAttributeFromLine
+These functions search for specific types of entities or attributes connected by a line, facilitating operations like identifying relationships in entity-relationship diagrams or inheritance in UML class diagrams.
+
+## File Handling
+### getExtension
+Extracts the file extension from a filename string, useful for handling file uploads or downloads within the application.
+
+## Collision and Overlap Detection
+### entityIsOverlapping
+Checks if placing an entity at a given position would result in overlapping with any existing diagram elements. This is critical for ensuring that diagram elements don’t visually intersect in an unintended manner.
