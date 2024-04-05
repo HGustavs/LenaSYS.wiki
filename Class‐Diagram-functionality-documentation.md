@@ -31,6 +31,8 @@ The functionality to place the elements or the entities are created in the diagr
 > Image 4: UML Classes implementation. Filepath: DuggaSys/diagram.js
 
 ## UML inheritance
+![Screenshot 2024-04-05 094349](https://github.com/HGustavs/LenaSYS/assets/164863298/e2884061-bf6f-486a-95a9-97344040c684)
+
 
 ## Option panel
 
