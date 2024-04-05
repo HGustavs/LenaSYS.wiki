@@ -24,9 +24,6 @@ By double clicking a state or using the "o" key shortcut and clicking on the ele
 
 ![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
-Issue relating to changing of attributes in options menu:
-[#13961](https://github.com/HGustavs/LenaSYS/issues/13961)
-
 
 
 The panel also allows the user to transform the selected element into one of 4 options. A UML class element, a ER entity, an IE entity or a state.
