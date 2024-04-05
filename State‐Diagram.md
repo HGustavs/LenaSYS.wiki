@@ -61,16 +61,8 @@ By double clicking the lines or clicking on the key "o" and clicking the line or
 
 ![Skärmbild 2024-04-04 162759](https://github.com/HGustavs/LenaSYS/assets/129264882/a1f12490-22d9-4241-bd1a-a586c947f987)
 
-Some issues involving the Line functionality of the diagram tool include:
-
-Issue relating to lines drawn between initial states and regular states:
-[#13649](https://github.com/HGustavs/LenaSYS/issues/13649)
-
-Issue relating to the label of recursive arrow being behind its state:
-[#14191](https://github.com/HGustavs/LenaSYS/issues/14191)
-
-Issue relating to the saving of Straight vs Segmented lines:
-[#13730](https://github.com/HGustavs/LenaSYS/issues/13730)
+Issue relating to implementation of labels on lines between states:
+https://github.com/HGustavs/LenaSYS/pull/13352
 
 ## Some functions relating to state-chart diagrams (DuggaSys/diagram.php)
 * `setElementPlacementType(type)`: <br> Sets the type of State-Diagram element to be placed when using the placement tool.
