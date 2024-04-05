@@ -14,50 +14,50 @@ The UML/Class diagram tool is used to create and manipulate UML and Class diagra
 # UML / Class diagram toolbar options
 
 ## UML Class
-This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly. Image 1 and 2 shows how a UML class can be created in the diagram.php file below.
+This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly. Image 2 and 3 shows how a UML class can be created in the diagram.php file below.
 Issue reference: #12549
 
 ![Screenshot 2024-04-04 122450](https://github.com/HGustavs/LenaSYS/assets/164863298/1b277742-3ee2-42a1-b521-1ceca9109f1b)
-> Image 1: UML Class. Filepath: DuggaSys/diagram.php
+> Image 2: UML Class. Filepath: DuggaSys/diagram.php
 
 
 ![Screenshot 2024-04-04 122506](https://github.com/HGustavs/LenaSYS/assets/164863298/66a72d5c-63aa-4dbe-b0a7-4bfd4e2573d7)
-> Image 2: Classes creation. Filepath: DuggaSys/diagram.php
+> Image 3: Classes creation. Filepath: DuggaSys/diagram.php
 
 
-The functionality to place the elements or the entities are created in the diagram.js file and shown in image 3. This functionality is called from the diagram.php file which acts like a mouseplacer of a chosen UML class. 
+The functionality to place the elements or the entities are created in the diagram.js file and shown in image 4. This functionality is called from the diagram.php file which acts like a mouseplacer of a chosen UML class. 
 
 ![Screenshot 2024-04-04 122708](https://github.com/HGustavs/LenaSYS/assets/164863298/8771f1d6-a215-45be-9e56-9d5d6067b464)
-> Image 3: UML Classes implementation. Filepath: DuggaSys/diagram.js
+> Image 4: UML Classes implementation. Filepath: DuggaSys/diagram.js
 
 ## UML inheritance
 
 ## Option panel
 
-The diagram.php file is used to create diagrams of various types. Specifically for class diagrams it contains functionality such as loading a set of example diagrams that can be UML, EI or ER diagram. If UML diagram is loaded it creates an example set of classes, enteties and conditions with its own variables and functions that can be manipualted for change depending on the system to be explained. This example can be seen in image 4 and 5.
+The diagram.php file is used to create diagrams of various types. Specifically for class diagrams it contains functionality such as loading a set of example diagrams that can be UML, EI or ER diagram. If UML diagram is loaded it creates an example set of classes, enteties and conditions with its own variables and functions that can be manipualted for change depending on the system to be explained. This example can be seen in image 5 and 6.
 
 ![Screenshot 2024-04-03 151829](https://github.com/HGustavs/LenaSYS/assets/164863298/6c72cc0b-4fae-4e94-bc95-de5cc2646bc8)
-> Image 4: Options. Filepath: DuggaSys/diagram.php
+> Image 5: Options. Filepath: DuggaSys/diagram.php
 
 ![Screenshot 2024-04-03 151921](https://github.com/HGustavs/LenaSYS/assets/164863298/b9eeab13-c3bf-48fb-acea-7eb55bb199f4)
-> Image 5: Class diagram example. Filepath: DuggaSys/diagram.php
+> Image 6: Class diagram example. Filepath: DuggaSys/diagram.php
 
 
-Image 6 shows how these different choices of example diagrams are created in the diagram.php file while image 7 gives a insight in how they are used in the toggleDiagramDropdown() function in diagram.js file.
+Image 7 shows how these different choices of example diagrams are created in the diagram.php file while image 8 gives a insight in how they are used in the toggleDiagramDropdown() function in diagram.js file.
 
 ![b7a84abb198ee018e7c44c2aa2d85216](https://github.com/HGustavs/LenaSYS/assets/164863298/a79fd1b5-410d-4cc3-a831-9266eb3347c1)
-> Image 6: diagramDropDownToggle. Filepath: DuggaSys/diagram.php
+> Image 7: diagramDropDownToggle. Filepath: DuggaSys/diagram.php
 
 
 ![60f18020b803db94abe5c3baab88f7ce](https://github.com/HGustavs/LenaSYS/assets/164863298/564d8d44-c10b-4751-a550-084de2c28c72)
-> Image 7: toggleDiagramDropdown(). Filepath: DuggaSys/diagram.js
+> Image 8: toggleDiagramDropdown(). Filepath: DuggaSys/diagram.js
 
 ## IO-Handeling
 
-For input and output handeling the diagram_IOHandler.php file handels features like loading, uploading and usage of example canvas with the implemenentations made in the diagram_IOHandler.js file. The diagram_IOHandler.php file essentially acts as a user interface for diagrams where directories can be created etc. For example one could upload a pre-created class diagram and use it here, altough its not specifically created for class diagrams, instead various of other formats can be used. Image 8 shows functionality of the diagram_IOHandler.php file which could be used for a class diagram.
+For input and output handeling the diagram_IOHandler.php file handels features like loading, uploading and usage of example canvas with the implemenentations made in the diagram_IOHandler.js file. The diagram_IOHandler.php file essentially acts as a user interface for diagrams where directories can be created etc. For example one could upload a pre-created class diagram and use it here, altough its not specifically created for class diagrams, instead various of other formats can be used. Image 9 shows functionality of the diagram_IOHandler.php file which could be used for a class diagram.
 
 ![Screenshot 2024-04-04 114445](https://github.com/HGustavs/LenaSYS/assets/164863298/9f810386-aa37-479c-b606-ff9ea63fb71f)
-> Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
+> Image 9: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
 
 ## Save
 ### Save current diagram
