@@ -6,6 +6,7 @@ The UML/Class diagram tool is used to create and manipulate UML and Class diagra
 * Adding and editing UML related objects
 * Use pre-created frameworks for Class diagrams
 * Import/Export diagrams
+
 ![Screenshot 2024-04-05 090145](https://github.com/HGustavs/LenaSYS/assets/164863298/a5c11a0d-150f-4682-b1a4-8eeb6e87c9eb)
 > Image 1: Main page. Filepath: Duggasys/diagram.php
 
