@@ -11,6 +11,9 @@ In the first field you will need to provide the desired username to be used in t
 A password for this user will be needed for identification when logging in to the database later. This will need to be filled in the next field.
 Provide the name of the database you want to use. You can use an existing database here and choose later if you want to write over it. If you dont want to write over you will need to provide a unique name.
 For hostname you will need to provide the name of the host the database is located on (standard is localhost).
+This however restricts the created database user to only log in from that specific hostname. An option was created "Using Docker"
+When the box is checked, this changes the hostname that you enter to a "%" sign witch permits the database user to connect from any hostname.
+
 In the upper right two fields you will need to enter the credentials for root access (to get this - ask someone that have knowledge of this information).
 The last step is to fill the three boxes. The upper box should be checked if a new database with the provided name should be created (this will only initialize a new database for the site and create empty tables to hold information).
 The second box should be checked if the created database should be filled with some test data (this includes some courses, users, etc.). This can be used to easily test the new installation of the system.
