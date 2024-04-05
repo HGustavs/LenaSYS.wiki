@@ -43,6 +43,9 @@ To create an initial state, a final state or a super state you press and hold th
 Issue related to the creation of popout menu:
 [#13607](https://github.com/HGustavs/LenaSYS/issues/13607)
 
+Issue related to the creation of Super state:
+[#13593](https://github.com/HGustavs/LenaSYS/pull/13593)
+
 Just like with the regular states, you can double click these elements or clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu. But with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
 
 ![Skärmbild 2024-04-04 161347](https://github.com/HGustavs/LenaSYS/assets/129264882/9619e700-55d7-4111-89a0-c58037d70d70)
