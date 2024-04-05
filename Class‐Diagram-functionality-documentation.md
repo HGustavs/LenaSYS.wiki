@@ -31,7 +31,10 @@ The functionality to place the elements or the entities are created in the diagr
 > Image 4: UML Classes implementation. Filepath: DuggaSys/diagram.js
 
 ## UML inheritance
+This functionality is used to create a connection or a type of relation between different classes in a UML/Class diagram to illustrate inheritance or that various features are passed on from one class to another. Example that a Tesla class couldd inherit from the Car class.
 ![Screenshot 2024-04-05 094349](https://github.com/HGustavs/LenaSYS/assets/164863298/e2884061-bf6f-486a-95a9-97344040c684)
+> Image 5: UML Inheritance. Filepath: DuggaSys/diagram.php
+
 
 
 ## Option panel
