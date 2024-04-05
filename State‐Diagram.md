@@ -15,12 +15,12 @@ The State-diagram tool is a web based tool giving users the ability to create an
 ### State-Chart states
 
 The toolbar on the left-hand side has many different features that can be used to create
-state-chart diagrams. To get a state you press and hold on the ER entity icon represented by a big square. That will create a popout menu that includes State-chart states. 
+state-chart diagrams. To get a state you press and hold on the ER entity icon represented by a big square. That will create a pop out menu that includes State-chart states. 
 
 ![Skärmbild 2024-04-03 113324](https://github.com/HGustavs/LenaSYS/assets/129264882/23ee0940-e09a-45a7-b6d6-d05b43800a74)
 
 
-By double klicking a state the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states possition in the diagram and stops it from being moved untill it is unlocked with the same button. 
+By double clicking a state, clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, then the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states position in the diagram and stops it from being moved until it is unlocked with the same button. 
 
 ![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
@@ -44,7 +44,7 @@ To create an initial state, a final state or a super state you press and hold th
 
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
 
-Just like with the regular states, you can double click these elements to get the "option" menu but with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
+Just like with the regular states, you can double click these elements, clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu but with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
 
 ![Skärmbild 2024-04-04 161347](https://github.com/HGustavs/LenaSYS/assets/129264882/9619e700-55d7-4111-89a0-c58037d70d70)
 
@@ -66,7 +66,7 @@ The "line" functionality in the toolbar on the left-hand side is used to create 
 
 ![Skärmbild 2024-04-04 162046](https://github.com/HGustavs/LenaSYS/assets/129264882/c1fbeaaf-da62-4ddb-8f2a-91abe9088235)
 
-By double klicking the lines you get the same "option" menu but with the lines the options include "Label" where you can ad a label and decide if the arrow should represent an "include" relation between the different elements. You also get "Cardinalities" option where you can set the "start" and/or "end" cardinalities of the line. You also get the "icon" option to pick at what end the line should have arrows. As well as a "Line type" option to decide if the line should go straight from one element to the next or if it should be segmented to follow the grid of the diagram. And lastly you have the usual "save" button to confirm the changes made.
+By double clicking the lines, clicking on the key "o" and clicking the line or clicking on the "option" tab on the right side of the window, you get the same "option" menu. But with the lines the options include "Label" where you can ad a label and decide if the arrow should represent an "include" relation between the different elements. You also get "Cardinalities" option where you can set the "start" and/or "end" cardinalities of the line. You also get the "icon" option to pick at what end the line should have arrows. As well as a "Line type" option to decide if the line should go straight from one element to the next or if it should be segmented to follow the grid of the diagram. And lastly you have the usual "save" button to confirm the changes made.
 
 ![Skärmbild 2024-04-04 162759](https://github.com/HGustavs/LenaSYS/assets/129264882/a1f12490-22d9-4241-bd1a-a586c947f987)
 
