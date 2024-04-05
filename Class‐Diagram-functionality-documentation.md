@@ -13,7 +13,7 @@ The UML/Class diagram tool is used to create and manipulate UML and Class diagra
 
 # UML / Class diagram toolbar options
 
-## UML class
+## UML Class
 This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly. Image 2 and 3 shows how a UML class can be created in the diagram.php file below.
 Issue reference: #12593
 
@@ -30,7 +30,7 @@ The functionality to place the elements or the entities are created in the diagr
 ![Screenshot 2024-04-04 122708](https://github.com/HGustavs/LenaSYS/assets/164863298/8771f1d6-a215-45be-9e56-9d5d6067b464)
 > Image 4: UML Classes implementation. Filepath: DuggaSys/diagram.js
 
-## UML inheritance
+## UML Inheritance
 This functionality is used to create a connection or a type of relation between different classes in a UML/Class diagram to illustrate inheritance or that various features are passed on from one class to another. Image 5 shows how the module/triangle creates the connection and indicates inheritance. Example that a Tesla class could inherit from the Car class.
 Issue reference: #11737
 ![Screenshot 2024-04-05 094851](https://github.com/HGustavs/LenaSYS/assets/164863298/a1bf8a52-d2ad-46e8-a6b6-07ea46ff3f98)
@@ -38,7 +38,7 @@ Issue reference: #11737
 
 
 
-## Option panel
+## Option Panel
 
 The diagram.php file is used to create diagrams of various types. Specifically for class diagrams it contains functionality such as loading a set of example diagrams that can be UML, EI or ER diagram. If UML diagram is loaded it creates an example set of classes, enteties and conditions with its own variables and functions that can be manipualted for change depending on the system to be explained. This example can be seen in image 6 and 7.
 Issue reference: #12694
