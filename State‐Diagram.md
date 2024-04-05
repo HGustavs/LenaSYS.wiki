@@ -20,7 +20,7 @@ state-chart diagrams. To get a state you press and hold on the ER entity icon re
 ![Skärmbild 2024-04-03 113324](https://github.com/HGustavs/LenaSYS/assets/129264882/23ee0940-e09a-45a7-b6d6-d05b43800a74)
 
 
-By double clicking a state, clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, then the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states position in the diagram and stops it from being moved until it is unlocked with the same button. 
+By double clicking a state or using the "o" key shortcut and clicking on the element. Or clicking on the "option" tab on the right side of the window, then the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states position in the diagram and stops it from being moved until it is unlocked with the same button. 
 
 ![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
