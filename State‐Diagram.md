@@ -44,7 +44,7 @@ To create an initial state, a final state or a super state you press and hold th
 
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
 
-Just like with the regular states, you can double click these elements, clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu but with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
+Just like with the regular states, you can double click these elements, clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu. But with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
 
 ![Skärmbild 2024-04-04 161347](https://github.com/HGustavs/LenaSYS/assets/129264882/9619e700-55d7-4111-89a0-c58037d70d70)
 
