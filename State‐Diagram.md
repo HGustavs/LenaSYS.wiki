@@ -24,8 +24,6 @@ By double clicking a state or using the "o" key shortcut and clicking on the ele
 
 ![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
 
-[#13607](https://github.com/HGustavs/LenaSYS/issues/13607)
-
 Issue relating to changing of attributes in options menu:
 [#13961](https://github.com/HGustavs/LenaSYS/issues/13961)
 
@@ -45,6 +43,8 @@ Issue relating to changing of types in options:
 To create an initial state, a final state or a super state you press and hold the initial state icon represented by a white circle. 
 
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
+
+[#13607](https://github.com/HGustavs/LenaSYS/issues/13607)
 
 Just like with the regular states, you can double click these elements or clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu. But with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
 
