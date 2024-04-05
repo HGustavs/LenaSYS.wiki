@@ -50,3 +50,5 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 > Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
 
 ## Save
+
+# Current functions (Duggasys/diagram.php)
