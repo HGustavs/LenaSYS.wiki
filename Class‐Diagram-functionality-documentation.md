@@ -13,7 +13,7 @@ The UML/Class diagram tool is used to create and manipulate UML and Class diagra
 
 # UML / Class diagram toolbar options
 
-## UML Class
+## UML class
 This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly. Image 2 and 3 shows how a UML class can be created in the diagram.php file below.
 Issue reference: #12593
 
