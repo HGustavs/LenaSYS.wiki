@@ -1,6 +1,6 @@
 When new developers enter the project some confusion might arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling class diagrams and how it's implemented with various functions in DuggaSys.
 
-# Functions for UML Class diagrams.
+# Current functionality for UML Class diagrams.
 In this section different functions relating to class diagrams are explained.
 
 ## UML Class
@@ -48,3 +48,5 @@ For input and output handeling the diagram_IOHandler.php file handels features l
 
 ![Screenshot 2024-04-04 114445](https://github.com/HGustavs/LenaSYS/assets/164863298/9f810386-aa37-479c-b606-ff9ea63fb71f)
 > Image 8: IO-Handeling. Filepath: Duggasys/diagram_IOHandler.php
+
+## Save
