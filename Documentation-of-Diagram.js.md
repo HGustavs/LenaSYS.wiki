@@ -110,7 +110,7 @@ The `data`, `lines`, `errorData`, etc, arrays manage the elements within the dia
 ### Temporary and Utility Variables
 `ghostElement`, `ghostLine` are placeholders for new elements or connections being added to the diagram. `preResizeHeight` and other similar variables are used for managing dynamic changes or interactions.
 
-# DEFAULTS (As of April 2 2024)
+# Defaults (As of April 2 2024)
 
 ## Element Defaults
 ``EREntity, ERRelation, ERAttr, Ghost:`` These defaults are for Entity-Relationship (ER) diagram elements, including entities, relationships, attributes, and a placeholder (Ghost) for new elements during their placement phase. Each has properties like name, kind, fill, stroke, width, height, and specific to ER elements, a type and possibly state, attributes, functions, and canChangeTo which lists what other types it can morph into.
@@ -127,7 +127,7 @@ The `data`, `lines`, `errorData`, etc, arrays manage the elements within the dia
 
 `defaultLine`: Defines the default appearance and type of lines connecting elements within the diagram, with kind specifying the line's style.
 
-# INIT AND SETUP (As of April 2 2024)
+# Init and Setup (As of April 2 2024)
 ### Initialization and Setup 
 At the start, an event listener is added to the window object that triggers when the DOM (Document Object Model) is fully loaded. This listener hides a loading spinner and calls a series of functions to initialize the application, including fetching data and setting up the initial state of the diagram editor.
 
@@ -143,7 +143,7 @@ The latter part of the code defines functions that manage the visibility and int
 ### Event Handlers for Diagram Element Placement
 For each diagram type and its associated buttons, event handlers are assigned for mouse down actions to initiate the placement of diagram elements. This interactive functionality is key to enabling users to build diagrams by selecting and placing various types of elements onto the canvas.
 
-# EVENTS (As of April 2 2024)
+# Events (As of April 2 2024)
 
 ## Window and Document Events 
 
@@ -182,3 +182,40 @@ Manages changes in the diagram's state, such as element placement or property up
 
 ### Utility Functions
 Includes various utilities for calculating positions, determining selection, and handling complex interactions like label placement and line detection for interactions.
+
+# Element Manipulation (As of April 2 2024)
+
+## ID Generation and Utility Functions
+### ID Generation
+Generates unique hexadecimal IDs for new diagram elements or lines to ensure they can be individually referenced and managed.
+
+### Finding Indexes
+Searches for and returns the index of a given element or line in the data arrays based on its ID.
+
+## Element and Line Manipulation
+### Adding Elements/Lines 
+Functions for adding new diagram elements or lines to the respective data arrays, with optional state machine logging for undo/redo functionality.
+
+### Removing Elements/Lines 
+Functions for removing specified elements or lines from the diagram, including handling related elements (like lines connected to a deleted element), with state machine integration.
+
+### Copy/Paste
+Enables copying a selection of elements and lines and pasting them into the diagram, including handling the repositioning of pasted components relative to the current mouse position.
+
+## Interaction Feedback
+### Ghost Elements and Lines
+Utilizes "ghost" elements and lines for visual feedback during the creation or connection process, providing users with a preview of where the new element or line will be placed.
+
+## Element and Line Properties
+### Changing Properties
+Functions to apply changes to the properties of selected elements or lines, including updating types, names, attributes, and more, based on user input from options or properties panels.
+
+### Update Selection
+Manages the current selection context, allowing users to select or deselect elements and lines through interactions like mouse clicks or keyboard commands.
+
+### Select All
+A utility function to select all elements and lines in the diagram, facilitating bulk actions.
+
+## Utility and Cleanup
+### Clear Functions
+Functions to clear the selection context or "ghost" previews, resetting the interaction state to a default without any selection or pending creation actions.
