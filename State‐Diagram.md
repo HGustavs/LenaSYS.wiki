@@ -81,7 +81,7 @@ Issue relating to the label of recursive arrow being behind its state:
 Issue relating to the saving of Straight vs Segmented lines:
 [#13730](https://github.com/HGustavs/LenaSYS/issues/13730)
 
-## Current Functions (Duggasys/diagram.php)
+## Some functions relating to state-chart diagrams (DuggaSys/diagram.php)
 * `setElementPlacementType(type)`: <br> Sets the type of State-Diagram element to be placed when using the placement tool.
 
 * `togglePlacementType(parentType, childType)`: <br> Toggles the visibility of specific State-Diagram element types within the placement tool.
