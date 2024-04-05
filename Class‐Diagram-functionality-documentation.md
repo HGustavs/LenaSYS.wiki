@@ -1,4 +1,4 @@
-When new developers enter the project some confusion might arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling class diagrams and how it's implemented with various functions in DuggaSys.
+When new developers enter the project some confusion might arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling UML and Class diagrams and how it's implemented with various functions in DuggaSys.
 
 # Current functionality for UML Class diagrams.
 The UML/Class diagram tool is used to create and manipulate UML and Class diagrams where its main page is shown in image 1 below. Some functions that the tool gives are:
