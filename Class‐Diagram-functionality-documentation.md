@@ -1,7 +1,11 @@
 When new developers enter the project some confusion might arise to what type of functionality certain diagram files use for class diagrams and which files are used for the diagrams. This Wiki page gives an overall explanation of different functionality that diagram files use for handeling class diagrams and how it's implemented with various functions in DuggaSys.
 
 # Current functionality for UML Class diagrams.
-In this section different functions relating to class diagrams are explained.
+![Screenshot 2024-04-05 090145](https://github.com/HGustavs/LenaSYS/assets/164863298/a5c11a0d-150f-4682-b1a4-8eeb6e87c9eb)
+> Image 1: Main page. Filepath: Duggasys/diagram.php
+
+
+
 
 ## UML Class
 This function is used to create a class for a class diagram with a preset structure that contains attributes and function seperatly. Image 1 and 2 shows how a UML class can be created in the diagram.php file below.
