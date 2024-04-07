@@ -24,3 +24,6 @@ Double-click on a sequence lifeline to change it's properties in the options pan
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/9d86d5e6-fdd4-4eae-80f2-864134fec0d9)
 
+
+### Sequence activation
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d9c0fa73-5e99-4b0e-b6d9-ec2297446993)
