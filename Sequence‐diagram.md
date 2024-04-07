@@ -32,4 +32,5 @@ Sequence activation function allows the user to add activation boxes to the diag
 
 
 By single clicking you get the ability to change to size of the activation box. By double clicking you can change the propert color and also save or lock the element.
+
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/17af103d-665d-411d-af7f-ceb8c27554e4)
