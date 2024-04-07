@@ -15,4 +15,6 @@ The main page of the application:
 ## Modes:
 
 ### Sequence lifeline
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e96d92a8-c547-42fd-918e-11576bd1136e)
+
 
