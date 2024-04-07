@@ -39,6 +39,6 @@ By single clicking you get the ability to change to size of the activation box. 
 ### Sequence Condition
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/c6d93131-f22a-4efb-a353-9db7b9d5ce8b)
 
-Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop and have one or multiple conditions. Sequence condition is not set to default and most be activated in the sequence toolbar.
+Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop or have multiple conditions. Sequence condition is not set to default and most be activated in the sequence toolbar.
 
  
