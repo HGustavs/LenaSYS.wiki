@@ -21,5 +21,6 @@ Sequence lifeline function allows the user to add sequence lifeline to the diagr
 
 
 Double-click on a sequence lifeline to change it's properties in the options panel that is positioned at the right side of the screen. Properties are Name, Type (actor, object) and color. Changes can be saved with the save button or by pressing enter.
+
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/9d86d5e6-fdd4-4eae-80f2-864134fec0d9)
 
