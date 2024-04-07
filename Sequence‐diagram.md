@@ -8,7 +8,7 @@ The Sequence Diagram Tool is a web-based application that allows users to create
 * Adding and editing loops and conditions
 
 The main page of the application:
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/014a6f0f-47dd-47bd-8ce6-ac1ad43704fc)
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/efa19d98-6e0b-48ac-95be-8bc53a9d3a90)
 
 # Toolbar for diagram
 
