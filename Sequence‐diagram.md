@@ -19,3 +19,6 @@ The main page of the application:
 
 Sequence lifeline function allows the user to add sequence lifeline to the diagram. Each sequence lifeline represents an actor or object which can be a user or a system. Sequence lifeline is set as default option in the sequence toolbar and can also be selected by long-pressing on the icon and select the square with the name Sequence lifeline.     
 
+
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/9d86d5e6-fdd4-4eae-80f2-864134fec0d9)
+
