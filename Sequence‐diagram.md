@@ -41,4 +41,9 @@ By single clicking you get the ability to change to size of the activation box. 
 
 Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop or have multiple conditions. Sequence condition is not set to default and most be activated in the sequence toolbar.
 
- 
+
+The size of the sequence condition can be changed by single clicking on the element and pull and drag the different sides and the properties can be changed. Type (loop, alt) changes depending how many alternatives the user writes in. Color can be changed and also the element can be saved or locked/unlocked. If only one alternative/condition is written the condition box becomes a loop.  
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/11d4ea64-8841-47dc-8f74-9398d169b09c)
+
+If two or more alternatives/conditions are written the condition box becomes an alt with multiple different branches that can change what actions will take place in the system.
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/dfcbd5b4-53ff-4bfa-8e1f-c392d38e7870)
