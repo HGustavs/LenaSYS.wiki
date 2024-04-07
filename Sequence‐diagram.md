@@ -36,6 +36,6 @@ By single clicking you get the ability to change to size of the activation box. 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/17af103d-665d-411d-af7f-ceb8c27554e4)
 
 
+### Sequence Condition
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/c6d93131-f22a-4efb-a353-9db7b9d5ce8b)
 
-### Sequence Condition
