@@ -20,7 +20,7 @@ The main page of the application:
 Sequence lifeline function allows the user to add sequence lifeline to the diagram. Each sequence lifeline represents an actor or object which can be a user or a system. Sequence lifeline is set as default option in the sequence toolbar and can also be selected by long-pressing on the icon and select the square with the name sequence lifeline.     
 
 
-Double-click on a sequence lifeline to change it's properties in the options panel that is positioned at the right side of the screen. Properties are Name, Type (actor, object) and color. Changes can be saved with the save button or by pressing enter.
+Double-click on a sequence lifeline to change it's properties in the options panel that is positioned at the right side of the screen. Properties are Name, Type (actor, object) and color. Changes can be saved with the save button or by pressing enter. A sequence lifeline can also be locked/unlocked to prevent movement and placement of other sequence lifelines too close.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/9d86d5e6-fdd4-4eae-80f2-864134fec0d9)
 
