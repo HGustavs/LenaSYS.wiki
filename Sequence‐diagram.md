@@ -27,3 +27,9 @@ Double-click on a sequence lifeline to change it's properties in the options pan
 
 ### Sequence activation
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d9c0fa73-5e99-4b0e-b6d9-ec2297446993)
+
+Sequence activation function allows the user to add activation boxes to the diagram. The boxes make it possible to draw lines sending messages between the sequence lifelines. Sequence activation is not set to default but can be selected by long-pressing and picking the sequence activation square. 
+
+
+By single clicking you get the ability to change to size of the activation box. By double clicking you can change the propert color and also save or lock the element.
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/17af103d-665d-411d-af7f-ceb8c27554e4)
