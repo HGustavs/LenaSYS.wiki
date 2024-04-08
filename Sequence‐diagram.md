@@ -74,3 +74,6 @@ To represent a reply message the icon "Arrow" can be used. Note that the line ca
 
 
 ## Save/Load
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/24cbf801-8ba8-4366-843c-b6c006bf07f2)
+
+To save a diagram the user clicks on "Save current diagram". In the table that appears a name is required to be written in the text field and after "Save" is clicked the diagram will be saved.
