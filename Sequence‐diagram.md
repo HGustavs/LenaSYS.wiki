@@ -62,5 +62,12 @@ The lines length, position and angle is decided by the connected elements. By cl
  
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/57b45561-f0f7-4fdb-bdc4-c31dbe88c059)
 
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/59651c68-cbca-4e70-b41c-98a45bc8726f)
 
+### Message
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/334158b8-9ddd-436f-bdb6-8fad2da36291)
+
+To represent a message the icon "Black_Triangle" can be used on the pointers of the line to show the direction of the message and also a label to show it's content. 
+
+To represent a reply message the icon "Arrow" can be used. Note that the line can not be changed into dotted so this is the best possible way to represent a reply message.
+
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/6f0e1145-95eb-40fe-81e3-87218157855a)
