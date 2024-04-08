@@ -51,6 +51,7 @@ If two or more alternatives/conditions are written the condition box becomes an 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/dfcbd5b4-53ff-4bfa-8e1f-c392d38e7870)
 
 
+
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/3b4ead66-6d82-4c6d-852a-55967f932627)
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d74cac3f-3b01-4e7b-9214-570f9edd7d03)
 
