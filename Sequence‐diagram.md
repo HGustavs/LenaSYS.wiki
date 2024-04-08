@@ -74,13 +74,14 @@ To represent a reply message the icon "Arrow" can be used. Note that the line ca
 
 
 ## Save/Load
+### Save current diagram
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/24cbf801-8ba8-4366-843c-b6c006bf07f2)
 
 To save a diagram the user clicks on "Save current diagram". In the table that appears a name is required in the text field and after "Save" button is clicked the diagram will be saved.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/923a1139-97ae-4d4a-a9e1-b3ea13c69443)
 
-
+### Load diagram
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e5eedea8-03d2-4230-8ad0-93a80160b2fe)
 
 To load a diagram the user click on "Load diagram". In the table that appears every row represent a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it.
