@@ -71,3 +71,6 @@ To represent a message the icon "Black_Triangle" can be used on the pointers of 
 To represent a reply message the icon "Arrow" can be used. Note that the line can not be changed into dotted so this is the best possible way to represent a reply message.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/6f0e1145-95eb-40fe-81e3-87218157855a)
+
+
+## Save/Load
