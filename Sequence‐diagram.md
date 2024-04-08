@@ -56,3 +56,5 @@ If two or more alternatives/conditions are written the condition box becomes an 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d74cac3f-3b01-4e7b-9214-570f9edd7d03)
 
 Line function allows the user to add lines between different elements. The lines represents in the sequence diagram different messages between the lifelines. The lines need to be connected to elements and can't float freely. To place a line the user by press on the line icon in the toolbar and clicks on the two elements the line should be attached too. 
+
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/57b45561-f0f7-4fdb-bdc4-c31dbe88c059)
