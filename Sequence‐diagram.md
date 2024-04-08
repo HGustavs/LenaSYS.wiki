@@ -16,7 +16,9 @@ The main page with a sequence diagram made in the application:
 
 ### Sequence lifeline
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e96d92a8-c547-42fd-918e-11576bd1136e)
+
 Issue reference: #14364
+
 Sequence lifeline function allows the user to add sequence lifeline to the diagram. Each sequence lifeline represents an actor or object which can be a user or a system. Sequence lifeline is set as default option in the sequence toolbar and can also be selected by long-pressing on the icon and select the square with the name sequence lifeline.     
 
 
