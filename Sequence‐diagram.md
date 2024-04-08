@@ -61,3 +61,6 @@ Line function allows the user to add lines between different elements. The lines
 The lines length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options panel. Properties kinds can be: Normal, Double or Recursive and as labels a button to add "<<include>>" or a text field to add user input. Candinalities have each side a text field for user inputs and dropdown menu with icons for each line pointer. Icons list: None, Arrow, Triangle, Black_Triangle, White_Diamond, Black_Diamond, 0-M, 0-1, 1, 1!, 1-M, M, Weak.    
  
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/57b45561-f0f7-4fdb-bdc4-c31dbe88c059)
+
+![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/59651c68-cbca-4e70-b41c-98a45bc8726f)
+
