@@ -259,3 +259,34 @@ Extracts the file extension from a filename string, useful for handling file upl
 ## Collision and Overlap Detection
 ### entityIsOverlapping
 Checks if placing an entity at a given position would result in overlapping with any existing diagram elements. This is critical for ensuring that diagram elements don’t visually intersect in an unintended manner.
+
+# Mouse Mode Functions (As of April 2 2024)
+## Mouse Mode Management
+### setMouseMode
+Switches the current mouse mode to one of the predefined modes, such as pointer, element placement, edge creation, or box selection, allowing for different interactions with the diagram based on the selected mode.
+
+### setContainerStyles
+Adjusts the cursor style on the diagram canvas to reflect the current mouse mode, providing visual feedback to the user about the available interaction.
+
+### onMouseModeEnabled and onMouseModeDisabled
+These functions handle the setup and teardown actions when switching between mouse modes, ensuring the interface reflects the current state accurately. This includes activating or deactivating visual cues like ghost elements or selection boxes.
+
+## Box Selection
+### boxSelect_Start, boxSelect_Update, and boxSelect_End
+Control the lifecycle of a box selection operation, from initiation, dynamic resizing based on mouse movement, to completion. These functions manage the selection of elements and connections within the defined box area.
+
+### boxSelect_Draw
+Renders the visual representation of the selection box on the diagram canvas, updating its size and position in real-time as the user drags the mouse.
+
+### getElementsInsideCoordinateBox and getLinesInsideCoordinateBox
+Determine which diagram elements and lines are contained within the selection box, marking them as selected.
+
+### lineIsInsideRect and intersectsBox
+Provide geometric calculations to support selection logic, determining whether lines fall entirely within the selection box or intersect its boundaries.
+
+## Utility Functions
+### calculateDeltaExceeded
+Checks if the mouse has moved beyond a certain threshold from its original position, used to differentiate between a click and a drag operation.
+
+### intersectsLine
+Determines if two line segments intersect, a utility function that can support various geometric calculations in the tool.
