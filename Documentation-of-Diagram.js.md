@@ -290,3 +290,69 @@ Checks if the mouse has moved beyond a certain threshold from its original posit
 
 ### intersectsLine
 Determines if two line segments intersect, a utility function that can support various geometric calculations in the tool.
+
+# GUI (As of April 2 2024)
+## State Diagram Information Generation 
+### generateStateDiagramInfo
+Analyzes the diagram's state elements, such as initial, final, super states, and connections, to generate a textual representation of the state diagram.
+
+## Diagram Interaction Controls
+Functions like ``toggleDiagramDropdown``, ``toggleStepForward``, ``toggleStepBack``, ``toggleEntityLocked``, ``toggleGrid``, ``toggleDarkmode``, and ``toggleReplay`` provide the user with the ability to modify the viewing and interaction modes of the diagram. This includes toggling between different diagram types, stepping through undo/redo history, locking entities to prevent movement, switching grid visibility, toggling dark mode, and enabling a replay mode that shows the history of diagram changes.
+
+## ER Table Generation
+### generateErTableString
+Compiles an ER table from the entities, attributes, and relations defined in an ER diagram. This function categorizes elements as either strong or weak entities, identifies relationships, and formats the information into a string that represents the ER table.
+
+## Diagram Configuration and Aesthetics
+Functions such as ``toggleA4Template``, ``toggleErrorCheck``, and ``toggleSnapToGrid`` allow users to adjust the layout and settings of the diagram. These include toggling an A4 paper template overlay, enabling/disabling error checking, and toggling snap-to-grid functionality.
+
+## Utility Functions
+Utility functions like ``formatERStrongEntities`` and ``formatERWeakEntities`` help in organizing the data from the ER diagram into a structured format for further processing or display.
+Event listeners and conditional checks are used extensively to respond to user actions and adjust the tool's settings or display messages accordingly.
+
+## Interactive Diagram Editing Tools
+### toggleRuler
+Toggles the visibility and position of a ruler overlay within the diagram editor. It visually indicates whether the ruler is active by changing the toggle button's color and style.
+
+## Element Placement and Interaction
+### setElementPlacementType
+Sets the type of diagram element to be placed next, allowing for dynamic switching between different kinds of diagrammatic representations (e.g., entities, relationships).
+
+### holdPlacementButtonDown and holdPlacementButtonUp
+These functions work together to detect a prolonged mouse button press on an element placement button, triggering the display of a sub-toolbar for more detailed element type selections.
+
+### togglePlacementTypeBox
+Toggles the visibility of a sub-toolbar containing different diagram element types, enhancing the user interface by providing more granular control over element selection.
+
+## Zooming and Viewing Adjustments
+### zoomin and zoomout
+Control the zoom level of the diagram view, optionally centering the zoom on the cursor's position to facilitate detailed editing.
+
+### zoomreset 
+Resets the zoom level to default, providing a quick way for users to return to a standard view of their diagram.
+
+### zoomCenter
+Zooms the view to a specific diagram center, adjusting the view to focus on a particular area of interest.
+
+## User Interface Updates and Property Editing
+### generateContextProperties
+Dynamically generates a properties panel based on the current selection within the diagram, allowing for real-time editing of element attributes.
+
+### toggleOptionsPane
+Manages the visibility of an options pane, enabling users to show or hide additional tools and settings.
+
+## Diagram Interaction Feedback
+### displayMessage
+Shows temporary, auto-dismissing messages to the user, providing feedback or alerts within the diagram editor.
+
+## Color Selection and Customization
+### toggleColorMenu and setElementColors
+These functions enable users to change the color of diagram elements, offering a color selection menu for customization.
+
+## Diagram Grid and Paper Size Management
+### updateGridSize and updateA4Size
+Adjust the visual representation of the diagram's grid and the A4 paper outline in response to zoom level changes, maintaining a consistent and accurate workspace.
+
+## Utility and Miscellaneous
+### multipleColorsTest
+Checks for color consistency among selected elements, providing feedback when multiple colors are present, thus enhancing the user's awareness of selection diversity.
