@@ -100,13 +100,10 @@ To load a diagram the user click on "Load diagram". In the table that appears ev
 ## Current Functions (Duggasys/diagram.php)
 
 * setElementPlacementType(type): 
-
 Sets the type of element from the toolbar to place. Type for sequence elements: 12 = Lifeline, 13 = Activation, 14 = Condition/loop.
 
-* togglePlacementType(type, type)
-
+* togglePlacementType(type, type):
 Toggles and sets the element to be shown and available to be selected from the toolbar.
 
-* setMouseMode(type);
-
+* setMouseMode(type):
 Sets the element to the mouse and can be placed by left click on the application screen.
