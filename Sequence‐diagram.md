@@ -17,7 +17,7 @@ The main page with a sequence diagram made in the application:
 ### Sequence lifeline
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e96d92a8-c547-42fd-918e-11576bd1136e)
 
-Issue reference: #14364
+Issue reference: #14364 #14243
 
 Sequence lifeline function allows the user to add sequence lifeline to the diagram. Each sequence lifeline represents an actor or object which can be a user or a system. Sequence lifeline is set as default option in the sequence toolbar and can also be selected by long-pressing on the icon and select the square with the name sequence lifeline.     
 
@@ -73,6 +73,7 @@ To represent a message the icon "Black_Triangle" can be used on the pointers of 
 
 
 To represent a reply message the icon "Arrow" can be used. Note that the line can not be changed into dotted so this is the best possible way to represent a reply message.
+
 Issue reference: #14292
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/6f0e1145-95eb-40fe-81e3-87218157855a)
