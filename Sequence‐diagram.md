@@ -70,9 +70,10 @@ The lines length, position and angle is decided by the connected elements. By cl
 
 To represent a message the icon "Black_Triangle" can be used on the pointers of the line to show the direction of the message and also a label to show it's content. 
 
-Issue reference: #14292
+
 
 To represent a reply message the icon "Arrow" can be used. Note that the line can not be changed into dotted so this is the best possible way to represent a reply message.
+Issue reference: #14292
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/6f0e1145-95eb-40fe-81e3-87218157855a)
 
