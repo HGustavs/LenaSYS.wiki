@@ -95,3 +95,10 @@ To save a diagram the user clicks on "Save current diagram". In the table that a
 To load a diagram the user click on "Load diagram". In the table that appears every row represent a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/50cf0f1f-c1a6-4046-a061-6ccbf0805c58)
+
+
+## Current Functions (Duggasys/diagram.php)
+
+* setElementPlacementType(type): 
+
+Sets the type of element from the toolbar to place. Type for sequence elements: 12 = Lifeline, 13 = Activation, 14 = Condition/loop.
