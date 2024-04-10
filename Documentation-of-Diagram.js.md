@@ -356,3 +356,25 @@ Adjust the visual representation of the diagram's grid and the A4 paper outline 
 ## Utility and Miscellaneous
 ### multipleColorsTest
 Checks for color consistency among selected elements, providing feedback when multiple colors are present, thus enhancing the user's awareness of selection diversity.
+
+# Element Calculations (As of April 2 2024)
+## Sorting and Line Intersection
+``sortvectors:`` Sorts lines connected to an element by calculating their positions relative to other lines, ensuring a clean arrangement without overlaps. It helps maintain diagram clarity by organizing lines around elements based on their orientation and positional logic.
+
+``linetest:`` Determines if two lines intersect within their lengths, critical for preventing visual clutter from overlapping lines. This function aids in maintaining clear connections and interactions within the diagram by ensuring lines intersect only at intended points.
+
+## Line Management
+``clearLinesForElement:`` Resets connections for a specific element, clearing existing line associations. This is useful for updating an element's connections, allowing for a fresh start before re-establishing new line relationships.
+
+``determineLine:`` Analyzes a line's directional orientation and its connection points between two elements. It identifies spatial relationships and ensures lines are drawn correctly, reflecting their intended directional flow.
+
+``sortElementAssociations:`` Organizes connected lines on each side of an element, applying positional logic to maintain order and readability, especially critical when multiple lines converge on a single element.
+
+## Line Addition and Proximity Evaluation
+``addLine:`` Facilitates the creation of a new line between two elements, enforcing connection rules to ensure logical and allowed interactions. This function is central to diagram construction, allowing for the definition of relationships between elements.
+
+``isClose:`` Evaluates if two elements are "close" based on a predefined proximity value, influencing line drawing and element interaction. Proximity considerations can affect auto-connecting elements and the choice between curved and straight lines.
+
+## Line Preprocessing
+
+``preProcessLine:`` Performs final adjustments to a line's properties before its addition to the diagram. This preprocessing step enables the application of custom rules or properties, such as adjusting line types or setting end icons based on the connected elements or their spatial relation.
