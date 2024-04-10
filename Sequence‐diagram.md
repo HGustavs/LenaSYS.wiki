@@ -12,14 +12,14 @@ The main page with a sequence diagram made in the application:
 
 # Toolbar for diagram
 
-Issue reference: #14243
+Documentation: #14243
 
 ## Modes:
 
 ### Sequence lifeline
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e96d92a8-c547-42fd-918e-11576bd1136e)
 
-Issue references: #14364 #14237  
+Issue references: #13599 #13773
 
 Sequence lifeline function allows the user to add sequence lifeline to the diagram. Each sequence lifeline represents an actor or object which can be a user or a system. Sequence lifeline is set as default option in the sequence toolbar and can also be selected by long-pressing on the icon and select the square with the name sequence lifeline.     
 
@@ -32,6 +32,8 @@ Double-click on a sequence lifeline to change it's properties in the options pan
 ### Sequence activation
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d9c0fa73-5e99-4b0e-b6d9-ec2297446993)
 
+Issue references: #13604 #13824
+
 Sequence activation function allows the user to add activation boxes to the diagram. The boxes make it possible to draw lines sending messages between the sequence lifelines. Sequence activation is not set to default but can be selected by long-pressing and picking the sequence activation square. 
 
 
@@ -42,6 +44,8 @@ By single clicking you get the ability to change to size of the activation box. 
 
 ### Sequence Condition
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/c6d93131-f22a-4efb-a353-9db7b9d5ce8b)
+
+Issue references: #13914
 
 Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop or have multiple conditions. Sequence condition is not set to default and most be activated in the sequence toolbar.
 
