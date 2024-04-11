@@ -378,3 +378,33 @@ Checks for color consistency among selected elements, providing feedback when mu
 ## Line Preprocessing
 
 ``preProcessLine:`` Performs final adjustments to a line's properties before its addition to the diagram. This preprocessing step enables the application of custom rules or properties, such as adjusting line types or setting end icons based on the connected elements or their spatial relation.
+
+# Drawing Functions (AS of April 2 2024)
+## ``drawLine``
+### Handling Different Line Styles
+#### Line Types
+Depending on the diagram and the relationship it represents, lines might need to be solid, dashed, or double. For example, dashed lines could represent optional relationships in ER diagrams, while double lines may indicate a stronger or different type of connection.
+
+#### Adjustments for Themes
+The color of the lines may change based on the user's theme preference (dark or light mode), ensuring readability and visual comfort. This dynamic adjustment is crucial for supporting users' diverse working environments.
+
+### Visual Indicators for Diagram Semantics
+#### Directionality and Relationship Types
+Many diagrams convey directionality (e.g., inheritance in UML) or specific types of relationships (e.g., aggregation, composition) through arrowheads or other end markers. The function must calculate the correct placement and orientation for these indicators.
+
+#### Cardinality and Labels
+In diagrams like ER or UML, understanding the nature of relationships is vital. The function supports rendering text labels or symbols near the lines to indicate cardinality (e.g., one-to-many) and other annotations provided by the user.
+
+### Special Rendering Cases
+#### Recursive Relationships
+When an entity or class is related to itself, special handling is needed to make these relationships clear without cluttering the diagram. The function might draw looped lines with adequate spacing and direction to indicate recursion.
+
+#### Connection Points
+Determining where a line should connect to an entity or class requires careful calculation. Instead of simply connecting to center points, the function may need to consider the shape and boundaries of the elements, as well as the best entry point for clarity.
+
+### Dynamic Adjustments and User Interaction
+#### Ghost Lines
+When users are in the process of creating or editing lines, a "ghost" version of the line (often semi-transparent or in a different style) might be shown as a preview before the final placement. This requires the function to dynamically adjust based on user actions.
+
+#### Zoom and Scaling
+As users zoom in or out of the diagram, the visual representation of lines (including their width, markers, and labels) needs to scale appropriately to maintain readability and accuracy.
