@@ -451,3 +451,48 @@ This function conducts a thorough error check on ER entities. It checks for nami
 
 #### ``checkERRelationErrors``
 Similar to entity error checking, this function focuses on relations within an ER diagram. It checks for issues such as relations connected directly to other relations without entities in between, attributes incorrectly shared across relations, and ensures that each relation is appropriately configured according to the diagram's rules.
+
+#### ``checkElementError``
+Checks for errors in the specified element based on its type (ER Entity, ER Relation, ER Attribute).
+
+#### ``errorReset``
+Resets the stroke color of all elements to a default value.
+
+### Label and Styling Management
+#### ``updateLabelPos``
+Updates the position of a label based on new X and Y coordinates, considering constraints such as element boundaries.
+
+#### ``calculateProcentualDistance``
+Calculates the proportional distance from the label to the center point of its line.
+
+#### ``calculateLabelDisplacement``
+Calculates how much and in which direction a label should be displaced based on its orientation and position relative to its line.
+
+#### ``displaceFromLine``
+Adjusts the label's position to ensure it's correctly placed relative to the line it's associated with, based on the new coordinates.
+
+#### ``drawSelectionBox``
+Draws a selection box around selected elements, based on their coordinates.
+
+#### ``updateCSSForAllElements``
+Updates CSS properties for all elements to reflect changes in position, scale, or selection state.
+
+#### ``toggleBorderOfElements``
+Toggles the border color of elements based on the current theme, ensuring visual consistency across different themes.
+
+### Sequence Diagram Manipulation
+#### ``toggleActorOrbject``
+Toggles selected sequence diagram elements between actor and object types.
+
+#### ``setSequenceAlternatives``
+Sets the alternatives for a sequence in a diagram based on user input.
+
+### Theme and Display Control
+#### ``isDarkTheme``
+Checks if the current theme is a dark theme, based on CSS file reference in localStorage.
+#### ``showdata``
+Redraws all elements and lines in the diagram, updating the display to reflect any changes.
+
+### Container Management
+#### ``updateContainerBounds``
+Updates the size variables of the container element based on its current boundary dimensions.
