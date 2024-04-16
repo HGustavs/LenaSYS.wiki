@@ -496,3 +496,85 @@ Redraws all elements and lines in the diagram, updating the display to reflect a
 ### Container Management
 #### ``updateContainerBounds``
 Updates the size variables of the container element based on its current boundary dimensions.
+
+
+# Camera Functions (As of April 2 2024)
+### ``centerCamera``
+### Description
+Centers the camera or view based on the collective center of all elements within the data set, adjusting zoom and positioning to ensure all elements are visible.
+
+### What does it do?
+- If there are no elements to center the camera around, then it will do nothing.
+- Resets the zoom factor to 1 to start from a default zoom before recalculating.
+- Calculate bounds. Finds the minimum and maximum x and y coordinates from all elements to determine the center.
+- Adjusts the scrollx and scrolly to center the camera on the average center point of all elements.
+- Reflects all changes on the screen by updating grid positions, ruler bars, and the A4 paper simulation.
+
+# Load and Exports (As of April 2 2024)
+## Download and Export Functions
+### ``downloadFile``
+#### Creates a downloadable file from a JSON string and triggers a download.
+Creates an anchor-element, sets its attributes for downloading the specified content, and triggers a click event programmatically to start the download, then cleans up by removing the element.
+
+### ``exportWithHistory``
+#### Prepares and downloads the current state of the diagram including its 
+Cleans up any future states from the history log, compiles the history and initial state into an object, and triggers a file download using downloadFile.
+
+### ``storeDiagramInLocalStorage``
+#### Saves the current diagram state to the browser's localStorage.
+If there's current history, it removes future states, compiles the data into an object, and stores or updates it under the specified key in localStorage.
+
+### ``exportWithoutHistory``
+#### Prepares and downloads the current diagram data without including the history.
+Constructs a new object with filtered data and line elements, excluding unnecessary properties, then triggers a download.
+
+## Loading Functions
+### ``loadMockupDiagram``
+#### Loads a diagram from a specified path.
+Fetches the diagram data from the specified path using fetch, then loads it into the application using loadDiagram.
+
+### ``getFileContent``
+#### Reads the content of a file.
+Uses a FileReader to asynchronously read the text content of the file.
+
+### ``loadDiagram``
+#### Loads diagram data from a file or object.
+Depending on the input, it processes either uploaded file data or directly assigned JSON data, updates the application state accordingly, and optionally displays messages based on the outcome.
+
+## Modal Handling Functions
+### ``showModal``
+Displays a modal for loading saved diagrams from localStorage. It dynamically populates buttons for each saved diagram allowing users to load or delete them.
+- Retrieves the list of saved diagrams from localStorage.
+- For each diagram, creates a button to load the diagram and, if applicable, a delete button.
+- Displays the number of available diagrams.
+
+### ``closeModal``
+Closes the modal window and overlays used for loading diagrams.
+
+## Loading and Saving Diagram Functions
+### ``loadDiagramFromLocalStorage``
+Loads a specific diagram identified by its key from localStorage and displays it in the application.
+
+### ``saveDiagramBeforeUnload``
+Attaches an event listener to the window that triggers the storeDiagramInLocalStorage function for the 'AutoSave' key when the user attempts to navigate away or close the page.
+
+### ``disableIfDataEmpty``
+Disables certain UI elements if there is no data available to save, indicated by checking the stateMachine.currentHistoryIndex and the data length.
+
+### ``showSavePopout`` and ``hideSavePopout``
+Shows or hides a popout dialogue that allows users to enter a filename under which to save the current diagram state in localStorage.
+
+### ``showOverridePopout`` and ``closeOverridePopout``
+Manages visibility of a popout that appears when a user tries to save a diagram under a filename that already exists, offering a choice to override.
+
+### ``getCurrentFileName`` and ``saveDiagramAs``
+Functions for handling custom file naming and saving mechanisms. Checks if the entered filename exists and handles the decision to overwrite or save under a new name.
+
+### ``loadDiagramFromString``
+Loads diagram data from a string representation (typically when retrieved from localStorage). Handles both cases where the data includes a history log and where it's a simple snapshot of the diagram state.
+
+### ``removeLocalDiagram``
+Removes a diagram from localStorage, except for 'AutoSave', providing feedback if an attempt is made to delete the 'AutoSave'.
+
+### ``resetDiagramAlert``
+Gives a warning and a choice to the user before reseting the diagram to the default state.
