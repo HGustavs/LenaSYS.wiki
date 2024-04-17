@@ -27,9 +27,9 @@
 ## Standard looking error messages
 <img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/eb514b39-ae41-448d-bebe-f2e56d28bfe2" alt="Standard looking error response">
 
-* Uses the class `inputwrapper` for each new element to the form.
+* 
 
-* Have a fixed minimal width of 200px and should not exceed 80% of vertical screenspace.
+* 
 
 * 
 
