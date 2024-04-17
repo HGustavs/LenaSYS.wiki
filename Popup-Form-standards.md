@@ -1,14 +1,19 @@
-# GUI form standard
-## Standard looking form
+# GUI standard for form and error interaction.
+## Standard looking popup form
 <img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/7f55c249-d727-4c22-937e-d556451fb698" alt="Standard looking form"> 
 
-* Uses the class `inputwrapper` for each new element to the form.
+* Is made of a header body and footer. 
+  - Header only cointains title and exit button
+  - The body contains all the fillable form elements
+  - The footer contains the main submit/continue/cancel buttons.
+
+* Uses the class `inputwrapper` for each new element to the body.
+  - Each element should contain a short text based explanation either as a span or inside the input element
+  - Each element that can be wrong should include a error popup.
 
 * Have a fixed minimal width of 200px and should not exceed 80% of vertical screenspace.
 
 * Pressing outside the box, on the full red X square or on a custom cancel button closes the popup form.
-
-* Span title for each input element are not required if the element describes itself
 
 | General name| classes | Color light dark | hex light,dark | Note |
 |---|---|---|---|---|
