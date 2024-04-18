@@ -1,6 +1,6 @@
 # GUI standard for form and error interaction.
-## Standard looking popup form
-<img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Standard looking form"> 
+## Conventional looking popup form
+<img align="left" width="50%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Standard looking form"> 
 
 * Should be made of a header body and footer. 
 <br> - Header only contains title and exit button.
@@ -21,18 +21,19 @@
 | Main box | `loginBox` `DarkModeBackgrounds` `DarkModeText` | ${\color{#ccc}███}$ `--color-background-2` `#ccc`,<br>${\color{#121212}███}$ `--color-background` `#121212`| Border 2px, ${\color{#999}█}$`#999`; Shadow; padding 4px; |
 | Box Header | `loginBoxheader` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` ||
 | Exit | `cursorPointer` (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` ||
-| Main button | `submit-button` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` ||
-| Input field | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` ||
-| Input field | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` ||
+| Main button | `submit-button` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` | has a `:disabled` extension with 0.3 opacity |
+| Input field | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff`
 
 
 
 # Error handling standards
-## Standard looking error messages
-<img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/eb514b39-ae41-448d-bebe-f2e56d28bfe2" alt="Standard looking error response light 1">
-<img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/84320ae3-be1e-4bc5-a86d-e5ed50b9c118" alt="Standard looking error response light 2">
-<img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/2bcf8aaa-d22b-4d02-aace-458621b9e15e" alt="Standard looking error response dark">
-<img align="left" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2">
+## Conventional looking error messages
+<img align="left" width="50%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/eb514b39-ae41-448d-bebe-f2e56d28bfe2" alt="Standard looking error response light 1">
+<img align="left" width="50%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/84320ae3-be1e-4bc5-a86d-e5ed50b9c118" alt="Standard looking error response light 2">
+<img align="left" width="50%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/78224ce0-b852-458c-9c74-0ed728916f84" alt="Standard looking error response light 3">
+
+<img align="left" width="50%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/2bcf8aaa-d22b-4d02-aace-458621b9e15e" alt="Standard looking error response dark">
+<img align="left" width="50%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2">
 
 * Basic error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
@@ -42,11 +43,13 @@
 
 * The error dialog should not block view other elements irrelevant of the field with the error.
 <br> - The main box does not show the error dialog outside itself which means that the error dialog have to be fit inside.
+<br> - If the input fields cover more than half the width, then the dialog should be put below the section.
 <br> - It should be possible to have multiple error dialogs when required.
 
 | General name| classes | Hex Color light dark | + |
 |---|---|:---|---|
 | Input field neutral | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` ||
-| Input field error | `textinput` (usually custom class per type) | ${\color{#ff5577}███}$ `#ff5577`||
-| Input field success | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 1px ${\color{#338833}█}$`#338833`|
-| error dialog | `formDialog` | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | placed next to error |
+| Input field error | `textinput` (usually custom class per type) | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
+| Input field success | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 2px ${\color{#338833}█}$`#338833`|
+| error dialog | `formDialog` | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | contains an `::after` element that should be placed pointing at input field |
+| arrow | `formDialog::after` | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | should be placed next to error |
