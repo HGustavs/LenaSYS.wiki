@@ -1,13 +1,13 @@
 # GUI and interaction conventions for popup forms
 ## Conventional looking popup form
-<img align="left" width="45%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
+<img align="left" width="40%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
 
 * Should be made of a header, body and footer. 
 <br> - Header only contains title and the exit button.
 <br> - The body contains all the fillable form elements, titles and content.
 <br> - The footer contains the main submit/save/continue/cancel buttons.
 
-* The body elements uses the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively the tags `table`, `tbody`, `tr` and `td` can with similar results.
+* The body elements uses the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively the tags `table`, `tbody`, `tr` and `td` can be used with similar results.
 <br> - Each field should contain a short title either outside or inside the input element.
 <br> - Each element that can be wrong should include an error dialog.
 
@@ -77,7 +77,7 @@ const regex = {
 ...
 element.value.match(regex[element.name]) //returns a boolean
 ... // or
-emotd.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/)
+element.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/)
 ```
 Each element should have a corresponding action when given bad data which changes style by convention and brings up correct dialog message.
 Currently the built in methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary changed manually.
@@ -108,7 +108,7 @@ element.style.borderColor = "#383";
 |---|---|:---|---|
 | Footer text | none | ${\color{#c75050}███}$ `#c75050`| |
 
-<br><br><br><br>
+<br><br><br>
 
 ## Currently known popup forms on LenaSYS
 | Name| file| id | status |
