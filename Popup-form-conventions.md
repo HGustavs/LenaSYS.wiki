@@ -55,7 +55,7 @@ An input field that needs error checking requires method calls to validate form 
 <input onkeyup="quickValidateForm('editSection', 'saveBtn')">...</input>
 <input onchange="validateSectName('sectionname')">...</input>
 ```
-Inside an functin like `quickValidateForm`, each element have to return true for the button to retain its enabled state.
+Inside an function like `quickValidateForm`, each element have to return true for the button to retain its enabled state.
 ```javascript
 //example code. In this case 'editSection' is formid
 const formContainer = document.getElementById(formid);
