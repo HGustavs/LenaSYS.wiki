@@ -96,7 +96,7 @@ element.style.borderColor = "#383";
 | Input field error | `textinput` (usually custom class per type) | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
 | Input field success | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 2px ${\color{#338833}█}$`#338833`|
 | error dialog | `formDialog` `tooltipDugga` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | contains an `::after` element that should be placed pointing at input field |
-| arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | |
+| arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow |
 
 ## Second line errors are the ones detected and processed by the server.
 <img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="Text">
