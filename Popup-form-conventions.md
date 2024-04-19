@@ -57,7 +57,7 @@ An input field that needs error checking requires method calls to validate form 
 ```
 Inside an function like `quickValidateForm`, each element have to return true for the button to retain its enabled state.
 ```javascript
-//example code. In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
+//Example code cutouts. In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
 const formContainer = document.getElementById(formid);
 const inputs = formContainer.querySelectorAll("input.validate")
 const saveButton = document.getElementById(submitButton);
@@ -71,7 +71,7 @@ inputs.forEach(input => {
 ```
 Each element will be tested against either default or custom regex depending on what's required: 
 ```javascript
-//example code, element = input
+//Example code cutouts, element = input
 const regex = {
 	coursename: /^[A-ZÅÄÖa-zåäö]+( ?(- ?)?[A-ZÅÄÖa-zåäö]+)*$/,
 	coursecode: /^[a-zA-Z]{2}\d{3}[a-zA-Z]{1}$/,
@@ -85,9 +85,10 @@ emotd.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/)
 Each element should have a corresponding action when given bad data which changes style by convention and brings up correct dialog message.
 Currently the built in methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary changed manually.
 ```javascript
+//Example code cutouts
 $(messageElement.id).fadeIn();
 ... //The input field itself
-element.classList.add("bg-color-change-invalid");
+element.classList.add("bg-color-change-invalid"); //CSS overriding class
 ... // and or
 element.style.borderColor = "#383";
 ```
