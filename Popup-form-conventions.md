@@ -57,9 +57,10 @@ An input field that needs error checking requires method calls to validate form 
 ```
 Inside an function like `quickValidateForm`, each element have to return true for the button to retain its enabled state.
 ```javascript
-//example code. In this case 'editSection' is formid
+//example code. In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
 const formContainer = document.getElementById(formid);
 const inputs = formContainer.querySelectorAll("input.validate")
+const saveButton = document.getElementById(submitButton);
 inputs.forEach(input => {
 		if(elementIsValid(input)) {
 			numberOfValidInputs++;
