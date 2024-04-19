@@ -1,13 +1,13 @@
 # GUI and interaction conventions for popup forms
 ## Conventional looking popup form
-<img align="left" width="45%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Conventional looking form"> 
+<img align="left" width="45%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
 
 * Should be made of a header, body and footer. 
 <br> - Header only contains title and the exit button.
 <br> - The body contains all the fillable form elements, titles and content.
 <br> - The footer contains the main submit/save/continue/cancel buttons.
 
-* The body elements uses the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form.
+* The body elements uses the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively the tags `table`, `tbody`, `tr` and `td` can with similar results.
 <br> - Each field should contain a short title either outside or inside the input element.
 <br> - Each element that can be wrong should include an error dialog.
 
@@ -26,13 +26,12 @@
 
 # Error handling conventions
 ## First line error messages
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/eb514b39-ae41-448d-bebe-f2e56d28bfe2" alt="Standard looking error response light 1" title="Text">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/84320ae3-be1e-4bc5-a86d-e5ed50b9c118" alt="Standard looking error response light 2" title="Text">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/78224ce0-b852-458c-9c74-0ed728916f84" alt="Standard looking error response light 3" title="Text">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/27029efd-880f-4c37-8fee-5b8638121189" alt="Standard looking error response light 4" title="Text">
-
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/2bcf8aaa-d22b-4d02-aace-458621b9e15e" alt="Standard looking error response dark" title="Text">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2" title="Text">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/eb514b39-ae41-448d-bebe-f2e56d28bfe2" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/84320ae3-be1e-4bc5-a86d-e5ed50b9c118" alt="Standard looking error response light 2" title="'editCourseVersion' in sectioned.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/78224ce0-b852-458c-9c74-0ed728916f84" alt="Standard looking error response light 3" title="'editSection' in sectioned.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/27029efd-880f-4c37-8fee-5b8638121189" alt="Standard looking error response light 4" title="'editDugga' in duggaed.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/2bcf8aaa-d22b-4d02-aace-458621b9e15e" alt="Standard looking error response dark" title="'editSection' in sectioned.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2" title="'editSection' in sectioned.php">
 
 ### Errors
 * First line errors are the ones detected on clientside.
@@ -43,7 +42,7 @@
 <br> - The dialog box should fade in and the field should turn red.
 
 * The error dialog should not block view other input fields irrelevant of the field with the error.
-<br> - The main box does currently can not show the error dialog outside itself which means that the error dialog have to neatly fit inside.
+<br> - The main box currently does not show the error dialog outside itself which means that the error dialog have to neatly fit inside.
 <br> - If the input fields cover more than half the width, then the dialog should be fit below, pushing other fields further down.
 <br> - It should be possible to have multiple error messages for a single input field.
 
@@ -99,7 +98,7 @@ element.style.borderColor = "#383";
 | arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow |
 
 ## Second line errors are the ones detected and returned by the server.
-<img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="Text">
+<img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="'loginBox' in courseed.php">
 
 ### Error view
 * Currently the server side errors are viewed under the footer.
@@ -108,3 +107,18 @@ element.style.borderColor = "#383";
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
 | Footer text | none | ${\color{#c75050}███}$ `#c75050`| |
+
+<br><br><br><br>
+
+## Current popup forms on LenaSys
+| Name| file| id | status |
+|---|---|---|---|
+| login | courseed.php | loginBox | uses table and needs no changes |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox |  |
