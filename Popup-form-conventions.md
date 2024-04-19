@@ -103,6 +103,7 @@ element.style.borderColor = "#383";
 
 ### Error view
 * Currently the server side error are viewed under the footer.
+* Most server errors are not caught before leaving or reloading the page, which means that there is usually no errors viewed under the footer.
 
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
