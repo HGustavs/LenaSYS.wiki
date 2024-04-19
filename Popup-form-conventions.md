@@ -35,7 +35,7 @@
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2" title="Text">
 
 ### Errors
-* First line errors are the ones detected clientside.
+* First line errors are the ones detected on clientside.
 * Basic error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
 
