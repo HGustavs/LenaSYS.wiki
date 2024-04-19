@@ -110,7 +110,7 @@ element.style.borderColor = "#383";
 
 <br><br><br><br>
 
-## Current popup forms on LenaSYS
+## Currently known popup forms on LenaSYS
 | Name| file| id | status |
 |---|---|---|---|
 | login | courseed.php | loginBox | uses table and needs no changes |
