@@ -63,8 +63,8 @@ inputs.forEach(input => {
 			numberOfValidInputs++;
 		}
 	});
-        //The disabled is a tag also changes CSS properties
-	saveButton.disabled = numberOfValidInputs === inputs.length
+//The disabled is a tag also changes CSS properties
+saveButton.disabled = numberOfValidInputs === inputs.length
 ```
 Each element will be tested against either default or custom regex depending on what's required: 
 ```javascript
@@ -75,9 +75,9 @@ const regex = {
 	courseGitURL: /^(https?:\/\/)?(github)(\.com\/)([\w-]*\/)([\w-]+)$/
 };
 ...
-element.value.match(regex[element.name]) //returns a boolean
+element.value.match(regex[element.name]); //returns a boolean
 ... // or
-element.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/)
+element.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/);
 ```
 Each element should have a corresponding action when given bad data which changes style by convention and brings up correct dialog message.
 Currently the built in methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary changed manually.
