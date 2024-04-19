@@ -110,15 +110,15 @@ element.style.borderColor = "#383";
 
 <br><br><br><br>
 
-## Current popup forms on LenaSys
+## Current popup forms on LenaSYS
 | Name| file| id | status |
 |---|---|---|---|
 | login | courseed.php | loginBox | uses table and needs no changes |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
-| logout | navheader.php | logoutBox |  |
+| logout | navheader.php | logoutBox | needs no changes |
+| Edit server settings | courseed.php | editSettings | visual adjustments needed |
+| Edit course | courseed.php | editCourse | slight visual adjustments needed |
+| New course | courseed.php | newCourse | visual adjustments needed |
+| Edit section | sectioned.php | editSection | visual adjustments needed |
+| New course version | sectioned.php | newCourseVersion | visual adjustments needed |
+| Edit course version | sectioned.php | editCourseVersion | visually and functionally incorrect, it is possible to save without everything being correct |
+| Edit dugga | duggaed.php | editDugga | visual adjustments needed |
