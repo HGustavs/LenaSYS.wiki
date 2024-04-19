@@ -93,7 +93,7 @@ $(messageElement.id).fadeIn();
 | arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | |
 
 ## Second line errors are the ones detected and processed by the server.
-<img align="left" width="25%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="Text">
+<img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="Text">
 
 ### Error view
 * Currently the server side error are viewed under the footer.
