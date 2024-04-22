@@ -20,13 +20,13 @@ Now the toast system is ready to be used.
 
 These are the parameters used by the toast() method:
 
-**type** is the type of toast message **(string)**
+**Type** is the type of toast message **(string)**.
  * type should be a string containing either **"error", "warning" or "success"**.
  * All other values will create a default toast without a type.
 
-**text** is the text the toast method should contain. **(string)**
+**Text** is the text the toast method should contain **(string)**.
 
-**duration** is the duration the toast message should appear for, expressed in seconds **(integer)**
+**Duration** is the duration the toast message should appear for, expressed in seconds **(integer)**.
  * If the duration is left without a value then it will become a default value of three seconds.
 
 ## An example usage
@@ -64,3 +64,5 @@ toast("", "I'm not sure what type this toast message should have...", 10);
 After this, `sectioned.js` should look like this until the toasts fade away:
 
 ![Skärmavbild 2024-04-22 kl  14 10 53](https://github.com/HGustavs/LenaSYS/assets/129263915/11873eb5-b73f-4527-9df4-b4d44dde7d3b)
+
+TLDR bro just copy paste. Thanks for reading :D !!!
