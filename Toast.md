@@ -21,7 +21,7 @@ Now the toast system is ready to be used.
 These are the parameters used by the toast() method:
 
 **Type** is the type of toast message **(string)**.
- * type should be a string containing either **"error", "warning" or "success"**.
+ * Type should be a string containing either **"error", "warning" or "success"**.
  * All other values will create a default toast without a type.
 
 **Text** is the text the toast method should contain **(string)**.
