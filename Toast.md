@@ -1,0 +1,68 @@
+# The toast system
+
+## What is a toast
+A toast is an in-built alert which creates a pop-up containing a message. 
+Toasts can be one of four types: **success**, **error**, **warning**, and **default**. We can use toasts to convey a message, such as "Operation failed!" or similar. Toasts will appear in the top right corner of the page.
+
+## The code location
+The HTML/PHP/Javascript code can be found in the `toast.php` file, located in the `LenaSYS/Shared` directory. 
+The CSS can be found in `style.css` and `blackTheme.css`, located in the `LenaSYS/Shared/css` directory. Toast.php also includes a link to Google Icons, which were used for the toast icons. 
+
+## How can the code be used? 
+1. To be able to use the toast system in your target php file, you must first include the `toast.php` file. 
+This can be done in the following way:
+`include "../Shared/toast.php";`
+
+**OBS!** It's important to note that the path may vary from file to file, if toast is not working for you then 
+you should make sure that the provided path is correct for your usage. 
+
+Now the toast system is ready to be used. 
+
+2. In your target javascript file, which must be linked to your target php file, you can call the toast(type, text, duration) method. You should call this method instead of creating alerts. 
+
+These are the parameters used by the toast() method:
+
+**type** is the type of toast message **(string)**
+ * type should be a string containing either **"error", "warning" or "success"**.
+ * All other values will create a default toast without a type.
+
+**text** is the text the toast method should contain. **(string)**
+
+**duration** is the duration the toast message should appear for, expressed in seconds **(integer)**
+ * If the duration is left without a value then it will become a default value of three seconds.
+
+## An example usage
+For example, you can include the toast system in sectioned.php like this:
+
+```
+<?php
+    session_start();
+    . . .
+    include "../Shared/toast.php";
+    . . .
+    pdoConnect();
+?>
+```
+Then we can use the toast() method like this in `sectioned.js`:
+
+`toast("success", "Hello world!", 6);`
+
+When opening up `sectioned.php` in a web browser, it should look like this in the top right corner:
+
+![Skärmavbild 2024-04-22 kl  11 57 50](https://github.com/HGustavs/LenaSYS/assets/129263915/d8e2eab8-eba1-48f4-8430-c281d0d10c59)
+
+Toasts can also be stacked. 
+
+For example, we can do this in `sectioned.js` like so:
+
+```
+toast("warning", "You might be doing something wrong", 12);
+
+toast("error", "Fatal error 503", 8);
+
+toast("", "I'm not sure what type this toast message should have...", 10);
+```
+
+After this, `sectioned.js` should look like this until the toasts fade away:
+
+![Skärmavbild 2024-04-22 kl  14 10 53](https://github.com/HGustavs/LenaSYS/assets/129263915/11873eb5-b73f-4527-9df4-b4d44dde7d3b)
