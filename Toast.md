@@ -1,4 +1,4 @@
-# The toast system
+# The Toast System
 A toast is an in-built alert which creates a pop-up containing a message. 
 Toasts can be one of four types: **success**, **error**, **warning**, and **default**. We can use toasts to convey a message, such as "Operation failed!" or similar. Toasts will appear in the top right corner of the page.
 
