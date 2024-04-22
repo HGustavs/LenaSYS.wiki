@@ -65,4 +65,4 @@ After this, `sectioned.js` should look like this until the toasts fade away:
 
 ![Skärmavbild 2024-04-22 kl  14 10 53](https://github.com/HGustavs/LenaSYS/assets/129263915/11873eb5-b73f-4527-9df4-b4d44dde7d3b)
 
-TLDR bro just copy paste. Thanks for reading :D !!!
+TLDR bro just copy paste (for the most part). Thanks for reading :D !!!
