@@ -52,7 +52,7 @@ When opening up `sectioned.php` in a web browser, it should look something like 
 
 Toasts can also be stacked. 
 
-For example, we can do this in `sectioned.js` like so:
+For example, we can do this in `sectioned.js`:
 
 ```
 toast("success", "Hello world!", 6);
