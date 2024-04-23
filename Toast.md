@@ -45,24 +45,27 @@ Then we can use the toast() method like this in `sectioned.js`:
 
 `toast("success", "Hello world!", 6);`
 
-When opening up `sectioned.php` in a web browser, it should look like this in the top right corner:
+When opening up `sectioned.php` in a web browser, it should look something like this in the top right corner:
+![Skärmavbild 2024-04-23 kl  10 25 30](https://github.com/HGustavs/LenaSYS/assets/129263915/3606ae7a-8046-432f-8562-180d1ba96bb1)
 
-![Skärmavbild 2024-04-22 kl  11 57 50](https://github.com/HGustavs/LenaSYS/assets/129263915/d8e2eab8-eba1-48f4-8430-c281d0d10c59)
+***
 
 Toasts can also be stacked. 
 
 For example, we can do this in `sectioned.js` like so:
 
 ```
-toast("warning", "You might be doing something wrong", 12);
+toast("success", "Hello world!", 6);
 
-toast("error", "Fatal error 503", 8);
+toast("warning", "You are not permitted to do that.", 12);
 
-toast("", "I'm not sure what type this toast message should have...", 10);
+toast("error", "Operation failed! Something went horribly wrong...", 8);
+
+toast("", "I'm not sure what type this toast should be.... Hmmm...", 10);
 ```
 
 After this, `sectioned.js` should look like this until the toasts fade away:
+![Skärmavbild 2024-04-23 kl  10 25 06](https://github.com/HGustavs/LenaSYS/assets/129263915/6648ea8b-6fb7-46f2-b7b3-a4da98f0c284)
 
-![Skärmavbild 2024-04-22 kl  14 10 53](https://github.com/HGustavs/LenaSYS/assets/129263915/11873eb5-b73f-4527-9df4-b4d44dde7d3b)
 
 TLDR bro just copy paste (for the most part). Thanks for reading :D !!!
