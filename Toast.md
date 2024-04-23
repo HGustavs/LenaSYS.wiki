@@ -66,6 +66,3 @@ toast("", "I'm not sure what type this toast should be.... Hmmm...", 10);
 
 After this, `sectioned.js` should look like this until the toasts fade away:
 ![Skärmavbild 2024-04-23 kl  10 25 06](https://github.com/HGustavs/LenaSYS/assets/129263915/6648ea8b-6fb7-46f2-b7b3-a4da98f0c284)
-
-
-TLDR bro just copy paste (for the most part). Thanks for reading :D !!!
