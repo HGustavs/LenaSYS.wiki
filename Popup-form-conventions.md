@@ -122,3 +122,4 @@ element.style.borderColor = "#383";
 | New course version | sectioned.php | newCourseVersion | visual adjustments needed |
 | Edit course version | sectioned.php | editCourseVersion | visually and functionally incorrect, it is possible to save without everything being correct |
 | Edit dugga | duggaed.php | editDugga | visual adjustments needed |
+| Add User | accessed.php | createUser | visual adjustments needed |
