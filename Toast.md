@@ -24,7 +24,7 @@ These are the parameters used by the toast() method:
  * Type should be a string containing either **"error", "warning" or "success"**.
  * All other values will create a default toast without a type.
 
-**Text** is the text the toast method should contain **(string)**.
+**Text** is the text that the toast method should contain **(string)**.
 
 **Duration** is the duration the toast message should appear for, expressed in seconds **(integer)**.
  * If the duration is left without a value then it will become a default value of three seconds.
