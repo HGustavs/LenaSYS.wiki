@@ -83,11 +83,13 @@ Each element should have a corresponding action when given bad data which change
 Currently the built in methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary changed manually.
 ```javascript
 //Example code cutouts
-$(messageElement.id).fadeIn();
-... //The input field itself
-element.classList.add("bg-color-change-invalid"); //CSS overriding class
-... // and or
-element.style.borderColor = "#383";
+$(errorMsg).fadeIn();
+name.classList.add("color-change-invalid");
+name.classList.remove("color-change-valid");
+... // and if valid 
+$(errorMsg).fadeOut();
+name.classList.remove("color-change-invalid");
+name.classList.add("color-change-valid");
 ```
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
