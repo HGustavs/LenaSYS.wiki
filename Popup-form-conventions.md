@@ -75,8 +75,10 @@ saveButton.disabled = numberOfValidInputs === inputs.length
 ```
 Validation for text will be using RegEx or Regular Expressions. Each text input will have to be tested against regex using the `match` method which can be used as a boolean. Regex can become very complex depending on what rules you need for your texts. Would recommend this comprehensive [howto](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Regexe.html).
 ```javascript
-//Example code cutouts, 
+//Example code cutouts
 // element = input
+
+//RegEx dictionary
 const regex = {
    coursename: /^[A-ZÅÄÖa-zåäö]+( ?(- ?)?[A-ZÅÄÖa-zåäö]+)*$/,
    coursecode: /^[a-zA-Z]{2}\d{3}[a-zA-Z]{1}$/,
