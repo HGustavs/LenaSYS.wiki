@@ -2,12 +2,12 @@
 ## Conventional looking popup form
 <img align="left" width="40%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/e94ee086-8b69-44e2-8bb3-036a545a10d3" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
 
-* Should be made of a header, body and footer. 
+* It Should be made of a header, body and footer. 
 <br> - Header only contains title and the exit button.
 <br> - The body contains all the fillable form elements, titles and content.
 <br> - The footer contains the main submit/save/continue/cancel buttons.
 
-* The body elements use the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively, the tags `table`, `tbody`, `tr` and `td` can be used with similar results.
+* The body elements use the class `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively, the tags `table`, `tbody`, `tr` and `td` can be used with similar results.
 <br> - Each field should contain a short title either outside or inside the input element.
 <br> - Each element that can be wrong should include an error dialog.
 
@@ -34,20 +34,20 @@
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2" title="'editSection' in sectioned.php">
 
 ### Errors
-* First line errors are the ones detected on clientside.
+* First line errors are the ones detected client side.
 * Basic error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
 
 * Each error should be obvious and explained with a dialog element pointing at the specific input field it is referring to.
-<br> - The dialog box should fade in and the field should turn red.
+<br> - The dialog box should fade in, and the field should turn red.
 
-* The error dialog should not block view other input fields irrelevant of the field with the error.
+* The error dialog should not block view of other input fields irrelevant of the field with the error.
 <br> - The main box currently does not show the error dialog outside itself which means that the error dialog has to neatly fit inside.
 <br> - If the input fields cover more than half the width, then the dialog should be fit below, pushing other fields further down.
 <br> - It should be possible to have multiple error messages for a single input field.
 
 ### Code examples
-An input field that needs error checking requires method calls to validate form for each keystroke:
+An input field that needs error checking requires method calls to validate the form for each keystroke:
 ```html
 <input onkeyup="quickValidateForm('editSection', 'saveBtn')">...</input>
 <input onchange="validateSectName('sectionname')">...</input>
@@ -79,8 +79,8 @@ element.value.match(regex[element.name]); //returns a boolean
 ... // or
 element.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/);
 ```
-Each element should have a corresponding action when given bad data which changes style by convention and brings up correct dialog message.
-Currently the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary, changed manually.
+Each element should have a corresponding action when given bad data which changes style by convention and brings up the correct dialog message.
+Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary, be changed manually.
 ```javascript
 //Example code cutouts
 $(errorMsg).fadeIn();
