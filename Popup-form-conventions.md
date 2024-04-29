@@ -26,12 +26,13 @@
 
 # Error handling conventions
 ## First line error messages
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/eb514b39-ae41-448d-bebe-f2e56d28bfe2" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/84320ae3-be1e-4bc5-a86d-e5ed50b9c118" alt="Standard looking error response light 2" title="'editCourseVersion' in sectioned.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/78224ce0-b852-458c-9c74-0ed728916f84" alt="Standard looking error response light 3" title="'editSection' in sectioned.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/27029efd-880f-4c37-8fee-5b8638121189" alt="Standard looking error response light 4" title="'editDugga' in duggaed.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/2bcf8aaa-d22b-4d02-aace-458621b9e15e" alt="Standard looking error response dark" title="'editSection' in sectioned.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/ef3b3d13-69d9-4c40-8d82-4e570db436ce" alt="Standard looking error response dark 2" title="'editSection' in sectioned.php">
+![image](https://github.com/HGustavs/LenaSYS/assets/128893264/7e2922d8-52b2-4317-9d85-0991aaa18491)
+
+
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/128893264/2669c0dd-985b-4d1d-903c-21c1f3e64235" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/128893264/c1e03fb7-aef6-4f63-be4b-efe7e53268a3" alt="Standard looking error response light 2" title="'editCourseVersion' in sectioned.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/128893264/7e2922d8-52b2-4317-9d85-0991aaa18491" alt="Standard looking error response light 3" title="'editSection' in sectioned.php">
+
 
 ### Errors
 * The First Line errors are the ones detected client-side.
