@@ -49,14 +49,14 @@
 
 <br><br><br> 
 ### Code examples
-An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally enable on a false positive. Usually some input fields are connected and can conflict with each other.
+An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally *enable* on a false positive. Usually, some input fields are connected and can conflict with each other.
 
 ```html
 <input onkeyup="quickValidateForm('editSection', 'saveBtn')">...</input>
 ...
 <input onchange="validateSectName('sectionname')">...</input> //case of a single input field in the form
 ```
-`quickValidateForm` covers validation on the available information the client holds and is redundant with `validateForm`. Within `quickValidateForm`, each element has to return true for the button to retain its enabled state.
+`quickValidateForm` covers validation of the available information the client holds and is redundant with `validateForm`. Within `quickValidateForm`, each element has to return *true* for the button to retain its enabled state.
 ```javascript
 //Example code cutouts. 
 //In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
@@ -73,7 +73,7 @@ inputs.forEach(input => {
 //'disabled' is a tag that changes functionality and CSS properties
 saveButton.disabled = numberOfValidInputs === inputs.length
 ```
-Validation for text will be using RegEx or Regular Expressions. Each text input will have to tested against regex using the `match` method which can be used as a boolean. Regex can become very complex depending on what rules you need for your texts. Would recommend this comprehensive [howto](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Regexe.html).
+Validation for text will be using RegEx or Regular Expressions. Each text input will have to be tested against regex using the `match` method which can be used as a boolean. Regex can become very complex depending on what rules you need for your texts. Would recommend this comprehensive [howto](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Regexe.html).
 ```javascript
 //Example code cutouts, 
 // element = input
@@ -88,7 +88,7 @@ element.value.match(regex[element.name]);
 element.value.match(/^.{0,50}$/);
 ```
 Each element should have a corresponding action when given bad data which changes style by convention and brings up the correct dialog message.
-Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary, be changed manually.
+Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or, if necessary, be changed manually.
 ```javascript
 //Example code cutouts
 $(errorMsg).fadeIn();
