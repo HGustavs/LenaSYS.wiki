@@ -7,11 +7,11 @@
 <br> - The body contains all the fillable form elements, titles and content.
 <br> - The footer contains the main submit/save/continue/cancel buttons.
 
-* The body elements uses the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively the tags `table`, `tbody`, `tr` and `td` can be used with similar results.
+* The body elements use the classes `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively, the tags `table`, `tbody`, `tr` and `td` can be used with similar results.
 <br> - Each field should contain a short title either outside or inside the input element.
 <br> - Each element that can be wrong should include an error dialog.
 
-* Have a fixed minimal width of 200px and should not exceed 80% of vertical screenspace.
+* Have a fixed minimal width of 200px and should not exceed 80% of vertical screen space.
 
 * Pressing outside the box, ESC button, on the full red X square or on a custom cancel button closes the popup form.
 
@@ -38,11 +38,11 @@
 * Basic error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
 
-* Each error should be obvious and explained with a dialog element pointing at the specific input field it is referring.
+* Each error should be obvious and explained with a dialog element pointing at the specific input field it is referring to.
 <br> - The dialog box should fade in and the field should turn red.
 
 * The error dialog should not block view other input fields irrelevant of the field with the error.
-<br> - The main box currently does not show the error dialog outside itself which means that the error dialog have to neatly fit inside.
+<br> - The main box currently does not show the error dialog outside itself which means that the error dialog has to neatly fit inside.
 <br> - If the input fields cover more than half the width, then the dialog should be fit below, pushing other fields further down.
 <br> - It should be possible to have multiple error messages for a single input field.
 
@@ -52,7 +52,7 @@ An input field that needs error checking requires method calls to validate form 
 <input onkeyup="quickValidateForm('editSection', 'saveBtn')">...</input>
 <input onchange="validateSectName('sectionname')">...</input>
 ```
-Inside an function like `quickValidateForm`, each element have to return true for the button to retain its enabled state.
+Inside a function like `quickValidateForm`, each element have to return true for the button to retain its enabled state.
 ```javascript
 //Example code cutouts. In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
 const formContainer = document.getElementById(formid);
@@ -80,7 +80,7 @@ element.value.match(regex[element.name]); //returns a boolean
 element.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/);
 ```
 Each element should have a corresponding action when given bad data which changes style by convention and brings up correct dialog message.
-Currently the built in methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary changed manually.
+Currently the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary, changed manually.
 ```javascript
 //Example code cutouts
 $(errorMsg).fadeIn();
