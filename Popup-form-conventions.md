@@ -15,6 +15,8 @@
 
 * Pressing outside the box, the ESC button, on the full red X square, or a custom cancel button closes the popup form.
 
+* Note that Id's are used for the JavaScript validation and classes are used for the CSS properties with some exceptions like `validate`.
+
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
 | Container background | `loginBoxContainer` | ${\color{#00000099}███}$ `#00000099` | transparent layer over the site |
@@ -45,38 +47,45 @@
 <br> - If the input fields cover more than half the width, then the dialog should fit below, pushing other fields further down.
 <br> - It should be possible to have multiple error messages for a single input field.
 
+<br><br><br> 
 ### Code examples
-An input field that needs error checking requires method calls to validate the form for each keystroke:
+An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally enable on a false positive. Usually some input fields are connected and can conflict with each other.
+
 ```html
 <input onkeyup="quickValidateForm('editSection', 'saveBtn')">...</input>
-<input onchange="validateSectName('sectionname')">...</input>
+...
+<input onchange="validateSectName('sectionname')">...</input> //case of a single input field in the form
 ```
-Inside a function like `quickValidateForm`, each element has to return true for the button to retain its enabled state.
+`quickValidateForm` covers validation on the available information the client holds and is redundant with `validateForm`. Within `quickValidateForm`, each element has to return true for the button to retain its enabled state.
 ```javascript
-//Example code cutouts. In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
-const formContainer = document.getElementById(formid);
-const inputs = formContainer.querySelectorAll("input.validate")
+//Example code cutouts. 
+//In this case 'editSection' becomes formid and the 'saveBtn' becomes saveButton
+//Each forms have a crucial Id to identify which fields should be present.
+const formContainer = document.getElementById(formid); 
+//All input types within the form with the class 'validate' can be queried into an array.
+const inputs = formContainer.querySelectorAll("input.validate");
 const saveButton = document.getElementById(submitButton);
 inputs.forEach(input => {
 		if(elementIsValid(input)) {
 			numberOfValidInputs++;
 		}
 	});
-//The disabled is a tag also changes CSS properties
+//'disabled' is a tag that changes functionality and CSS properties
 saveButton.disabled = numberOfValidInputs === inputs.length
 ```
-Each element will be tested against either default or custom regex depending on what's required: 
+Validation for text will be using RegEx or Regular Expressions. Each text input will have to tested against regex using the `match` method which can be used as a boolean. Regex can become very complex depending on what rules you need for your texts. Would recommend this comprehensive [howto](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Regexe.html).
 ```javascript
-//Example code cutouts, element = input
+//Example code cutouts, 
+// element = input
 const regex = {
-	coursename: /^[A-ZÅÄÖa-zåäö]+( ?(- ?)?[A-ZÅÄÖa-zåäö]+)*$/,
-	coursecode: /^[a-zA-Z]{2}\d{3}[a-zA-Z]{1}$/,
-	courseGitURL: /^(https?:\/\/)?(github)(\.com\/)([\w-]*\/)([\w-]+)$/
+   coursename: /^[A-ZÅÄÖa-zåäö]+( ?(- ?)?[A-ZÅÄÖa-zåäö]+)*$/,
+   coursecode: /^[a-zA-Z]{2}\d{3}[a-zA-Z]{1}$/,
+   courseGitURL: /^(https?:\/\/)?(github)(\.com\/)([\w-]*\/)([\w-]+)$/
 };
 ...
-element.value.match(regex[element.name]); //returns a boolean
-... // or
-element.value.match(/^[A-Za-zÅÄÖåäö\s\d():_-]+$/);
+element.value.match(regex[element.name]);
+... // or something simple: 0-50 char limit.
+element.value.match(/^.{0,50}$/);
 ```
 Each element should have a corresponding action when given bad data which changes style by convention and brings up the correct dialog message.
 Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or if necessary, be changed manually.
