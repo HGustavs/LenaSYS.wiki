@@ -103,7 +103,7 @@ name.classList.add("color-change-valid");
 <img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="'loginBox' in courseed.php">
 
 ### Error view
-* Currently the server side errors are viewed under the footer.
+* Currently, the server side errors are viewed under the footer.
 * Most server errors are not caught before leaving or reloading the page, which means that there is usually no errors viewed under the footer.
 
 | General name| classes | Hex Color light dark | other main visual elements |
