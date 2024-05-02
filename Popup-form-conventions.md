@@ -131,12 +131,12 @@ name.classList.add("color-change-valid");
 | Name| file| id | status |
 |---|---|---|---|
 | login | courseed.php | loginBox | uses table and needs no changes |
-| logout | navheader.php | logoutBox | needs no changes |
+| logout | navheader.php | logoutBox | 👍 |
 | Edit server settings | courseed.php | editSettings | visual adjustments needed |
 | Edit course | courseed.php | editCourse | slight visual adjustments needed |
 | New course | courseed.php | newCourse | visual adjustments needed |
-| Edit section | sectioned.php | editSection | visual adjustments needed |
-| New course version | sectioned.php | newCourseVersion | visual adjustments needed |
-| Edit course version | sectioned.php | editCourseVersion | visually and functionally incorrect, it is possible to save without everything being correct |
+| Edit section | sectioned.php | editSection | 👍 |
+| New course version | sectioned.php | newCourseVersion | 👍 |
+| Edit course version | sectioned.php | editCourseVersion | 👍 |
 | Edit dugga | duggaed.php | editDugga | visual adjustments needed |
 | Add User | accessed.php | createUser | visual adjustments needed |
