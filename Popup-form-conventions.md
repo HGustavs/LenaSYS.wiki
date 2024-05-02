@@ -48,6 +48,17 @@
 <br> - It should be possible to have multiple error messages for a single input field.
 
 <br><br><br> 
+
+| General name| classes | Hex Color light dark | other main visual elements |
+|---|---|:---|---|
+| Input field neutral | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` ||
+| Input field error | `textinput` (usually custom class per type) | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
+| Input field success | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 2px ${\color{#338833}█}$`#338833`|
+| error dialog | `formDialog` `tooltipDugga` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | contains an `::after` element that should be placed pointing at input field |
+| arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow |
+### Reusable CSS classes and attributes
+> `.formDialog`,`.formDialogText`,`.formDialog .formDialogText::after`,`.formDialogWide`,`.formDialogSplitUp`,`.formDialogSplitDown`
+
 ### Code examples
 An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally *enable* on a false positive. Usually, some input fields are connected and can conflict with each other.
 
@@ -101,13 +112,7 @@ $(errorMsg).fadeOut();
 name.classList.remove("color-change-invalid");
 name.classList.add("color-change-valid");
 ```
-| General name| classes | Hex Color light dark | other main visual elements |
-|---|---|:---|---|
-| Input field neutral | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` ||
-| Input field error | `textinput` (usually custom class per type) | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
-| Input field success | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 2px ${\color{#338833}█}$`#338833`|
-| error dialog | `formDialog` `tooltipDugga` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | contains an `::after` element that should be placed pointing at input field |
-| arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow |
+
 
 ## Second line errors are the ones detected and returned by the server.
 <img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="'loginBox' in courseed.php">
