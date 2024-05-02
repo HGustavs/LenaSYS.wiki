@@ -57,7 +57,7 @@
 | error dialog | `formDialog` `tooltipDugga` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | contains an `::after` element that should be placed pointing at input field |
 | arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow |
 ### Reusable CSS classes and attributes
-> `.formDialog`,`.formDialogText`,`.formDialog .formDialogText::after`,`.formDialogWide`,`.formDialogSplitUp`,`.formDialogSplitDown`
+> `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
 
 ### Code examples
 An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally *enable* on a false positive. Usually, some input fields are connected and can conflict with each other.
