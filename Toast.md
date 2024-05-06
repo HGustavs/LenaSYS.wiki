@@ -27,7 +27,7 @@ These are the parameters used by the toast() method:
 **Text** is the text that the toast method should contain **(string)**.
 
 **Duration** is the duration the toast message should appear for, expressed in seconds **(integer)**.
- * If the duration is left without a value then it will become a default value of three seconds.
+ * If the duration is left without a value or set to zero, then the toast will not have a timer.
 
 ## An example usage
 For example, you can include the toast system in sectioned.php like this:
