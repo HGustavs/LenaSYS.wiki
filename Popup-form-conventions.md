@@ -133,8 +133,10 @@ name.classList.add("color-change-valid");
 | Edit server settings | courseed.php | editSettings | visual adjustments needed |
 | Edit course | courseed.php | editCourse | slight visual adjustments needed |
 | New course | courseed.php | newCourse | visual adjustments needed |
-| Edit section | sectioned.php | editSection | 👍 |
-| New course version | sectioned.php | newCourseVersion | 👍 |
-| Edit course version | sectioned.php | editCourseVersion | 👍 |
+| Edit section | sectioned.php | editSection | visual adjustments needed |
+| New course version | sectioned.php | newCourseVersion | visual adjustments needed |
+| Edit course version | sectioned.php | editCourseVersion | visual adjustments needed |
+| Github Moment | sectioned.php | gitHubBox| 👍 |
+| Choose Template | sectioned.php | gitHubTemplate| visual adjustments needed |
 | Edit dugga | duggaed.php | editDugga | visual adjustments needed |
 | Add User | accessed.php | createUser | visual adjustments needed |
