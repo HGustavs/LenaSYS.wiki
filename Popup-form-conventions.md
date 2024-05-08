@@ -57,6 +57,8 @@
 ### Reusable CSS classes and attributes
 > `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
 
+> [!IMPORTANT]
+> Note when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. Too specific cases are better left in the `style=""` of the HTML or in the case of a whole form, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements.
 ### Code examples
 An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally *enable* on a false positive. Usually, some input fields are connected and can conflict with each other.
 
@@ -130,13 +132,13 @@ name.classList.add("color-change-valid");
 |---|---|---|---|
 | login | courseed.php | loginBox | uses table and needs no changes |
 | logout | navheader.php | logoutBox | 👍 |
-| Edit server settings | courseed.php | editSettings | visual adjustments needed |
-| Edit course | courseed.php | editCourse | slight visual adjustments needed |
-| New course | courseed.php | newCourse | visual adjustments needed |
+| Edit server settings | courseed.php | editSettings | 👍 |
+| Edit course | courseed.php | editCourse | slight visual adjustments needed. Dialogs fades in/out for each change. Submit button does not fade out on error |
+| New course | courseed.php | newCourse | visual adjustments needed. Dialogs fades in/out for each change |
 | Edit section | sectioned.php | editSection | visual adjustments needed |
 | New course version | sectioned.php | newCourseVersion | visual adjustments needed |
-| Edit course version | sectioned.php | editCourseVersion | visual adjustments needed |
+| Edit course version | sectioned.php | editCourseVersion | 👍 |
 | Github Moment | sectioned.php | gitHubBox| 👍 |
-| Choose Template | sectioned.php | gitHubTemplate| visual adjustments needed |
-| Edit dugga | duggaed.php | editDugga | visual adjustments needed |
-| Add User | accessed.php | createUser | visual adjustments needed |
+| Choose Template | sectioned.php | gitHubTemplate| visual adjustments needed. No fade in function. |
+| Edit dugga | duggaed.php | editDugga | visual adjustments needed. Dark mode is not fully implemented |
+| Add User | accessed.php | createUser | slight visual adjustments needed |
