@@ -61,8 +61,12 @@ toast("warning", "You are not permitted to do that.", 12);
 
 toast("error", "Operation failed! Something went horribly wrong...", 8);
 
+toast("confirm", "Are you sure you want to do that?", 0, "arguments", "arguments2");
+
+toast("undo", "Do you have regrets?", 0);
+
 toast("", "I'm not sure what type this toast should be.... Hmmm...", 10);
 ```
 
 After this, `sectioned.js` should look like this until the toasts fade away:
-![Skärmavbild 2024-04-23 kl  10 25 06](https://github.com/HGustavs/LenaSYS/assets/129263915/6648ea8b-6fb7-46f2-b7b3-a4da98f0c284)
+![image](https://github.com/HGustavs/LenaSYS/assets/129257945/f31e8fdf-a599-46e0-b60e-9611c2de230e)
