@@ -36,7 +36,7 @@ These are the parameters used by the toast() method:
 ## An example usage
 For example, you can include the toast system in sectioned.php like this:
 
-```
+```php
 <?php
     session_start();
     . . .
