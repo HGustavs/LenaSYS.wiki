@@ -16,7 +16,7 @@ you should make sure that the provided path is correct for your usage.
 
 Now the toast system is ready to be used. 
 
-2. In your target javascript file, which must be linked to your target php file, you can call the toast(type, text, duration, arguments, arguments2) method. You should call this method instead of creating alerts. 
+2. In your target javascript file, which must be linked to your target php file, you can call the toast (type, text, duration, arguments, arguments2) method. You should call this method instead of creating alerts. 
 
 These are the parameters used by the toast() method:
 
