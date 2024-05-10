@@ -16,18 +16,22 @@ you should make sure that the provided path is correct for your usage.
 
 Now the toast system is ready to be used. 
 
-2. In your target javascript file, which must be linked to your target php file, you can call the toast(type, text, duration) method. You should call this method instead of creating alerts. 
+2. In your target javascript file, which must be linked to your target php file, you can call the toast(type, text, duration, arguments, arguments2) method. You should call this method instead of creating alerts. 
 
 These are the parameters used by the toast() method:
 
 **Type** is the type of toast message **(string)**.
- * Type should be a string containing either **"error", "warning" or "success"**.
+ * Type should be a string containing either **"error", "warning", "success", "undo" or "confirm"**.
  * All other values will create a default toast without a type.
 
 **Text** is the text that the toast method should contain **(string)**.
 
 **Duration** is the duration the toast message should appear for, expressed in seconds **(integer)**.
  * If the duration is left as null or zero, then the toast will not have a timer.
+
+**Arguments** and **Arguments2** are used to pass through arguments, such as calling functions or similar, to be used in functional parts of toasts like buttons. Mainly used for the "confirm" and "undo" toast buttons.
+* When passing functions through, they should be passed through as string. Check example code below.
+* Arguments can be left as NULL if not needed or when using other toast types.
 
 ## An example usage
 For example, you can include the toast system in sectioned.php like this:
@@ -46,6 +50,7 @@ Then we can use the toast() method like this in `sectioned.js`:
 `toast("success", "Hello world!", 6);`
 
 When opening up `sectioned.php` in a web browser, it should look something like this in the top right corner:
+
 ![Skärmavbild 2024-04-23 kl  10 25 30](https://github.com/HGustavs/LenaSYS/assets/129263915/3606ae7a-8046-432f-8562-180d1ba96bb1)
 
 ***
@@ -61,12 +66,13 @@ toast("warning", "You are not permitted to do that.", 12);
 
 toast("error", "Operation failed! Something went horribly wrong...", 8);
 
-toast("confirm", "Are you sure you want to do that?", 0, "arguments", "arguments2");
+toast("confirm", "Are you sure you want to do that?", 0, "arguments()", "arguments2()");
 
-toast("undo", "Do you have regrets?", 0);
+toast("undo", "Do you have regrets?", 0, "arguments()");
 
 toast("", "I'm not sure what type this toast should be.... Hmmm...", 10);
 ```
 
 After this, `sectioned.js` should look like this until the toasts fade away:
+
 ![image](https://github.com/HGustavs/LenaSYS/assets/129257945/f31e8fdf-a599-46e0-b60e-9611c2de230e)
