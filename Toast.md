@@ -59,7 +59,7 @@ Toasts can also be stacked.
 
 For example, we can do this in `sectioned.js`:
 
-```
+```javascript
 toast("success", "Hello world!", 6);
 
 toast("warning", "You are not permitted to do that.", 12);
