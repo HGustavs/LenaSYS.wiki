@@ -1,6 +1,6 @@
 # GUI and interaction conventions for popup forms
 ## Conventional looking popup form
-<img align="left" width="40%" src="https://github.com/HGustavs/LenaSYS/assets/128893264/274f56f3-e2bd-4624-8f95-2cc0be904252" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
+<img align="left" width="40%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/89f513d9-4282-42b6-9242-99ce493f4d8c" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
 
 * It Should be made of a header, body, and footer. 
 <br> - The header only contains a title and the exit button.
