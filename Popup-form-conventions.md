@@ -28,8 +28,8 @@
 
 # Error handling conventions
 ## First line error messages
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/f19f75b5-2542-4ddd-8ad4-c6a4f300f12f" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/b789fb7a-e6fb-44ec-b81d-79d71e63ccd8" alt="Standard looking error response light 2" title="'editSection' in sectioned.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/cd4d4c4e-420f-45b6-a15f-35fe3bf0845c" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/9bd06911-0e97-4a7a-a5c6-0f99cbfa5000" alt="Standard looking error response light 2" title="'editSection' in sectioned.php">
 
 ### Errors
 * The First Line errors are the ones detected client-side.
