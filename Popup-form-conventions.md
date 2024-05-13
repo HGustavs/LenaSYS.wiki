@@ -130,8 +130,8 @@ name.classList.add("color-change-valid");
 ## Currently known popup forms on LenaSYS
 | Name| file| id | status |
 |---|---|---|---|
-| login | courseed.php | loginBox | uses table and slight visual adjustments needed |
-| logout | navheader.php | logoutBox | slight visual adjustments needed |
+| login | courseed.php | loginBox | uses table and slight visual adjustments needed, too wide |
+| logout | navheader.php | logoutBox | slight visual adjustments needed, too wide |
 | Edit server settings | courseed.php | editSettings | 👍 |
 | Edit course | courseed.php | editCourse | slight visual adjustments needed. Dialogs fades in/out for each change. Submit button does not fade out on error |
 | New course | courseed.php | newCourse | visual adjustments needed. Dialogs fades in/out for each change |
@@ -142,3 +142,4 @@ name.classList.add("color-change-valid");
 | Choose Template | sectioned.php | gitHubTemplate| visual adjustments needed. No fade in function. |
 | Edit dugga | duggaed.php | editDugga | visual adjustments needed. Dark mode is not fully implemented |
 | Add User | accessed.php | createUser | slight visual adjustments needed |
+| Choose Template | codeviewer.php | chooseTemplateContainer | slight visual adjustments needed. Unnecessary horizontal scroll |
