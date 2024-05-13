@@ -28,7 +28,7 @@
 
 # Error handling conventions
 ## First line error messages
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/128893264/2669c0dd-985b-4d1d-903c-21c1f3e64235" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/f19f75b5-2542-4ddd-8ad4-c6a4f300f12f" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/b789fb7a-e6fb-44ec-b81d-79d71e63ccd8" alt="Standard looking error response light 2" title="'editSection' in sectioned.php">
 
 ### Errors
