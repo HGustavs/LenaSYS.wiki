@@ -104,13 +104,24 @@ Each element should have a corresponding action when given bad data which change
 Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or, if necessary, be changed manually.
 ```javascript
 //Example code cutouts
+
+//Remove neutral tag when element is assessed.
+element.classList.remove("color-change-neutral");
+//Clear the animation que.
+$(messageElement).stop(true, true);
+
+//Case: Invalid
 $(errorMsg).fadeIn();
 name.classList.add("color-change-invalid");
 name.classList.remove("color-change-valid");
-... // and if valid 
+//Case: Valid
 $(errorMsg).fadeOut();
 name.classList.remove("color-change-invalid");
 name.classList.add("color-change-valid");
+//Case: empty and optional
+name.classList.add("color-change-neutral");
+name.classList.remove("color-change-invalid");
+name.classList.remove("color-change-valid");
 ```
 
 
