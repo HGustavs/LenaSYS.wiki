@@ -29,7 +29,7 @@ These are the parameters used by the toast() method:
 **Duration** is the duration the toast message should appear for, expressed in seconds **(integer)**.
  * If the duration is left as null or zero, then the toast will not have a timer.
 
-**Arguments** and **Arguments2** are used to pass through arguments, such as calling functions or similar, to be used in functional parts of toasts like buttons. Mainly used for the "confirm" and "undo" toast buttons.
+**Arguments** and **Arguments2** **(both string)** are used to pass through arguments, such as calling functions or similar, to be used in functional parts of toasts like buttons. These arguments are only used for the "confirm" and "undo" toast buttons.
 * When passing functions through, they should be passed through as string. Check example code below.
 * Arguments can be left as NULL if not needed or when using other toast types.
 
