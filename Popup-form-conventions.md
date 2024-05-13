@@ -87,7 +87,7 @@ saveButton.disabled = numberOfValidInputs === inputs.length
 Validation for text will be using RegEx or Regular Expressions. Each text input will have to be tested against regex using the `match` method which can be used as a boolean. Regex can become very complex depending on what rules you need for your texts. Would recommend this comprehensive [howto](https://www3.ntu.edu.sg/home/ehchua/programming/howto/Regexe.html).
 ```javascript
 //Example code cutouts
-// element = input
+// element = induvidual input fields
 
 //RegEx dictionary
 const regex = {
@@ -112,16 +112,16 @@ $(messageElement).stop(true, true);
 
 //Case: Invalid
 $(errorMsg).fadeIn();
-name.classList.add("color-change-invalid");
-name.classList.remove("color-change-valid");
+element.classList.add("color-change-invalid");
+element.classList.remove("color-change-valid");
 //Case: Valid
 $(errorMsg).fadeOut();
-name.classList.remove("color-change-invalid");
-name.classList.add("color-change-valid");
+element.classList.remove("color-change-invalid");
+element.classList.add("color-change-valid");
 //Case: empty and optional
-name.classList.add("color-change-neutral");
-name.classList.remove("color-change-invalid");
-name.classList.remove("color-change-valid");
+element.classList.add("color-change-neutral");
+element.classList.remove("color-change-invalid");
+element.classList.remove("color-change-valid");
 ```
 
 
