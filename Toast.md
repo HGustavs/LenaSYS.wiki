@@ -75,4 +75,4 @@ toast("", "I'm not sure what type this toast should be.... Hmmm...", 10);
 
 After this, `sectioned.js` should look like this until the toasts fade away:
 
-![image](https://github.com/HGustavs/LenaSYS/assets/129257945/f31e8fdf-a599-46e0-b60e-9611c2de230e)
+![image](https://github.com/HGustavs/LenaSYS/assets/129257945/b6b452f2-95c5-4162-9097-663bb2cb360b)
