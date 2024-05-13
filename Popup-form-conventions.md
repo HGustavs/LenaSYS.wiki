@@ -130,8 +130,8 @@ name.classList.add("color-change-valid");
 ## Currently known popup forms on LenaSYS
 | Name| file| id | status |
 |---|---|---|---|
-| login | courseed.php | loginBox | uses table and needs no changes |
-| logout | navheader.php | logoutBox | 👍 |
+| login | courseed.php | loginBox | uses table and slight visual adjustments needed |
+| logout | navheader.php | logoutBox | slight visual adjustments needed |
 | Edit server settings | courseed.php | editSettings | 👍 |
 | Edit course | courseed.php | editCourse | slight visual adjustments needed. Dialogs fades in/out for each change. Submit button does not fade out on error |
 | New course | courseed.php | newCourse | visual adjustments needed. Dialogs fades in/out for each change |
