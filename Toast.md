@@ -22,7 +22,7 @@ These are the parameters used by the toast() method:
 
 **Type** is the type of toast message **(string)**.
  * Type should be a string containing either **"error", "warning", "success", "undo" or "confirm"**.
- * All other values will create a default toast without a type.
+ * All other values will create a **default** toast without a type.
 
 **Text** is the text that the toast method should contain **(string)**.
 
