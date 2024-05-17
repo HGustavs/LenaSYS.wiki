@@ -183,15 +183,3 @@ function downloadToWebServer($cid, $item)
 
 ## Small description of the purpose of the change
 So far the bfs() works as follows: files are fetched and downloaded locally asynchronously from the given URL that is provided by the user. The tables gitRepos and fileLink are also populated with relevant data but are incomplete as not all files within directories are fetched and downloaded properly.
-
-The path where the content is downloaded. C:\xampp\htdocs\LenaSYS\courses$cid\Github
-
-![](https://github.com/HGustavs/LenaSYS/blob/master/wiki_images/inside_github_folder.png)
-
-DB Browser (SQLite) the gitRepos table
-
-![](https://github.com/HGustavs/LenaSYS/blob/master/wiki_images/gitRepos_table.png)
-
-PhpMyAdmin the fileLink table
-
-![](https://github.com/HGustavs/LenaSYS/blob/master/wiki_images/fileLink_table.png)
