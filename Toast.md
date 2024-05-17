@@ -1,6 +1,6 @@
 # The Toast System
 A toast is an in-built alert which creates a pop-up containing a message. 
-Toasts can be one of four types: **success**, **error**, **warning**, and **default**. We can use toasts to convey a message, such as "Operation failed!" or similar. Toasts will appear in the top right corner of the page.
+Toasts can be one of four types: **success**, **error**, **warning**, **undo**, **confirm** and **default**. We can use toasts to convey a message, such as "Operation failed!" or similar. Toasts will appear in the top right corner of the page.
 
 ## The code location
 The HTML/PHP/Javascript code can be found in the `toast.php` file, located in the `LenaSYS/Shared` directory. 
@@ -29,7 +29,7 @@ These are the parameters used by the toast() method:
 **Duration** is the duration the toast message should appear for, expressed in seconds **(integer)**.
  * If the duration is left as null or zero, then the toast will not have a timer.
 
-**Arguments** and **Arguments2** **(both string)** are used to pass through arguments, such as calling functions or similar, to be used in functional parts of toasts like buttons. These arguments are only used for the "confirm" and "undo" toast buttons.
+**Arguments1** and **Arguments2** **(both string)** are used to pass through arguments, such as calling functions or similar, to be used in functional parts of toasts like buttons. These arguments are only used for the "confirm" and "undo" toast buttons.
 * When passing functions through, they should be passed through as string. Check example code below.
 * Arguments can be left as NULL if not needed or when using other toast types.
 
@@ -66,9 +66,9 @@ toast("warning", "You are not permitted to do that.", 12);
 
 toast("error", "Operation failed! Something went horribly wrong...", 8);
 
-toast("confirm", "Are you sure you want to do that?", 0, "arguments()", "arguments2()");
+toast("confirm", "Are you sure you want to do that?", 0, "arguments1()", "arguments2()");
 
-toast("undo", "Do you have regrets?", 0, "arguments()");
+toast("undo", "Do you have regrets?", 0, "arguments1()");
 
 toast("", "I'm not sure what type this toast should be.... Hmmm...", 10);
 ```
