@@ -67,13 +67,7 @@ newUpdateTime takes the current time and the course ID. It then translates the c
 
 In gitcommitService.php the function refreshGithubRepo (same name as the one in sectioned.js) is called. This function starts by calling the function [clearGitFiles](#cleargitfiles), to clear the gitFiles table in the SQLite database. Then it selects the last commit and the URL from table gitRepos in the SQLite database, using the course id. The commit and the URL are then saved as variables. If both of these are valid, the function [getCommit](#getcommit) is called, saving the latest commit made for that URL. Then the last commit (selected from the database) and the latest commit (taken from the github URL) are compared. If they are the same, the course does not need to be updated, and an alert is shown to the user.
 
-If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in gitfetchService.php is called, with the option parameter "DOWNLOAD" to get the metadata and download all of the files for the course.
-
-#### getCommit()
-
-The getCommit function uses php DomDocument to get the file contents from the URL. It then looks through the entire file, searching for all elements that are of the type <a>. For each of these elements, it gets the class attribute and then compares it with a specified class name. **Note: If the HTML structure changes on github.com, this needs to be updated as well, or the code will break.** If there’s a match, it gets the href attribute and saves it as a variable. This is a link that contains the number of the latest commit made in the repo.
-
-If the value is valid, a part of the link is replaced (using a regex) with nothing. This is because we only want to save the numbers and letters that represent the latest commit, not the rest of the link. This value is then returned.  
+If they are not the same, the latest commit is saved to gitRepos into the SQLite database, overwriting the previous last commit. Then the function bfs in gitfetchService.php is called, with the option parameter "DOWNLOAD" to get the metadata and download all of the files for the course.  
 
 ### Update Github URL in Course
 
@@ -102,14 +96,16 @@ clearGitFiles is run in the function [refreshGithubRepo](#refreshgithubrepo) and
 ### Tables and Columns
 In this picture every small circle is a coulmn and the big ones are tables:
 ![](https://user-images.githubusercontent.com/102599614/236859351-088624a4-bd36-4e12-8b5d-4635d922543e.png)
-
+> *Note: as of 2024 github token is also stored in gitRepos*
 ***
 
 ## Fetch Github Repo
 > *Note: A lot of the references in issues and commentation mentions FetchGithubRepo.php, this was the first name of this file before refactoring was done.*
 
 #### bfs()
-bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH" or "DOWNLOAD" depending on what the current use is. Because this is ran against an API-URL, more on that within "getGitHubURL()", we are currently facing a barrier in place regarding how many calls we can do to the API before we get temporarily blocked, within this function exists a long commented out block regarding how to implement a user api key to bypass this barrier. This traversal is done via two arrays, one for URL:s that have been traversed and one for URL:s that are destined to be traversed. Within the actual traversal the underlying functions are called to handle their individual parts, be it downloading files to the web server or inserting the information to a relevant database table. 
+bfs() is the primary function that traverses a given GitHub directory using the "Breadth-first search" algorithm. It takes in three different parameters, $url which is the url of the repository in question, $cid which is the course id and $opt which is used to send the parameter "REFRESH", "DOWNLOAD" or "GETCOMMIT" depending on what the current use is. Because this is ran against an API-URL, more on that within "getGitHubURL()". This function quite regularly reaches Github's api-call limit (60 per hour), to avoid this one can input a Github token by editing a course which increases this limit to 1000. The traversal is done via three arrays, one for URL:s that have been traversed and one for URL:s that are destined to be traversed, as well as one array keeping track of filenames as there can not be duplicate filenames in the database (mostly ignores .gitignore files in LenaSYS's case). Within the actual traversal the underlying functions are called to handle their individual parts, be it downloading files to the web server or inserting the information to a relevant database table. This function also logs issues it runs into at LenaSYS/logs/giterrorlog.txt.
+
+ 
 
 #### getIndexFile()
 In the beginning of the method bfs(), a function called getIndexFile() is called in order to search if a githubrepo contains a file called "index.txt" at the root of the repo.  The result is saved in a variable called "filesToIgnore". This is done by using curl to the URL of where the index-file should be placed and by checking that the HTTP response code is 200.  If the response code is 200, then the contents of the index-file is retrieved aswell. This file serves the same purpose as a .gitignore file. This file is meant to contain the names of files in the githubrepo, separated by a new line, which is to be filtered out of the download to LenaSys. This method returns an array containing the entries of the index file if it exists, otherwise it returns false. Further down in the method bfs(), depending on the value of the variable "filesToIgnore", it either only downloads files which are not listed in the index-file, otherwise it will simply download all the files in the githubrepo. In bfs(), each file fetched from the githubrepo is crossmatched with the entries of "filesToIgnore" using the php-method "in_array()".
@@ -123,6 +119,9 @@ Foo.css
 
 #### getGitHubURL()
 getGitHubURL() uses the explode function to extract the username and repository from a normal GitHub URL, which looks like this _"https://github.com/{username}/{repository}"_ and translate it to an API-URL which looks like this _"https://api.github.com/repos/{username}/{repository}/contents/"_. This is done because the two different URLs is different in structure.
+
+#### getGitHubURLCommit()
+This uses the same method as getGitHubURL() but with a different link, this is because the latest commit for a repo can easily be aquired via the link _"https://api.github.com/repos/{username}/{repository}/commits/master"_
 
 #### insertToFileLink()
 insertToFileLink() is ran to feed the fetched data to the "fileLink" SQL table, with an ordinary $pdo we insert the "cid", "name", "path" and "size" data into the table. 
