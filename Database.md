@@ -10,7 +10,8 @@ When adding or editing testdata go to `/install/SQL/testdata.sql` and keep in mi
 ![LenaSYS_schema_simple](https://user-images.githubusercontent.com/43996354/81921863-8c278c80-95db-11ea-9140-e3be59bf48ef.png)
 
 ## Schema of the database with relationships
-![LenaSYS_schema_relations](https://user-images.githubusercontent.com/43996354/81922100-eb859c80-95db-11ea-85e3-2bd4c5685426.png)
+![ER-LenaSYS_DB](https://github.com/HGustavs/LenaSYS/assets/128893264/80e6c42e-858b-44c2-bc11-73d2ca8854a9)
+
 
 ## Tables
 
