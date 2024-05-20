@@ -21,12 +21,14 @@
 
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
-| Container background | `loginBoxContainer` | ${\color{#00000099}███}$ `#00000099` | transparent layer over the site |
-| Main box | `loginBox` `DarkModeBackgrounds` `DarkModeText` | ${\color{#ccc}███}$ `--color-background-2` `#ccc`,<br>${\color{#121212}███}$ `--color-background` `#121212`| Border 2px, ${\color{#999}█}$`#999`; Shadow; padding 4px; |
-| Box Header | `loginBoxheader` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` ||
-| Exit | `cursorPointer` (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` ||
+| Container background | `loginBoxContainer` | ${\color{#00000099}███}$ `#00000099` | slightly transparent dark layer |
+| Main box | `formBox` <br>`DarkModeBackgrounds` <br>`DarkModeText` | ${\color{#ccc}███}$ `--color-background-2` `#ccc`,<br>${\color{#121212}███}$ `--color-background` `#121212`| Border 2px, ${\color{#999}█}$`#999`; Shadow; padding 4px; |
+| Box Header | `formBoxheader` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` ||
+| Body | `formBody` | transparent | 5px padding |
+| Footer | `formFooter` | transparent | 5px padding |
+| Exit | `cursorPointer`<br> (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` ||
 | Main button | `submit-button` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` | has a `:disabled` attribute with 0.3 opacity-. |
-| Input field | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff` <br> border 1px `--color-border-2` ${\color{#ccc}███}$ `#ccc` |
+| Input field | `textinput`<br> (usually custom class per type) | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff` <br> border 1px `--color-border-2` ${\color{#ccc}███}$ `#ccc` |
 
 # Error handling conventions
 ## First line error messages
@@ -50,9 +52,9 @@
 
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
-| Input field neutral | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` ||
-| Input field error | `textinput` (usually custom class per type) | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
-| Input field success | `textinput` (usually custom class per type) | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 2px ${\color{#338833}█}$`#338833`|
+| Input field neutral | `textinput` <br> `color-change-neutral` | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` ||
+| Input field error | `textinput` <br> `color-change-invalid` | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
+| Input field success | `textinput` <br> `color-change-valid` | ${\color{#fff}███}$ `#fff`, <br>${\color{#000}███}$ `#000` | Border 2px ${\color{#338833}█}$`#338833`|
 | error dialog | `formDialog` `tooltipDugga` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Contains an `::after` element that should point right at the input field |
 | wide error dialog | `formDialogWide` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Contains an `::after` that should point up at the row of input fields. |
 | arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow. |
