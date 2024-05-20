@@ -146,8 +146,8 @@ element.classList.remove("color-change-valid");
 | login | courseed.php | loginBox | uses table and slight visual adjustments needed, too wide |
 | logout | navheader.php | logoutBox | slight visual adjustments needed, too wide |
 | Edit server settings | courseed.php | editSettings | 👍 |
-| Edit course | courseed.php | editCourse | slight visual adjustments needed. Dialogs fades in/out for each change. Submit button does not fade out on error |
-| New course | courseed.php | newCourse | visual adjustments needed. Dialogs fades in/out for each change |
+| Edit course | courseed.php | editCourse | Missing save disabling function |
+| New course | courseed.php | newCourse | 👍 |
 | Edit section | sectioned.php | editSection | visual adjustments needed |
 | New course version | sectioned.php | newCourseVersion | visual adjustments needed |
 | Edit course version | sectioned.php | editCourseVersion | 👍 |
