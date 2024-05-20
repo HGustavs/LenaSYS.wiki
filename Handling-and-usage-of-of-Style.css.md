@@ -26,3 +26,9 @@ When multiple selectors are combined, their specificity values are added togethe
 
 Practical Implications
 In practical use, if an element has styles applied from both an ID selector and a class selector, the styles from the ID selector will take precedence due to its higher specificity.
+
+
+
+
+### Using Display_none:
+Instead of using the style tag in the inline HTML code (e.g., style="display: none;") or adding it to the ID, you should add the class display_none to the class attribute. This approach helps move away from using the style tag in HTML code overall but still makes it easy for testing by simply changing the class to display_flex, facilitating easy testing of pop-up elements in the system.
