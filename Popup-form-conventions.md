@@ -28,7 +28,7 @@
 | Footer | `formFooter` | transparent | 5px padding |
 | Exit | `cursorPointer`<br> (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` ||
 | Main button | `submit-button` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` | has a `:disabled` attribute with 0.3 opacity-. |
-| Input field | `textinput`<br> (usually custom class per type) | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff` <br> border 1px `--color-border-2` ${\color{#ccc}███}$ `#ccc` |
+| Input field | `textinput`<br>`color-change-neutral`<br>`color-change-invalid`<br>`color-change-valid` | ${\color{#fff}███}$ `#fff`,<br> ${\color{#000}███}$ `#000` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff` <br> border 1px `--color-border-2` ${\color{#ccc}███}$ `#ccc` |
 
 # Error handling conventions
 ## First line error messages
