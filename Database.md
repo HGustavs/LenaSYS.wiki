@@ -9,7 +9,8 @@ When adding or editing testdata go to `/install/SQL/testdata.sql` and keep in mi
 ## Schema of the database (Only keys)
 ![ER-LenaSYS_DB_onlykeys](https://github.com/HGustavs/LenaSYS/assets/128893264/0c5d49ac-fb1c-4560-9f74-9da2cd969ab0)
 
-Notations:
+Notations:  
+
 ![image](https://github.com/HGustavs/LenaSYS/assets/128893264/3933b190-f6ec-4a5e-9f25-5a2e44692783)
 
 
