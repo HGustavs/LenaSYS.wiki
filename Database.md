@@ -6,8 +6,12 @@ When creating tables or adding columns permanent go to `/Shared/SQL/init_db.sql`
 ## Adding/editing testdata
 When adding or editing testdata go to `/install/SQL/testdata.sql` and keep in mind to keep the structure in the code. When you are done go to `/install/` and run `install.php` for the changes to take effect.
 
-## Schema of the database without relationsships
-![LenaSYS_schema_simple](https://user-images.githubusercontent.com/43996354/81921863-8c278c80-95db-11ea-9140-e3be59bf48ef.png)
+## Schema of the database (Only keys)
+![ER-LenaSYS_DB_onlykeys](https://github.com/HGustavs/LenaSYS/assets/128893264/0c5d49ac-fb1c-4560-9f74-9da2cd969ab0)
+
+Notations:
+![image](https://github.com/HGustavs/LenaSYS/assets/128893264/3933b190-f6ec-4a5e-9f25-5a2e44692783)
+
 
 ## Schema of the database with relationships
 ![ER-LenaSYS_DB](https://github.com/HGustavs/LenaSYS/assets/128893264/80e6c42e-858b-44c2-bc11-73d2ca8854a9)
