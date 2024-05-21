@@ -31,6 +31,7 @@ Within `loadingButton.js` add an item for each container to the actions object w
       containerId: "buttonContainerSaveRepo", // Container ID
       // style: 'float:right; margin-right:5px;', // Optional: Custom styling
       // color: 'Blue' // Optional: Custom color
+      buttonId: "saveRepo" // Optional: Custom ID
     },
     saveCourse: {
       action: () => validateForm,
@@ -55,6 +56,7 @@ As you can see there are 6 arguments action, argument, buttonLabel, containerID,
 - **containerID** the same containerID that you specified in the php file, where the button will appear
 - **style** Optional styling
 - **color** Optional color
+- **buttonId** Optional ID for the button
 
 They will default to the regular purple-like LenaSYS color and float right margin 5 if nothing else is specified. In the picture below you can an example of where custom styling is appropriate, since the delete button instead floats left and is red.
  
