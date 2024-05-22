@@ -26,9 +26,45 @@
 | Box Header | `formBoxheader` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` ||
 | Body | `formBody` | transparent | 5px padding |
 | Footer | `formFooter` | transparent | 5px padding |
+| dialog wrapper | `dialogwrapper` | transparent | aligns error message with input field |
 | Exit | `cursorPointer`<br> (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` ||
 | Main button | `submit-button` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` | has a `:disabled` attribute |
 | Input field | `textinput`<br>`color-change-neutral`<br>`color-change-invalid`<br>`color-change-valid` | ${\color{#fff}███}$ `--color-background` `#fff`,<br> ${\color{#000}███}$ `--color-background` `#121212` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff` <br> border 1px `--color-border-2` ${\color{#ccc}█}$ `#ccc` |
+
+### Examples taken from 'Edit Server Settings' in courseed.php 
+```html 
+<!-- Edit Server Settings START -->
+<div id='editSettings' onmouseover="validateMOTD('motd','dialog51', 'dialog52', 'submitMotd');" class='loginBoxContainer display_none'>
+	<div class='formBox DarkModeBackgrounds DarkModeText' id='editSettings_loginBox'>
+    		<div class='formBoxHeader'>
+    			<h3>Edit Server Settings</h3>
+    			<div class="cursorPointer" onclick='closeWindows();'>x</div>
+    		</div>
+		<div class="formBody"> <!-- Only one body element should exist and should host all the input fields -->
+    			<div class='inputwrapper'>
+				<span>Message of the day:</span>
+				<div class="dialogwrapper">
+					<input class='textinput' onkeyup="validateMOTD('motd','dialog51', 'dialog52', 'submitMotd')" type='text' id='motd' placeholder='Leave blank for no MOTD'/>
+					<div class="formDialog">
+						<span id="dialog51" class="formDialogText">Prohibited symbols</span>
+					</div>
+					<div class="formDialog"> <!-- More than one error dialog can exist, but have to be ordered ontop of each other with regard to priority -->
+						<span id="dialog52" class="formDialogText">Message can only contain a maximum of 50 symbols</span>
+					</div>
+				</div>
+			</div>
+			<div class='inputwrapper'> <!-- Since this elmeent only contains a checkbox, it does not need a error message -->
+				<span class="italic">Read Only:</span>
+				<input type="checkbox" name='readonly' id='readonly' title='Disables uploads/submits. Useful for active backup servers.'/>
+			</div>	
+    		</div>
+    		<div class="formFooter"> 
+    			<input id='submitMotd' class='submit-button' type='button' value='Save' title='Save changes' onclick='updateSettings();'/>
+    		</div>
+    	</div>
+</div>
+<!-- Edit Server Settings END -->
+```
 
 # Error handling conventions
 ## First line error messages
@@ -45,6 +81,7 @@
 
 * The error dialog should not block the view of other input fields irrelevant to the field with the error.
 <br> - The main box currently does not show the error dialog outside itself which means that the error dialog has to neatly fit inside.
+<br> - The `dialogwrapper` class can be used to automatically align the dialog to the desired input.
 <br> - If the input fields cover more than half the width, then the dialog should fit below, pushing other fields further down.
 <br> - It should be possible to have multiple error messages for a single input field.
 
@@ -52,6 +89,7 @@
 
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
+| Dialog wrapper | `dialogwrapper` | transparent | Aligns dialog message to input element |
 | Input field neutral | `textinput` <br> `color-change-neutral` | ${\color{#fff}███}$ `#fff`, <br>${\color{#121212}███}$ `#121212` ||
 | Input field error | `textinput` <br> `color-change-invalid` | ${\color{#ff5577}███}$ `#ff5577`|Border 2px ${\color{#e54}█}$`#e54` |
 | Input field success | `textinput` <br> `color-change-valid` | ${\color{#fff}███}$ `#fff`, <br>${\color{#121212}███}$ `#121212` | Border 2px ${\color{#338833}█}$`#338833`|
@@ -62,7 +100,8 @@
 > `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
 
 > [!IMPORTANT]
-> Note when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. Too specific cases are better left in the `style=""` of the HTML or in the case of a whole form, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements.
+> Note when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. In case of too specific style changes needed, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements. Same solutions can be used for the classes `.formBody` and `.formFooter` to new `.[form_id]formBody` and `.[form_id]formFooter` if wider changes are required.
+
 ### Code examples
 An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally *enable* on a false positive. Usually, some input fields are connected and can conflict with each other.
 
@@ -145,16 +184,18 @@ element.classList.remove("color-change-valid");
 ## Currently known popup forms on LenaSYS
 | Name| file| id | status |
 |---|---|---|---|
-| login | courseed.php | loginBox | uses table and slight visual adjustments needed, too wide |
-| logout | navheader.php | logoutBox | slight visual adjustments needed, too wide |
+| login | courseed.php | loginBox | 👍 |
+| logout | navheader.php | logoutBox | 👍 |
 | Edit server settings | courseed.php | editSettings | 👍 |
-| Edit course | courseed.php | editCourse | Missing save disabling function |
+| Edit course | courseed.php | editCourse | 👍 |
 | New course | courseed.php | newCourse | 👍 |
-| Edit section | sectioned.php | editSection | visual adjustments needed |
-| New course version | sectioned.php | newCourseVersion | visual adjustments needed |
+| Edit section | sectioned.php | editSection | Student Feedback Question missing error handling |
+| New course version | sectioned.php | newCourseVersion | 👍 |
 | Edit course version | sectioned.php | editCourseVersion | 👍 |
 | Github Moment | sectioned.php | gitHubBox| 👍 |
-| Choose Template | sectioned.php | gitHubTemplate| visual adjustments needed. No fade in function. |
-| Edit dugga | duggaed.php | editDugga | visual adjustments needed. Dark mode is not fully implemented |
-| Add User | accessed.php | createUser | slight visual adjustments needed |
-| Choose Template | codeviewer.php | chooseTemplateContainer | slight visual adjustments needed. Unnecessary horizontal scroll |
+| Choose Template | sectioned.php | gitHubTemplate| No fade in function. |
+| Edit dugga | duggaed.php | editDugga | Dark mode is not fully implemented |
+| Create User | accessed.php | createUser | slight visual adjustments needed, Button does not get disabled on error |
+| Add User | accessed.php | addUser | slight visual adjustments needed, Button does not get disabled on error |
+| Remove User | accessed.php | removeUser | No first line validation present |
+| Choose Template | codeviewer.php | chooseTemplateContainer | 👍 |
