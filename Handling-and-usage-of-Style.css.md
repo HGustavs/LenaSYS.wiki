@@ -1,6 +1,6 @@
 ### sections and subheadings
 
-The document is divided in to subheadings: 
+The document is divided into subheadings: 
 ![image](https://github.com/HGustavs/LenaSYS/assets/96497530/e4243278-c5b7-4fef-b025-917ccc21855e)
 
 these include:
@@ -34,7 +34,7 @@ If your code dose not fit in to a subsection, one should be created and added he
 Instead of using the style tag in the inline HTML code (e.g., style="display: none;") or adding it to the ID, you should add the class display_none to the class attribute. This approach helps move away from using the style tag in HTML code overall but still makes it easy for testing by simply changing the class to display_flex, facilitating easy testing of pop-up elements in the system.
 
 ### Assigning ID to visual things in html
-In HTML, the id attribute should always be unique within a single document to ensure proper functionality of JavaScript and CSS, and to avoid conflicts. This is a best practice and a key aspect of writing well-structured HTML code. However, using the same id in different HTML documents is acceptable because each document is rendered independently. For example, if a pop-up appears on multiple pages and looks the same on each, using the same id for this pop-up across all documents maintains consistency. This allows for efficient management of styles and behaviors through a single CSS entry, ensuring that changes to the id in the CSS file are uniformly applied across all instances of the pop-up on different pages. Conversely, an input and a button in two different documents should not share the same id even if they perform similar functions, to avoid CSS conflicts and ensure proper styling and functionality.
+In HTML, the id attribute should always be unique within a single document to ensure proper functionality of JavaScript and CSS, and to avoid conflicts. This is best practice and a key aspect of writing well-structured HTML code. However, using the same id in different HTML documents is acceptable because each document is rendered independently. For example, if a pop-up appears on multiple pages and looks the same on each, using the same id for this pop-up across all documents maintains consistency. This allows for efficient management of styles and behaviors through a single CSS entry, ensuring that changes to the id in the CSS file are uniformly applied across all instances of the pop-up on different pages. Conversely, an input and a button in two different documents should not share the same id even if they perform similar functions to avoid CSS conflicts and ensure proper styling and functionality.
 
 
 ## General Information about Hierarchy in CSS/Style
