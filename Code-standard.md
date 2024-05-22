@@ -5,6 +5,7 @@
 * Innerhtml better than dom .addchild etc
 * Static code better than dynamic.
 * Styled html inputs better than hand made or from libraries e.g. jquery
+* see Handling and usage of Style.css https://github.com/HGustavs/LenaSYS/wiki/Handling-and-usage-of-Style.css
 
 # Code standard for LenaSYS
 
