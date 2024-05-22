@@ -178,7 +178,7 @@ element.classList.remove("color-change-valid");
 ```
 
 ## Third line errors are the ones detected and returned by the server.
-<img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="'loginBox' in courseed.php">
+<img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/701e046f-1761-4ac7-b7bd-624e4a8a6b7b" alt="Server side error response light 1" title="'loginBox' in courseed.php">
 
 ### Error view
 * Currently, the server-side errors are viewed under the footer.
