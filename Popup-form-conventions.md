@@ -9,7 +9,7 @@
 <br> - The body contains all the fillable form elements, titles, and content.
 <br> - The footer contains the main submit/save/continue/cancel buttons.
 
-* The body elements use the class `inputwrapper` or `flexwrapper` to help fit in sections of the form. Alternatively, the tags `table`, `tbody`, `tr`, and `td` can be used with similar results.
+* Each body element uses the class `inputwrapper` to achieve conventional form row sizes and to separate independent- or group connected input fields 
 <br> - Each field should contain a short title either outside or inside the input element.
 <br> - Each element that can be wrong should include an error dialog.
 
@@ -27,7 +27,7 @@
 | Body | `formBody` | transparent | 5px padding |
 | Footer | `formFooter` | transparent | 5px padding |
 | dialog wrapper | `dialogwrapper` | transparent | aligns error message with input field |
-| Exit | `cursorPointer`<br> (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` ||
+| Exit | `cursorPointer`<br> (`loginBoxheader` div) | ${\color{#c75050}███}$ `#c75050` | Uses the X character as icon |
 | Main button | `submit-button` | ${\color{#614875}███}$ `--color-primary` `#614875`,<br> ${\color{#432a5a}███}$ `--color-primary` `#432a5a` | has a `:disabled` attribute |
 | Input field | `textinput`<br>`color-change-neutral`<br>`color-change-invalid`<br>`color-change-valid` | ${\color{#fff}███}$ `--color-background` `#fff`,<br> ${\color{#000}███}$ `--color-background` `#121212` | text color ${\color{#202020}█}$`#202020`, ${\color{#fff}█}$`#fff` <br> border 1px `--color-border-2` ${\color{#ccc}█}$ `#ccc` |
 
@@ -73,7 +73,8 @@
 
 ### Errors
 * The First Line errors are the ones detected client-side.
-* Basic error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
+* In this case, the error validation for the popup forms are active detection.
+* Basic active error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
 
 * Each error should be obvious and explained with a dialog element pointing at the specific input field it is referring to.
@@ -97,7 +98,7 @@
 | wide error dialog | `formDialogWide` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Contains an `::after` that should point up at the row of input fields. |
 | arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow. |
 ### Reusable CSS classes and attributes
-> `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
+> `formBody`, `formFooter`, `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
 
 > [!IMPORTANT]
 > Note when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. In case of too specific style changes needed, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements. Same solutions can be used for the classes `.formBody` and `.formFooter` to new `.[form_id]formBody` and `.[form_id]formFooter` if wider changes are required.
@@ -139,9 +140,12 @@ const regex = {
    courseGitURL: /^(https?:\/\/)?(github)(\.com\/)([\w-]*\/)([\w-]+)$/
 };
 ...
-element.value.match(regex[element.name]);
+if (element.value.match(regex[element.name])) { /*[case 'valid' actions]*/ return true; }
+else { /*[case 'invalid' actions]*/ return false;}
+
 ... // or something simple: 0-50 char limit.
-element.value.match(/^.{0,50}$/);
+if (element.value.match(/^.{0,50}$/) { /*[case 'valid' actions]*/ return true; }
+else { /*[case 'invalid' actions]*/ return false;}
 ```
 Each element should have a corresponding action when given bad data which changes style by convention and brings up the correct dialog message.
 Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or, if necessary, be changed manually.
@@ -162,11 +166,11 @@ $(errorMsg).fadeOut();
 element.classList.remove("color-change-invalid");
 element.classList.add("color-change-valid");
 //Case: empty and optional
+$(errorMsg).fadeOut();
 element.classList.add("color-change-neutral");
 element.classList.remove("color-change-invalid");
 element.classList.remove("color-change-valid");
 ```
-
 
 ## Second line errors are the ones detected and returned by the server.
 <img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="'loginBox' in courseed.php">
@@ -197,5 +201,6 @@ element.classList.remove("color-change-valid");
 | Edit dugga | duggaed.php | editDugga | Dark mode is not fully implemented |
 | Create User | accessed.php | createUser | slight visual adjustments needed, Button does not get disabled on error |
 | Add User | accessed.php | addUser | slight visual adjustments needed, Button does not get disabled on error |
-| Remove User | accessed.php | removeUser | No first line validation present |
+| Remove User | accessed.php | removeUser | No first-line/active validation present |
 | Choose Template | codeviewer.php | chooseTemplateContainer | 👍 |
+| Add file | fileed.php | addFile| No first-line/active validation present |
