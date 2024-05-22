@@ -72,9 +72,13 @@
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/9bd06911-0e97-4a7a-a5c6-0f99cbfa5000" alt="Standard looking error response light 2" title="'editSection' in sectioned.php">
 
 ### Errors
-* The First Line errors are the ones detected client-side.
-* In this case, the error validation for the popup forms are active detection.
-* Basic active error checking per keystroke should be available to reduce giving the server obvious unnecessary bad data.
+* When it comes to the popup forms in LenaSYS, there are three different lines of error prevention.
+
+* The First and second line errors are the ones detected client-side.
+<br> - The first line is the active detection that occur before a continue button has been pressed.
+<br> - The second line checks a bit deeper in the clients local data for errors like duplicates before continuing to the server.
+
+* Basic active error checking per keystroke should be available to swiftly communicate about present invalid data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
 
 * Each error should be obvious and explained with a dialog element pointing at the specific input field it is referring to.
@@ -172,7 +176,7 @@ element.classList.remove("color-change-invalid");
 element.classList.remove("color-change-valid");
 ```
 
-## Second line errors are the ones detected and returned by the server.
+## Third line errors are the ones detected and returned by the server.
 <img align="left" width="30%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/6e31237e-3900-4e0e-9701-6be32e593515" alt="Server side error response light 1" title="'loginBox' in courseed.php">
 
 ### Error view
