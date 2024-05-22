@@ -70,7 +70,7 @@
 ## First line error messages
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/cd4d4c4e-420f-45b6-a15f-35fe3bf0845c" alt="Standard looking error response light 1" title="'editCourse' in courseed.php">
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/9bd06911-0e97-4a7a-a5c6-0f99cbfa5000" alt="Standard looking error response light 2" title="'editSection' in sectioned.php">
-<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/b7d20e33-c963-4133-9b90-8b1f3ccec7ba" alt="Standard looking error response dark 1" title="'editCourse' in sectioned.php">
+<img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/b7d20e33-c963-4133-9b90-8b1f3ccec7ba" alt="Standard looking error response dark 1" title="'editCourse' in courseed.php">
 
 ### Errors
 * When it comes to the popup forms in LenaSYS, there are three different lines of error prevention.
