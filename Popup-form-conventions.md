@@ -53,7 +53,7 @@
 					</div>
 				</div>
 			</div>
-			<div class='inputwrapper'> <!-- Since this elmeent only contains a checkbox, it does not need a error message -->
+			<div class='inputwrapper'> <!-- Since this element only contains a checkbox, it does not need a error message -->
 				<span class="italic">Read Only:</span>
 				<input type="checkbox" name='readonly' id='readonly' title='Disables uploads/submits. Useful for active backup servers.'/>
 			</div>	
