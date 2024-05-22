@@ -1,3 +1,39 @@
+### sections and subheadings
+
+The document is divided in to subheadings: 
+![image](https://github.com/HGustavs/LenaSYS/assets/96497530/e4243278-c5b7-4fef-b025-917ccc21855e)
+these include
+ 
+* Colors
+* Fonts 1
+* Generics 
+* Lists and Content
+* Header
+* Dialog Box
+* Generic functions
+* resulted.php 
+* sectioned.php 
+* courseed.php
+* codeviewer.php
+* fileed.php
+* TOOLBAR/DROPDOWN/APPLICATION  
+* Form Controls
+* FILEED TABLE STYLING
+* Appearance form (Diagram) 
+* FAB Button (SectionED)
+* Markdown preview
+* Edit file preview
+* DuggaEd - Variants editor 
+
+Make Shure you put your code in the right subsection to make it easy to find and sort the code for future developers.
+If your code dose not fit in to a subsection one should be created and added here.
+
+### Using Display_none:
+Instead of using the style tag in the inline HTML code (e.g., style="display: none;") or adding it to the ID, you should add the class display_none to the class attribute. This approach helps move away from using the style tag in HTML code overall but still makes it easy for testing by simply changing the class to display_flex, facilitating easy testing of pop-up elements in the system.
+
+
+## General Information about Hierarchy in CSS/Style
+
 ### ID Selectors
 
 An ID selector is a type of selector that applies styles to an element with a specific ID. It is denoted by a hash symbol (#) followed by the ID name. Since each ID is unique within an HTML document, only one element can have a particular ID. Due to this uniqueness, ID selectors have a high specificity, meaning that styles defined using an ID selector will generally take precedence over those defined with other types of selectors.
@@ -26,9 +62,3 @@ When multiple selectors are combined, their specificity values are added togethe
 
 Practical Implications
 In practical use, if an element has styles applied from both an ID selector and a class selector, the styles from the ID selector will take precedence due to its higher specificity.
-
-
-
-
-### Using Display_none:
-Instead of using the style tag in the inline HTML code (e.g., style="display: none;") or adding it to the ID, you should add the class display_none to the class attribute. This approach helps move away from using the style tag in HTML code overall but still makes it easy for testing by simply changing the class to display_flex, facilitating easy testing of pop-up elements in the system.
