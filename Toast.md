@@ -53,6 +53,8 @@ When opening up `sectioned.php` in a web browser, it should look something like 
 
 ![Skärmavbild 2024-04-23 kl  10 25 30](https://github.com/HGustavs/LenaSYS/assets/129263915/3606ae7a-8046-432f-8562-180d1ba96bb1)
 
+***
+
 Toasts can also be stacked. 
 
 For example, we can do this in `sectioned.js`:
