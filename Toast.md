@@ -6,7 +6,7 @@ Toasts can be one of four types: **success**, **error**, **warning**, **undo**, 
 The HTML/PHP/Javascript code can be found in the `toast.php` file, located in the `LenaSYS/Shared` directory. 
 The CSS can be found in `style.css` and `blackTheme.css`, located in the `LenaSYS/Shared/css` directory. Toast.php also includes a link to Google Icons, which were used for the toast icons. 
 
-## How can the code be used? 
+## How to use toasts
 1. To be able to use the toast system in your target php file, you must first include the `toast.php` file. 
 This can be done in the following way:
 `include "../Shared/toast.php";`
