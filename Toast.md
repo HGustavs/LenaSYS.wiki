@@ -2,7 +2,7 @@
 A toast is an in-built alert which creates a pop-up containing a message. 
 Toasts can be one of four types: **success**, **error**, **warning**, **undo**, **confirm** and **default**. We can use toasts to convey a message, such as "Operation failed!" or similar. Toasts will appear in the top right corner of the page.
 
-## The code location
+## Code location
 The HTML/PHP/Javascript code can be found in the `toast.php` file, located in the `LenaSYS/Shared` directory. 
 The CSS can be found in `style.css` and `blackTheme.css`, located in the `LenaSYS/Shared/css` directory. Toast.php also includes a link to Google Icons, which were used for the toast icons. 
 
