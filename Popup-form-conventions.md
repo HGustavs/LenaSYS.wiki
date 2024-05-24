@@ -105,7 +105,7 @@
 | wide error dialog | `formDialogWide` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Contains an `::after` that should point up at the row of input fields. |
 | arrow | `formDialogText::after` | ${\color{#000}███}$ `#000`,<br> ${\color{#fff}███}$ `#fff` | Uses a 0px sized element with a 5px solid border with one side only visible to achieve a pointing arrow. |
 ### Reusable CSS classes and attributes
-> `formBody`, `formFooter`, `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
+> `.formBody`, `.formFooter`, `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
 
 > [!IMPORTANT]
 > Note: when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. In cases where too specific style changes are needed, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements. The same solution can be used for the classes `.formBody` and `.formFooter` to new `.[form_id]formBody` and `.[form_id]formFooter` if wider changes are required.
