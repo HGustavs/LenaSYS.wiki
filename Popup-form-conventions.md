@@ -10,7 +10,7 @@
 <br> - The body contains all the fillable form elements, titles, and content.
 <br> - The footer contains the main submit, save, continue, delete, and cancel buttons.
 
-* Each body element uses the class `inputwrapper` or similar to achieve conventional form row sizes and to separate independent- or group dependent-input fields.
+* Each body element should use the class `inputwrapper` or similar to achieve conventional form row sizes and to separate independent- or group dependent-input fields.
 <br> - Each field should contain a short title, either outside or inside the input element.
 <br> - Each element that can be wrong, should include a visible error dialog.
 
