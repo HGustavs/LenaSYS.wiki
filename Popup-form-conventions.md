@@ -3,21 +3,23 @@
 <img align="left" width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/89f513d9-4282-42b6-9242-99ce493f4d8c" alt="Conventional looking form" title="'editSection' in sectioned.php" > 
 <img align="left" float="left"; width="49%" src="https://github.com/HGustavs/LenaSYS/assets/102598258/5224627a-5af0-4b8c-a519-81535a245514" alt="Conventional looking form" title="'Edit Course Versions' in sectioned.php" > 
 
+### Rules to consider when maintaining or creating a popup form.
 
-* It Should be made of a header, body, and footer. 
+* It should be made of a header, body, and footer. 
 <br> - The header only contains a title and the exit button.
 <br> - The body contains all the fillable form elements, titles, and content.
-<br> - The footer contains the main submit/save/continue/cancel buttons.
+<br> - The footer contains the main submit, save, continue, delete, and cancel buttons.
 
-* Each body element uses the class `inputwrapper` to achieve conventional form row sizes and to separate independent- or group connected input fields 
-<br> - Each field should contain a short title either outside or inside the input element.
-<br> - Each element that can be wrong should include an error dialog.
+* Each body element uses the class `inputwrapper` or similar to achieve conventional form row sizes and to separate independent- or group dependent-input fields.
+<br> - Each field should contain a short title, either outside or inside the input element.
+<br> - Each element that can be wrong, should include a visible error dialog.
 
-* Have a fixed minimal width of 200px and should not exceed 80% of vertical screen space.
+* The visible container should have a fixed minimal width of 200 pixels and should not exceed 80% of the vertical screen space.
+<br> - If the form requires more than 3/4 of the available screen space, then it would be considered an exception and relieved from following any of these conventions except for the header.
 
-* Pressing outside the box, the ESC button, on the full red X square, or a custom cancel button closes the popup form.
+* Pressing outside the box, the ESC button, on the full red X square in the header, or a custom cancel button closes the popup form.
 
-* Note that Id's are used for the JavaScript validation and classes are used for the CSS properties with some exceptions like `validate`.
+* Note that IDs are used for the JavaScript validation and classes are used for the CSS properties, with some exceptions like `validate`.
 
 | General name| classes | Hex Color light dark | other main visual elements |
 |---|---|:---|---|
@@ -48,12 +50,12 @@
 					<div class="formDialog">
 						<span id="dialog51" class="formDialogText">Prohibited symbols</span>
 					</div>
-					<div class="formDialog"> <!-- More than one error dialog can exist, but have to be ordered ontop of each other with regard to priority -->
+					<div class="formDialog"> <!-- More than one error dialog can exist, but have to be ordered on top of each other with regard to priority -->
 						<span id="dialog52" class="formDialogText">Message can only contain a maximum of 50 symbols</span>
 					</div>
 				</div>
 			</div>
-			<div class='inputwrapper'> <!-- Since this element only contains a checkbox, it does not need a error message -->
+			<div class='inputwrapper'> <!-- Since this element only contains a checkbox, it does not need an error message -->
 				<span class="italic">Read Only:</span>
 				<input type="checkbox" name='readonly' id='readonly' title='Disables uploads/submits. Useful for active backup servers.'/>
 			</div>	
@@ -77,7 +79,7 @@
 
 * The First and second line errors are the ones detected client-side.
 <br> - The first line is the active detection that occur before a continue button has been pressed.
-<br> - The second line checks a bit deeper in the clients local data for errors like duplicates before continuing to the server.
+<br> - The second line checks a bit deeper in the client's local data for errors like duplicates before continuing to the server.
 
 * Basic active error checking per keystroke should be available to swiftly communicate about present invalid data.
 <br> - The save/submit/continue button should be faded out and be disabled if bad input is detected.
@@ -86,7 +88,7 @@
 <br> - The dialog box should fade in, and the field should turn red.
 
 * The error dialog should not block the view of other input fields irrelevant to the field with the error.
-<br> - The main box currently does not show the error dialog outside itself which means that the error dialog has to neatly fit inside.
+<br> - The main box currently does not show the error dialog outside itself, which means that the error dialog has to neatly fit inside.
 <br> - The `dialogwrapper` class can be used to automatically align the dialog to the desired input.
 <br> - If the input fields cover more than half the width, then the dialog should fit below, pushing other fields further down.
 <br> - It should be possible to have multiple error messages for a single input field.
@@ -106,7 +108,7 @@
 > `formBody`, `formFooter`, `.formDialog`, `.formDialogText`, `.formDialog .formDialogText::after`, `.formDialogWide`, `.formDialogWide .formDialogText::after`, `.formDialogSplitUp`, `.formDialogSplitDown`, `.formDialogTextHalfDownShift`, `.bg-color-change-invalid`, `.color-change-invalid`, `.color-change-valid`
 
 > [!IMPORTANT]
-> Note when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. In case of too specific style changes needed, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements. Same solutions can be used for the classes `.formBody` and `.formFooter` to new `.[form_id]formBody` and `.[form_id]formFooter` if wider changes are required.
+> Note: when adding more visual functionality to the forms. Remember to make the CSS classes reusable as much as possible and to verify all forms when changing any of the existing reusable CSS classes. In cases where too specific style changes are needed, a `.[form_id]Dialog` class should be made, which also can be used to redefine child classes without conflict, for example `.formDialog .formDialogText::after` and `.formDialogWide .formDialogText::after` are completely different elements. Some solutions can be used for the classes `.formBody` and `.formFooter` to new `.[form_id]formBody` and `.[form_id]formFooter` if wider changes are required.
 
 ### Code examples
 An input field that needs error checking requires method calls to validate the form. Currently, `onkeyup`, `onchange`, or `onblur` are used as listeners to call methods. `onmousehover` is usable for the submit button if required. The form needs to be validated all at once to ensure that the submit button does not accidentally *enable* on a false positive. Usually, some input fields are connected and can conflict with each other.
@@ -152,7 +154,7 @@ else { /*[case 'invalid' actions]*/ return false;}
 if (element.value.match(/^.{0,50}$/) { /*[case 'valid' actions]*/ return true; }
 else { /*[case 'invalid' actions]*/ return false;}
 ```
-Each element should have a corresponding action when given bad data which changes style by convention and brings up the correct dialog message.
+Each element should have a corresponding action when given bad data, which changes style by convention and brings up the correct dialog message.
 Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to animate the dialog elements appearing. The input elements can change their CSS through the method `classList.add("")` and `classList.remove("")` or, if necessary, be changed manually.
 ```javascript
 //Example code cutouts
