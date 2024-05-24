@@ -163,7 +163,7 @@ Currently, the built-in jQuery methods `fadeIn()` and `fadeOut()` are used to an
 //Remove neutral tag when element is assessed.
 element.classList.remove("color-change-neutral");
 //Clear the animation que.
-$(messageElement).stop(true, true);
+$(errorMsg).stop(true, true);
 
 //Case: Invalid
 $(errorMsg).fadeIn();
