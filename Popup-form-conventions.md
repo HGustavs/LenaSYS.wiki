@@ -17,7 +17,7 @@
 * The visible container should have a fixed minimal width of 200 pixels and should not exceed 80% of the vertical screen space.
 <br> - If the form requires more than 3/4 of the available screen space, then it would be considered an exception and relieved from following any of these conventions except for the header.
 
-* Pressing outside the box, the ESC button, on the full red X square in the header, or a custom cancel button closes the popup form.
+* Pressing outside the box, the ESC button, on the full red X square in the header, or a custom cancel button should close the popup form.
 
 * Note that IDs are used for the JavaScript validation and classes are used for the CSS properties, with some exceptions like `validate`.
 
