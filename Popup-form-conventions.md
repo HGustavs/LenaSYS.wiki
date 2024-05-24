@@ -116,7 +116,8 @@ An input field that needs error checking requires method calls to validate the f
 ```html
 <input onkeyup="quickValidateForm('editSection', 'saveBtn')">...</input>
 ...
-<input onchange="validateSectName('sectionname')">...</input> //case of a single input field in the form
+//case of a single input field in the form
+<input class='textinput' onkeyup="validateMOTD('motd','dialog51', 'dialog52', 'submitMotd')" type='text' id='motd' [...]/>
 ```
 `quickValidateForm` covers validation of the available information the client holds and is redundant with `validateForm`. Within `quickValidateForm`, each element has to return *true* for the button to retain its enabled state.
 ```javascript
