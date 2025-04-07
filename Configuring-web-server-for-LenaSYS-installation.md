@@ -47,6 +47,8 @@ Easiest is to copy and paste these lines:
 * extension=php_pdo_odbc.dll
 * extension=php_pdo_sqlite.dll
 
+Restart apache if you change the config files while its running, so that the changes can take place.
+
 # Packages for Push notifications - (optional, unsure if needed)
 
 Some extra packages are needed for push notifications, install them by checking your php version, and replacing the 7.0 in the command below with your php version.
