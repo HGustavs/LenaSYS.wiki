@@ -32,7 +32,7 @@ The default configuration is fine for current LenaSYS requirements, just make su
 # Configuring PHP
 
 php.ini location:
-Ubuntu 18.04 - /etc/php/php.ini.\
+Ubuntu 18.04 - /opt/lampp/etc/php/php.ini.\
 Windows with XAMPP stack - easiest is to use the app and open the config, there you will see the php.ini file.
 ![](https://imgur.com/yBKiH28)
 
@@ -40,11 +40,12 @@ In your PHP installation folder, locate ini.php and make the following changes:
 * Change upload_max_filesize to 128M.
 * Uncomment, or add manually if not already commented, the lines that include the following drivers (dll-files): 
 php_pdo.dll, php_pdo_mysql.dll, php_pdo_odbc.dll and php_pdo_sqlite.dll.
+
 Easiest is to copy and paste these lines: 
-extension=php_pdo.dll
-extension=php_pdo_mysql.dll
-extension=php_pdo_odbc.dll
-extension=php_pdo_sqlite.dll
+* extension=php_pdo.dll
+* extension=php_pdo_mysql.dll
+* extension=php_pdo_odbc.dll
+* extension=php_pdo_sqlite.dll
 
 # Packages for Push notifications - (optional, unsure if needed)
 
