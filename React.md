@@ -15,18 +15,19 @@ Example of React setup in a sample *index.php* file:
 ```
 <!DOCTYPE html>
 <html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>React in PHP</title>
-<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
-<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
-<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script></head>
+    	<head>
+    	    	<meta charset="UTF-8">
+    	    	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+    	    	<script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+    	    	<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+    	    	<script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    	</head>
 <body>
     	<div id="root"></div>
-   	<script src="app.js" type="text/babel"></script>
+   	<script type="text/babel" src="app.js"></script>
 </body>
 </html>
+
 ```
 ## Create a react component *(Unfinished)*
 
