@@ -2,7 +2,7 @@ This document serves as a supplementary layer to the existing [code standards](h
 
 ## Naming Conventions
 
-- **Components**: PascalCase (e.g., `CourseActionButton`)
+- **Components**: PascalCase (e.g., `CourseActionButton`) 
 - **Props**: camelCase (e.g., `onClickHandler`)
 - **Event Handlers**: `handle` prefix (e.g., `handleClick`)
 - **Boolean Props**: `is`, `has`, or `should` prefix (e.g., `isVisible`)
