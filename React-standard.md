@@ -2,7 +2,8 @@ This document serves as a supplementary layer to the existing [code standards](h
 
 ## Naming Conventions
 
-- **Components**: PascalCase (e.g., `CourseActionButton`) 
+- **Components**: PascalCase (e.g., `CourseActionButton`)
+  - Naming the components using PascalCase makes it very clear that it is a React component and not an ordinary class.
 - **Props**: camelCase (e.g., `onClickHandler`)
 - **Event Handlers**: `handle` prefix (e.g., `handleClick`)
 - **Boolean Props**: `is`, `has`, or `should` prefix (e.g., `isVisible`)
