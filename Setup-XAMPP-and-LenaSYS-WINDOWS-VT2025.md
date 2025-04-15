@@ -155,6 +155,6 @@ Såhär ser en LenaSYS webbsida ut som lyckats få med testdata:
 
 
 Nu borde allt fungera som det ska!
-![](https://tenor.com/en-GB/view/lilo-and-stitch-cute-alien-stitch-laugh-gif-14475215)
+![Happy Stitch](https://github.com/user-attachments/assets/02ca3bb5-d997-48b4-9e34-d9cbe335e80d)
 
 
