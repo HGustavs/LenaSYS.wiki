@@ -1,3 +1,5 @@
+## Disclaimer!!!! Denna guide antar att GIT redan är installerat.
+
 Installera mjukvarupaketet (hjälper till att sätta upp en lokal webbserver 
 på din dator genom att installera olika paket som behövs, i det här fallet 
 **Apache** (webbserver), **MySQL** (databas) och **PHP** (serversideskriptning)).
@@ -79,7 +81,7 @@ Start up XAMPP (återigen som administratör) och starta Apache och MySQL.
 ***
 
 
-Klona ner Git-repot i mappen **htdocs**. Jag använder Windows PowerShell, men 
+Klona ner Git-repot i mappen **htdocs** (hittas på stället du ladda ner XAMPP till, ex "C:\xampp\htdocs"). Jag använder Windows PowerShell, men 
 går även att göra med Github Desktop. Se bara till att repot hamnar i rätt 
 mapp.
 
@@ -90,6 +92,8 @@ mapp.
 Testa nu om det går att gå in på [phpmyadmin](http://localhost/phpmyadmin/) i din webbläsare.
 
 Funkar inte? Kolla igenom tidigare steg.
+I vissa fall så kan det bero på vilken port man har satt (om någon är satt)
+exempel är att ens port är 8080 då måste man skriva localhost:8080/ i url:en istället för bara localhost/.
 
 Funkar? Bra! Gå in på [install.php](http://localhost/LenaSYS/install/install.php) och följ stegen nedan.
 ***
@@ -102,24 +106,35 @@ Distribuerade miljön.
 
 ![image](https://github.com/user-attachments/assets/0d8cb3b9-4a53-4cc7-9508-912274339ae8)
 
+
 **Steg 2**
 root user = root, lämna password tom.
+
+
 ![image](https://github.com/user-attachments/assets/44275b17-2f64-4408-bec3-bf88a81068cf)
 
 **Steg 3** 
 Nu lägger vi till testdata i vår databas. Allt ska vara iklickat.
+
+
 ![image](https://github.com/user-attachments/assets/f3fa8a28-d783-44ca-aa8d-a19098a34988)
 
 **Steg 4** 
 Klicka inte in något här, då vi inte ska skriva över en redan existerande databas, vi har skapat en ny.
+
+
 ![image](https://github.com/user-attachments/assets/3d885317-5725-41ce-90df-f1beb3957a6d)
 
 **Steg 5** 
-Klicka “Install!”
+Klicka “Install!"
+
+
 ![image](https://github.com/user-attachments/assets/534c55e8-cf50-48f0-bad4-05daf5eb2481)
 
 **Steg 6**
-Förhoppningsvis kommer allt gå bra och nästa steg ser ut såhär: 
+Förhoppningsvis kommer allt gå bra och nästa steg ser ut såhär:
+
+
 ![image](https://github.com/user-attachments/assets/ba1c9fe2-66f9-4133-83bb-e0e0e7a0065b)
 ***
 
@@ -128,10 +143,14 @@ error-meddelandet och kolla om det finns lösningar i [guiden](https://github.co
 
 Men förhoppningsvis har du inte fel och du kommer till [LenaSYS](localhost/LenaSYS/DuggaSys/courseed.php) som är 
 kopplad till din nyskapade databas när du trycker på:
+
+
 ![image](https://github.com/user-attachments/assets/9ccf92a5-d96d-4352-9f07-9bd22d56e0bc)
 ***
 
 Såhär ser en LenaSYS webbsida ut som lyckats få med testdata:
+
+
 ![image](https://github.com/user-attachments/assets/2b14ea21-b4f0-4266-9557-cd175298f599)
 
 
