@@ -154,7 +154,9 @@ Såhär ser en LenaSYS webbsida ut som lyckats få med testdata:
 ![image](https://github.com/user-attachments/assets/2b14ea21-b4f0-4266-9557-cd175298f599)
 
 
-Nu borde allt fungera som det ska!
+Nu borde allt fungera som det ska 
+
+Bra Jobbat!
 
 ![Happy Stitch](https://github.com/user-attachments/assets/02ca3bb5-d997-48b4-9e34-d9cbe335e80d)
 
