@@ -393,18 +393,7 @@ ReactDOM.render(
 ```jsx
 // CSS in head section
 <head>
-  <style>
-    .Red {color:red}
-    .Green {color:green}
-    .sidebar{
-      position: fixed;
-      left: 0px;
-      width: 200px;
-      top: 0px;
-      bottom: 0px;
-      border: 1px solid red;
-    }
-  </style>
+  <link rel="stylesheet" href="ComponentName.css">
 </head>
 
 // Using CSS classes in components
