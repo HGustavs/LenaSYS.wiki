@@ -7,6 +7,7 @@ This document serves as a supplementary layer to the existing [code standards](h
 * Prefer functional components for simple UI elements
 * Use class components for stateful logic and event handling
 * Inline styling should be avoided - use CSS classes instead
+* CSS/Styling should always be in its own file
 * Use proper props handling with clear naming
 * Static rendering is preferred when possible for performance
 * Minimize external dependencies - vanilla React is preferred
@@ -83,11 +84,7 @@ class Product extends React.Component {
 <html>
 <head>
   <title>React Example</title>
-  <!-- CSS should be in separate files or sections -->
-  <style>
-    .Red {color:red}
-    .Green {color:green}
-  </style>
+  <link rel="stylesheet" href="ComponentName.css">
 </head>
 <body>
   <!-- Root element for React rendering -->
@@ -111,6 +108,16 @@ class Product extends React.Component {
   </script>
 </body>
 </html>
+```
+### CSS
+```
+.Red {
+  color: red;
+}
+
+.Green {
+  color: green;
+}
 ```
 
 ### State Management
