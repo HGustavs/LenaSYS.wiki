@@ -109,7 +109,7 @@ class Product extends React.Component {
 </body>
 </html>
 ```
-### CSS
+### File Organization and Imports (CSS)
 ```
 .Red {
   color: red;
