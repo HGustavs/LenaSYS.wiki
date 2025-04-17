@@ -34,7 +34,7 @@ To configure React and Babel, include the following CDN links in your file:
 ```
 ## Creating a React Component
 
-React component can be created in different ways depending on the structure and usage. You can define a component directly in the file where it’s needed or place it in a separate file for reuse.
+React component can be created in different ways depending on the structure and usage. You can define a component directly in the file where it’s needed or place it in a separate file for reuse. For better maintainability, scalability, and clarity, it's recommended to place each React component in its own folder, preferably under `/LenaSYS/Shared/components/Button.js`.
 
 ### Example: React Component Defined in a Separate File
 
