@@ -23,6 +23,8 @@ This document serves as a supplementary layer to the existing [code standards](h
 
 ### Component Structure
 
+Components can be created in the [shared component folder](https://github.com/HGustavs/LenaSYS/tree/master/Shared/components) or, if more appropriate, directly in the file you're working on. However, the [component folder](https://github.com/HGustavs/LenaSYS/tree/master/Shared/components) is preferred.
+
 #### Functional Components
 ```jsx
 // Simple functional component with props
