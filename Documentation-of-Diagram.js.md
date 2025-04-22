@@ -1,5 +1,5 @@
 # Overview of Diagrams.js
-The file manages user inputs and initializing different properties of the diagram in Diagram Dugga. 
+The file, diagram.js, and all other files in the "diagram"-folder manages user inputs and initializing different properties of the diagram in Diagram Dugga. 
 The purpose of this file is to create a canvas where a user can create different types of diagrams, these being ER, IE, UML, State and Sequence. The program allows the user to intreact with it using the mouse and keyboard. With the keyboard the user can access shortcuts instead of accessing the toolbar via mouse. The mouse functionallity include clicking an element, clicking and dragging an element, etc. 
 
 # The classes of Diagrams.js (As of April 22 2025)
@@ -60,7 +60,7 @@ Resets the diagram to the initial state that was stored upon the StateMachine's 
 Plays back the history of changes from a specified starting point or from the beginning if no start point is provided. It uses a timer to apply each state change sequentially with a delay, visually simulating the changes over time on the diagram.
 This StateMachine class is a comprehensive system for managing diagram states, providing robust functionality for undoing, redoing, and replaying state changes, which is crucial for interactive diagramming tools that require precise state management and the ability to inspect and revert changes dynamically.
 
-# Enums (As of April 2 2024)
+# Enums (As of April 22 2025)
 ### Keybinds
 Self explanatory. Defines keyboard shortcuts for various actions within the system, such as stepping through the history (undo/redo), deleting elements, switching between different modes (like pointer or box selection), zooming in/out, toggling settings (grid, dark mode, etc.), and specific actions like creating different types of entities or relationships. 
 
@@ -94,7 +94,7 @@ Enumerates options for the appearance of lines (normal, double, dashed, recursiv
 ### Line Icons
 Provides options for icons that can be displayed at the end of lines in UML, IE, and SD diagrams, offering visual cues about the nature of the relationships (e.g., aggregation, composition, inheritance).
 
-# Global Variables (As of April 2 2024)
+# Global Variables (As of April 22 2025)
 
 ### Data and HTML Building Variables
 Variables for storing service data, constructing strings for HTML content, defining SVG definitions, and referencing the main diagram container.
@@ -123,7 +123,7 @@ The `data`, `lines`, `errorData`, etc, arrays manage the elements within the dia
 ### Temporary and Utility Variables
 `ghostElement`, `ghostLine` are placeholders for new elements or connections being added to the diagram. `preResizeHeight` and other similar variables are used for managing dynamic changes or interactions.
 
-# Defaults (As of April 2 2024)
+# Defaults (As of April 22 2025)
 
 ## Element Defaults
 ``EREntity, ERRelation, ERAttr, Ghost:`` These defaults are for Entity-Relationship (ER) diagram elements, including entities, relationships, attributes, and a placeholder (Ghost) for new elements during their placement phase. Each has properties like name, kind, fill, stroke, width, height, and specific to ER elements, a type and possibly state, attributes, functions, and canChangeTo which lists what other types it can morph into.
@@ -140,7 +140,7 @@ The `data`, `lines`, `errorData`, etc, arrays manage the elements within the dia
 
 `defaultLine`: Defines the default appearance and type of lines connecting elements within the diagram, with kind specifying the line's style.
 
-# Init and Setup (As of April 2 2024)
+# Init and Setup (As of April 22 2025)
 ### Initialization and Setup 
 At the start, an event listener is added to the window object that triggers when the DOM (Document Object Model) is fully loaded. This listener hides a loading spinner and calls a series of functions to initialize the application, including fetching data and setting up the initial state of the diagram editor.
 
@@ -156,7 +156,7 @@ The latter part of the code defines functions that manage the visibility and int
 ### Event Handlers for Diagram Element Placement
 For each diagram type and its associated buttons, event handlers are assigned for mouse down actions to initiate the placement of diagram elements. This interactive functionality is key to enabling users to build diagrams by selecting and placing various types of elements onto the canvas.
 
-# Events (As of April 2 2024)
+# Events (As of April 22 2025)
 
 ## Window and Document Events 
 
@@ -196,7 +196,7 @@ Manages changes in the diagram's state, such as element placement or property up
 ### Utility Functions
 Includes various utilities for calculating positions, determining selection, and handling complex interactions like label placement and line detection for interactions.
 
-# Element Manipulation (As of April 2 2024)
+# Element Manipulation (As of April 22 2025)
 
 ## ID Generation and Utility Functions
 ### ID Generation
@@ -273,7 +273,7 @@ Extracts the file extension from a filename string, useful for handling file upl
 ### entityIsOverlapping
 Checks if placing an entity at a given position would result in overlapping with any existing diagram elements. This is critical for ensuring that diagram elements don’t visually intersect in an unintended manner.
 
-# Mouse Mode Functions (As of April 2 2024)
+# Mouse Mode Functions (As of April 22 2025)
 ## Mouse Mode Management
 ### setMouseMode
 Switches the current mouse mode to one of the predefined modes, such as pointer, element placement, edge creation, or box selection, allowing for different interactions with the diagram based on the selected mode.
@@ -304,7 +304,7 @@ Checks if the mouse has moved beyond a certain threshold from its original posit
 ### intersectsLine
 Determines if two line segments intersect, a utility function that can support various geometric calculations in the tool.
 
-# GUI (As of April 2 2024)
+# GUI (As of April 22 2025)
 ## State Diagram Information Generation 
 ### generateStateDiagramInfo
 Analyzes the diagram's state elements, such as initial, final, super states, and connections, to generate a textual representation of the state diagram.
@@ -370,7 +370,7 @@ Adjust the visual representation of the diagram's grid and the A4 paper outline 
 ### multipleColorsTest
 Checks for color consistency among selected elements, providing feedback when multiple colors are present, thus enhancing the user's awareness of selection diversity.
 
-# Element Calculations (As of April 2 2024)
+# Element Calculations (As of April 22 2025)
 ## Sorting and Line Intersection
 ``sortvectors:`` Sorts lines connected to an element by calculating their positions relative to other lines, ensuring a clean arrangement without overlaps. It helps maintain diagram clarity by organizing lines around elements based on their orientation and positional logic.
 
@@ -392,7 +392,7 @@ Checks for color consistency among selected elements, providing feedback when mu
 
 ``preProcessLine:`` Performs final adjustments to a line's properties before its addition to the diagram. This preprocessing step enables the application of custom rules or properties, such as adjusting line types or setting end icons based on the connected elements or their spatial relation.
 
-# Drawing Functions (AS of April 2 2024)
+# Drawing Functions (As of April 22 2025)
 ## ``drawLine``
 ### Handling Different Line Styles
 #### Line Types
@@ -511,7 +511,7 @@ Redraws all elements and lines in the diagram, updating the display to reflect a
 Updates the size variables of the container element based on its current boundary dimensions.
 
 
-# Camera Functions (As of April 2 2024)
+# Camera Functions (As of April 22 2025)
 ### ``centerCamera``
 ### Description
 Centers the camera or view based on the collective center of all elements within the data set, adjusting zoom and positioning to ensure all elements are visible.
@@ -523,7 +523,7 @@ Centers the camera or view based on the collective center of all elements within
 - Adjusts the scrollx and scrolly to center the camera on the average center point of all elements.
 - Reflects all changes on the screen by updating grid positions, ruler bars, and the A4 paper simulation.
 
-# Load and Exports (As of April 2 2024)
+# Load and Exports (As of April 22 2025)
 ## Download and Export Functions
 ### ``downloadFile``
 #### Creates a downloadable file from a JSON string and triggers a download.
