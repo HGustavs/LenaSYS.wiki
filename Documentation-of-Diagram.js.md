@@ -2,9 +2,22 @@
 The file manages user inputs and initializing different properties of the diagram in Diagram Dugga. 
 The purpose of this file is to create a canvas where a user can create different types of diagrams, these being ER, IE, UML, State and Sequence. The program allows the user to intreact with it using the mouse and keyboard. With the keyboard the user can access shortcuts instead of accessing the toolbar via mouse. The mouse functionallity include clicking an element, clicking and dragging an element, etc. 
 
-# The classes of Diagrams.js (As of April 2 2024)
+# The classes of Diagrams.js (As of April 22 2025)
+### Element
+The class Element handles all elements in the diagram, such as the type, size, position, color, and attributes and functions for UML, IE, and State entities. 
+
+The class contains the function `FindElementById` that finds an element in the data array by using it's ID.
+`GetElementSize` gets the dimensions (width and height) of a specific element. Similarily it also contains the function `GetElementPosition` which gets the element's position from the x and y coordinates. 
+
+The function `GetFillColor` does precisely what it describes - it gets the color of the fill. The function `GetStrokeColor` gets the color of the stroke. 
+
+The final function, `GetProperties` gets the attributes and functions for the UML, IE, and State entities. 
+
 ### Point 
 The class Point is used as a parameter in the file. The class has a x and y-cordinate, by default set to 0. Point contains the function `add()`, this will add another instance of Point’s values to its own.
+
+### Rect
+The class Rect is used for generating the rectangles (entities) in the diagram and checking their position for any partial or full overlap - this is checked in the functions `partialOverlap` and `overlap`. 
 
 ### StateChange 
 This class is used for whenever a state has been changed in the canvas, this could be when a element has been resized. It represents a change that is stored in the StateMachine. 
