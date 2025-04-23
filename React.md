@@ -34,7 +34,7 @@ To configure React and Babel, include the following CDN links in your file:
 ```
 ## Creating a React Component
 
-React component can be created in different ways depending on the structure and usage. You can define a component directly in the file where it’s needed or place it in a separate file for reuse. For better maintainability, scalability, and clarity, it's recommended to place each React component in its own folder, preferably under `/LenaSYS/Shared/components/Button.js`.
+React components can be created in different ways depending on the structure and usage. You can define a component directly in the file where it’s needed or place it in a separate file for reuse. For better maintainability, scalability, and clarity, it's recommended to place each React component in its own folder, preferably under `/LenaSYS/Shared/components/Button.js`.
 
 ### Example: React Component Defined in a Separate File
 
@@ -81,7 +81,7 @@ function Button({ onClick, children, ...rest }) {
     );
 }
 ```
-### Referencing the External React Component in `sectioned.php`
+### Referencing the External React Component in for Instance `sectioned.php`
 `sectioned.php` can be found at `/LenaSYS/DuggaSys/sectioned.php`  
 
 To use a React component, reference it in your PHP file like this:
@@ -103,7 +103,9 @@ Make sure to include the necssary CDN links for React and Babel:
 <script src="sectioned.js"></script>
 ```
 ### Rendering the External React Component
-To render the external `Button.js` component define another component directly in the executable file in `sectioned.php`:
+In React, especially when working in a mixed environment like HTML or PHP, it's considered best practice to define components that render other components when building larger or more interactive features. However, for smaller and simpler interactions, it’s often more convenient to define and render them directly within the HTML structure.
+
+For example, to render an external `Button.js` component, you can define a wrapper component in your main executable file (like `sectioned.php`) outside the HTML structure:
 ```jsx
 <!-- Confirm Section Dialog START -->
 	<div id='sectionConfirmBox' class='loginBoxContainer display_none'>
@@ -134,7 +136,31 @@ To render the external `Button.js` component define another component directly i
 	<!-- Confirm Section Dialog END -->
 
 ```
-This demostrates defining a React component inside `<script type="text/babel">...</script>` tags, and rendering it in the HTML structure. 
+Alternatively, for smaller components, you can render them directly within the HTML structure like this:
+```jsx
+<div id='sectionConfirmBox' class='loginBoxContainer display_none'>
+	<div id="deleteConfirmBox" class='formBox DarkModeBackgrounds DarkModeText'>
+		<div class='formBoxHeader'>
+				<h3>Confirm deletion</h3>
+				<div class="cursorPointer" onclick='confirmBox("closeConfirmBox");' title="Close window">x</div>
+		</div>
+		<div id="deleteConfirmText" class="formBody">
+				<h4>Are you sure you want to delete selected items?</h4>
+				<p>(You can always undo!)</p>
+		</div>
+		<div id="deleteBtnPlacement" class="formFooter" >
+				<script type="text/babel">
+					ReactDOM.createRoot(document.getElementById('deleteBtnPlacement')).render(
+						<>
+							<Button id="delete-item-button" className="submit-button" title="Yes" onClick={() => confirmBox("deleteItem")}> Yes </Button>
+							<Button id="close-item-button" className="submit-button" title="No" onClick={() => confirmBox("closeConfirmBox")}> No </Button>
+						</>
+					)
+				</script>
+		</div>
+	</div>
+</div>
+```
 
 ### Clearer and Streamlined Example of Creating and Using a React Component.
 For a more structured example of using React components, refer to `React Subcomponent app.js` and `React Subcomponent linked.html`
