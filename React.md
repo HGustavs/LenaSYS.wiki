@@ -94,7 +94,7 @@ Make sure to include the necssary CDN links for React and Babel:
 <script src="../Shared/js/jquery-1.11.0.min.js"></script>
 <script src="../Shared/js/jquery-ui-1.10.4.min.js"></script>
 <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
- 	<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+<script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
 <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
 
 <script type="text/babel" src="../Shared/components/Button.js"></script>
@@ -138,6 +138,7 @@ For example, to render an external `Button.js` component, you can define a wrapp
 ```
 Alternatively, for smaller components, you can render them directly within the HTML structure like this:
 ```jsx
+<!-- Confirm Section Dialog START -->
 <div id='sectionConfirmBox' class='loginBoxContainer display_none'>
 	<div id="deleteConfirmBox" class='formBox DarkModeBackgrounds DarkModeText'>
 		<div class='formBoxHeader'>
@@ -149,17 +150,18 @@ Alternatively, for smaller components, you can render them directly within the H
 				<p>(You can always undo!)</p>
 		</div>
 		<div id="deleteBtnPlacement" class="formFooter" >
-				<script type="text/babel">
-					ReactDOM.createRoot(document.getElementById('deleteBtnPlacement')).render(
-						<>
-							<Button id="delete-item-button" className="submit-button" title="Yes" onClick={() => confirmBox("deleteItem")}> Yes </Button>
-							<Button id="close-item-button" className="submit-button" title="No" onClick={() => confirmBox("closeConfirmBox")}> No </Button>
-						</>
-					)
-				</script>
+			<script type="text/babel">
+				ReactDOM.createRoot(document.getElementById('deleteBtnPlacement')).render(
+					<>
+						<Button id="delete-item-button" className="submit-button" title="Yes" onClick={() => confirmBox("deleteItem")}> Yes </Button>
+						<Button id="close-item-button" className="submit-button" title="No" onClick={() => confirmBox("closeConfirmBox")}> No </Button>
+					</>
+				)
+			</script>
 		</div>
 	</div>
 </div>
+<!-- Confirm Section Dialog END -->
 ```
 
 ### Clearer and Streamlined Example of Creating and Using a React Component.
