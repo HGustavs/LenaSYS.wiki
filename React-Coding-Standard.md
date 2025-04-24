@@ -25,6 +25,8 @@ This document serves as a supplementary layer to the existing [code standards](h
 
 Components can be created in the [shared component folder](https://github.com/HGustavs/LenaSYS/tree/master/Shared/components) (/LenaSYS/Shared/components/) or, if more appropriate, directly in the file you're working on. However, the [component folder](https://github.com/HGustavs/LenaSYS/tree/master/Shared/components) is preferred.
 
+## ~~~~! DO NOT FORGET TO WRITE COMMENTS ABOUT YOUR COMPONENTS FOR EASY FUTURE USE !~~~~
+
 #### Functional Components
 ```jsx
 // Simple functional component with props
