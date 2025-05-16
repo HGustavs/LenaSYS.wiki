@@ -29,6 +29,12 @@ The newer darker colours were extracted from the _"IBM Color Blind Safe Palette"
 #785ef0, #dc267f, #fe6100, #ffb000, #000000, #ffffff to give a good contrast. The colours chosen from this palette were chosen to correspond to the already lighter version of them (see image 1 and 2). Other palettes that were considred and might be useful to future developers were the _"Wong"_-palette and _"Tol"_-palette.
 
 ## Material design
-Note that the background colours #DC267F and #000000 should implement white text as it has not yet been incorporated as of 2022-05-16 according to material design.
+As of (n.d.) the background colour contrast according to material design has been incorporated into the diagram pages, specifically the white text over the background colours #DC267F and #000000 is being fully supported. This change addresses a note logged in 2022-05-16 which stated that these changes were not incorporated before. 
 
+Now:
+ 
+![image](https://github.com/user-attachments/assets/7c444719-d162-4d4f-8b45-97b772a6d3de)
+>_Image 4: Displays the white text over the background colour #000000 
 
+![image](https://github.com/user-attachments/assets/fd295623-47a3-4510-9e89-21c757191fc2)
+>_Image 5: Displays the white text over the background colour #DC267F
