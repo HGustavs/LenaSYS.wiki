@@ -16,15 +16,15 @@ Documentation: #14243
 
 ## Modes:
 
-### Sequence lifeline
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e96d92a8-c547-42fd-918e-11576bd1136e)
+### Sequence lifeline (Actor)
+<img width="145" alt="toolbar" src="https://github.com/user-attachments/assets/e8127edd-f951-4ad4-8369-e45a17a71204" />
 
 Issue references: #13599 #13773
 
-Sequence lifeline function allows the user to add sequence lifeline to the diagram. Each sequence lifeline represents an actor or object which can be a user or a system. Sequence lifeline is set as default option in the sequence toolbar and can also be selected by long-pressing on the icon and select the square with the name sequence lifeline.     
+The Sequence lifeline (Actor) function allows the user to add a Lifeline Actor to the diagram. Sequence lifeline (Actor) is set as a default option in the Sequence Toolbar but can also be selected by hovering over the icon and selecting it from the panel that appears.
 
+While in pointer mode, click on a Sequence lifeline (Actor) to change its properties in the Options Panel that is positioned at the right side of the screen. Here you can change the name and color of the element. Alterations can be saved either by clicking the Properties’ save button or by pressing enter. Bring to front/back allows for the element to be pushed in front of or behind other elements on the diagram grid. A Sequence lifeline (Actor) can also be locked/unlocked to prevent any further relocation of the element.
 
-Double-click on a sequence lifeline to change it's properties in the options panel that is positioned at the right side of the screen. Properties are Name, Type (actor, object) and color. Changes can be saved with the save button or by pressing enter. A sequence lifeline can also be locked/unlocked to prevent movement and placement of other sequence lifelines too close.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/9d86d5e6-fdd4-4eae-80f2-864134fec0d9)
 
