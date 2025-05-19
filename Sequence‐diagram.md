@@ -26,7 +26,7 @@ The Sequence lifeline (Actor) function allows the user to add a Lifeline Actor t
 While in pointer mode, click on a Sequence lifeline (Actor) to change its properties in the Options Panel that is positioned at the right side of the screen. Here you can change the name and color of the element. Alterations can be saved either by clicking the Properties’ save button or by pressing enter. Bring to front/back allows for the element to be pushed in front of or behind other elements on the diagram grid. A Sequence lifeline (Actor) can also be locked/unlocked to prevent any further relocation of the element.
 
 
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/9d86d5e6-fdd4-4eae-80f2-864134fec0d9)
+![image](https://github.com/user-attachments/assets/71a062df-5e69-4f54-94b7-e214d0eb0ad2)
 
 
 ### Sequence activation
