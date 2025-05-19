@@ -25,16 +25,16 @@ The General information- and Instructions panel are a way to showcase general in
 The toolbar exhibits 19 functionalities.
 
 ### - Pointer
-<img width="21" alt="pointer" src="https://user-images.githubusercontent.com/81613484/168607378-ee198e45-e3dd-40cb-bc4a-ba8681cbf39b.png"> The pointer allows user to select single objects and drag across the diagram. It can be enabled by pressing "1" on the keyboard.
+<img width="30" alt="pointer" src="https://user-images.githubusercontent.com/81613484/168607378-ee198e45-e3dd-40cb-bc4a-ba8681cbf39b.png"> The pointer allows user to select single objects and drag across the diagram. It can be enabled by pressing "1" on the keyboard.
 
 
 ### - Box selection
-<img width="21" alt="boxSelection" src="https://user-images.githubusercontent.com/81613484/168608290-dee5aa04-b5de-4d03-bca2-4226ff9b6bd0.png"> The box selection tool allows user to select multiple objects simultaneously. By doing this you can delete multiple objects at the same time or  or change the color of multiple objects by selecting them and opening the options panel giving them a chosen color from the color palette.
+<img width="30" alt="boxSelection" src="https://user-images.githubusercontent.com/81613484/168608290-dee5aa04-b5de-4d03-bca2-4226ff9b6bd0.png"> The box selection tool allows user to select multiple objects simultaneously. By doing this you can delete multiple objects at the same time or  or change the color of multiple objects by selecting them and opening the options panel giving them a chosen color from the color palette.
 
 
 ### - Entities
 
-<img width="80" alt="entities'" src="https://github.com/user-attachments/assets/148b7ff5-8580-4dfc-a799-b35face24638">
+<img width="100" alt="entities'" src="https://github.com/user-attachments/assets/148b7ff5-8580-4dfc-a799-b35face24638">
 
 By hovering over this (if the option is given) user can chose between placing an ER-entity, UML class, IE-entity, or State diragram states onto the diagram. 
 
@@ -56,34 +56,52 @@ The objects may also be moved to front or back in the diagram allowing the objec
 > _Image  4: Shows the options for ER-, UML-, IE-, and State Diagram-entities in the option-panel_
 
 
-### - Relation/Inheritance
+### - Relation/Attribute/Inheritance
 
-<img width="48" alt="relation" src="https://user-images.githubusercontent.com/81613484/168611725-d4219a31-44ad-49c5-8d95-fa1608acff60.png"> Allows user to place ER-relations and UML-inheritence in the diagram by long pressing the button. By opening the option panel the ER-relation has the options to change type into an UML-inheritance and vice versa, Change the name on it, change to weak/normal and change its colour. The UML-inheritance allows for type change and the option to switch between a disjoin and overlapping inheritance.
+<img width="100" alt="relation" src="https://github.com/user-attachments/assets/caeab13e-2d1b-454f-8c9a-6e34def8f3c3"> Allows user to place ER-relations, ER-attributes, UML-inheritence, and IE-inheritance in the diagram, and by hovering over the button all options can be accessed. By opening the option panel after placing one of these objects allows the user to affect the object in different ways depending on what is selected as the options-panel is opened. 
+
+<img width="30" alt="ER-relation" src="https://github.com/user-attachments/assets/58149fea-bfa3-4861-b38c-c962590e7b9a">
+ER-relation has the options to change the name, change type to weak/normal and change its colour. <br>
 
 
-### - Attributes
-<img width="25" alt="attribute" src="https://user-images.githubusercontent.com/81613484/168616067-16a99f18-e732-452b-9292-ebd70e058026.png"> Allows for user to place an ER-attribute onto the diagram. By selecting the ER-attribute and opening the options panel the user may change the name, variant (normal, weak key, multiple, candidate, primary, computed) and colour change.
+<img width="30" alt="ER-attribute" src="https://github.com/user-attachments/assets/cc2ce844-dc68-4c03-b57f-92b3a7c1653d">
+The ER-attribute has the possibility to change the name, type to normal/primary/weakKey/computed/multiple/candidate, and change its color. <br>
+
+<img width="30" alt="UML-inheritance" src="https://github.com/user-attachments/assets/3b4f26bb-914b-485c-9410-1ab4d9fc9139">
+The UML-inheritance allows for name-change and the option to switch between a disjoin and overlapping inheritance. <br>
+
+
+<img width="30" alt="IE-inheritance" src="https://github.com/user-attachments/assets/f7a7b7b7-c28c-4584-9467-4aa0c21ce962">
+The IE-inheritance allows for name-change, and the option to switch between disjoin and overlapping inheritance. 
 
 
 ### - Line
-<img width="28" alt="line" src="https://user-images.githubusercontent.com/81613484/168619028-d40f3021-3af8-404a-b9df-0cd6ae440dd4.png"> Line allows for users to create lines between entities, attributes, relations, inheritance etc if such a connection is allowed.
+<img width="30" alt="line" src="https://user-images.githubusercontent.com/81613484/168619028-d40f3021-3af8-404a-b9df-0cd6ae440dd4.png"> Line allows for users to create lines between entities, attributes, relations, inheritance etc if such a connection is allowed.
 
 
-### - Zoom in
-<img width="22" alt="+" src="https://user-images.githubusercontent.com/81613484/168620482-55aa944a-3de1-43b8-98be-8e4da7a9ca2b.png">Allows user to zoom into the diagram
+### - UML State
+<img width="100" alt="UML State entity-selection" src="https://github.com/user-attachments/assets/d12ee8d5-6f72-419e-a6cb-b42d76955f3d"> Allows users to place UML State objects in the diagram. By hovering over this all options can be accessed to be placed in the drawing-area. 
+
+<img width="30" alt="UML Initial State" src="https://github.com/user-attachments/assets/6057254f-abff-4df6-936b-68d08477e63f"> 
+After placing and selecting the UML Initial State and then opening the options-panel, a user can change the color of the UML Initial state. <br>
+
+<img width="30" alt="UML Final State" src="https://github.com/user-attachments/assets/9821b3b5-a0aa-4826-8324-a69e76b0dd7e"> 
+The same this applies to the UML Final State - after placing and selecting this object, and then opening the options-panel, a user can change the color of this object. <br>
+
+<img width="30" alt="UML Super State" src="https://github.com/user-attachments/assets/c05c6b87-7959-4354-9312-1468af4f591a"> 
+The UML Super State allows for one more change in the options-panel. Here, a user can change the name as well as the color of this object.  
+
+### - Sequence Diagram Entities
 
 
-
-### - Zoom out
-<img width="23" alt="-" src="https://user-images.githubusercontent.com/81613484/168620528-d1af8508-9e69-4956-8fa3-7e33d3dc69c1.png"> Allows user to zoom out of the diagram
-
-
-### - Zoom reset
-<img width="19" alt="1to1" src="https://user-images.githubusercontent.com/81613484/168620550-494f7dde-ebce-485c-a17f-4102317be6f2.png"> Allows user to reset the zoom factor to 1x
+### - Note object
 
 
 ### - Camera, Reset view
 <img width="28" alt="camera" src="https://user-images.githubusercontent.com/81613484/168620578-4531b5d9-f62b-4883-8937-e0927e1f8071.png"> Resets the zoom view so that all elements are showing.
+
+
+### - Reset Diagram
 
 
 ### - Redo
@@ -111,6 +129,10 @@ The objects may also be moved to front or back in the diagram allowing the objec
 
 > _Image 6: Demonstrates the ER-tabloe functionality._
 
+
+### - Testcase
+
+
 ### - Error check
 <img width="29" alt="errorcheck" src="https://user-images.githubusercontent.com/81613484/168622203-df7b6b7d-0c6d-4efb-aef3-c70bc6c466b5.png"> Allows for error checking between ilicit connections. This option can be turned off by the teacher in "Edit dugga" so that the students don't always have access to it but the teacher does. To view this option, log in. 
 
@@ -118,6 +140,14 @@ The objects may also be moved to front or back in the diagram allowing the objec
 
 > _Image 7: Displays the error check functionality._
 
+
+### - Save
+
+
+### - Save As
+
+
+### - Load
 
 
 ## Options panel
