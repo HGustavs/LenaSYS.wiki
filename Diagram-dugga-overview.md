@@ -22,25 +22,38 @@ The General information- and Instructions panel are a way to showcase general in
 
 
 ## Toolbar
-The toolbar exhibits 15 functionalities.
+The toolbar exhibits 19 functionalities.
 
 ### - Pointer
 <img width="21" alt="pointer" src="https://user-images.githubusercontent.com/81613484/168607378-ee198e45-e3dd-40cb-bc4a-ba8681cbf39b.png"> The pointer allows user to select single objects and drag across the diagram. It can be enabled by pressing "1" on the keyboard.
 
 
 ### - Box selection
-<img width="21" alt="boxSelection" src="https://user-images.githubusercontent.com/81613484/168608290-dee5aa04-b5de-4d03-bca2-4226ff9b6bd0.png"> The box selection tool allows user to select multiple objects simultaneously. By doing this you can delete multiple objects at the same time or  or change the colour of multiple objects by selecting them and opening the options panel giving them a chosen colour from the color palette .
+<img width="21" alt="boxSelection" src="https://user-images.githubusercontent.com/81613484/168608290-dee5aa04-b5de-4d03-bca2-4226ff9b6bd0.png"> The box selection tool allows user to select multiple objects simultaneously. By doing this you can delete multiple objects at the same time or  or change the color of multiple objects by selecting them and opening the options panel giving them a chosen color from the color palette.
 
 
 ### - Entities
-<img width="49" alt="entities'" src="https://user-images.githubusercontent.com/81613484/168609127-7b052258-2a41-40d0-ae8e-86f12729e1c8.png"> By long-pressing this (if the option is given) user can chose between placing an ER-entity or UML class onto the diagram. 
 
-When an ER-entity is chosen and the option panel is opened it allows for changing of type from ER to UML and vice versa, changing of label, the state of the entity (weak/normal) and colour change by pressing save or hitting the enter button. The UML-classes may change type from UML to ER by pressing save, add/remove attributes, add/remove functions and change colour of the class. The Objects may also be locked/unlocked and this functionality will inhibit the entity to be moved or dragged around in the diagram.
- 
-<img width="188" alt="entitiy" src="https://user-images.githubusercontent.com/81613484/168612811-b78bcde2-0d4b-4767-9022-510e3e35fb95.png">
-<img width="199" alt="entitiy2" src="https://user-images.githubusercontent.com/81613484/168614812-373065da-e370-454c-8a26-d921734b46b2.png">
+<img width="80" alt="entities'" src="https://github.com/user-attachments/assets/148b7ff5-8580-4dfc-a799-b35face24638">
 
-> _Image  4: Shows the options for ER- and UML-entities in the option-panel_
+By hovering over this (if the option is given) user can chose between placing an ER-entity, UML class, IE-entity, or State diragram states onto the diagram. 
+
+When an ER-entity has been placed in the diagram, opening the option panel allows for changing the name, the state of the entity (weak/normal) and colour change by pressing save or hitting the enter button. 
+
+The UML-classes also have the possibility of changing the name, but also to add a stereotype, add/remove attributes, add/remove functions and change colour of the class. 
+
+The IE-entity, like the UML-class, has the possibility of changing the name, adding/removing attributes, and changing the color of the object. 
+
+The State-entity (SD) can be affected in regards to name, attributes (funtions), and color.
+
+The objects may also be moved to front or back in the diagram allowing the objects to be layered. The objects can also be locked/unlocked and this functionality will inhibit the entity to be moved or dragged around in the diagram.
+
+<img width="199" alt="ER-entitiy options" src="https://github.com/user-attachments/assets/8effbdc6-1c6c-4d5e-bf74-92af3cd12232">
+<img width="199" alt="UML-class options" src="https://github.com/user-attachments/assets/be47b5a9-c2f7-4b7a-b98c-d7b53181d313">
+<img width="199" alt="IE-entity options" src="https://github.com/user-attachments/assets/479c7cb5-1a2f-413c-ad72-f6eedf4bc2b8">
+<img width="199" alt="State Diagram entity options" src="https://github.com/user-attachments/assets/ea18bdf5-0c00-4260-bd33-fe8a880ad84d">
+
+> _Image  4: Shows the options for ER-, UML-, IE-, and State Diagram-entities in the option-panel_
 
 
 ### - Relation/Inheritance
