@@ -102,7 +102,7 @@ This functionality allows users to easily revert recent actions or reapply them.
 Stereotypes are supported as part of UML class elements. A stereotype is a label that can be added above the class name to provide additional context or classification (for example, <<interface>>, <<abstract>>, or custom tags). This helps clarify the role or behavior of a class in the system. Stereotypes can be added or edited by clicking on the class element and modifying the input field labeled “Stereotype” in the options panel.
 
 ![image](https://github.com/user-attachments/assets/751bb638-2a15-4b04-bea3-acc01f5ced37)
-> Image 13: Stereotype box to provide additional (addToLine("stereotype", "");  element.js, diagram.js,option.js)
+> Image 13: Stereotype box to provide additional information (addToLine("stereotype", "");  element.js, diagram.js,option.js)
 
 # Current functions (Duggasys/diagram.php, duggasys/diagram.js)
 * `setElementPlacementType(type)`: <br> Sets the type of Class-Diagram element to be placed when using the placement tool.
