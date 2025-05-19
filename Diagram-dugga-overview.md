@@ -5,10 +5,11 @@ As new developers take over the project a lot of the functionality might not be 
 > _Image 1: General overview of Diagram dugga_
 
 
+***
 
 
+# "General information" & "Instructions"
 
-## "General information" & "Instructions"
 The General information- and Instructions panel are a way to showcase general information about the dugga and the instructions on how to solve it. These panels are toggleable and may be hidden by pressing the grey panel with the arrow if the student would like the extra space. To upload a diagram dugga or change these descriptions a file may be uploaded by being logged in as a teacher. After logging in, the course that the dugga belongs to has to be selected. From there select "Show tests" in the menu at the top, find the dugga to edit from the list, click the pen-icon on the same row as the dugga, and choose a file in the dropdown under the respective headings.
 
 <img width="960" alt="showTest" src="https://user-images.githubusercontent.com/81613484/168600833-a5a1a625-3c66-48d9-9d49-717dd830c52d.png">
@@ -20,9 +21,11 @@ The General information- and Instructions panel are a way to showcase general in
 > _Image 3: Image showcasing the dropdown where these files can be chosen from"._
 
 
+***
 
-## Toolbar
-The toolbar exhibits 19 functionalities.
+
+# Toolbar
+The toolbar exhibits **19 functionalities**.
 
 ### - Pointer
 <img width="30" alt="pointer" src="https://user-images.githubusercontent.com/81613484/168607378-ee198e45-e3dd-40cb-bc4a-ba8681cbf39b.png"> The pointer allows user to select single objects and drag across the diagram. It can be enabled by pressing "1" on the keyboard.
@@ -180,8 +183,58 @@ Allows the user to save a diagram to a specific file. If the user inputs a name 
 <img width="30" alt="Load button" src="https://github.com/user-attachments/assets/c9a803ee-5e75-4c07-8aec-32cf9beadd66">
 Allows a user to open a previously saved file to continue working on it. If there is no file, the pop-up will inform the user that no file could be found. 
 
+***
 
-## Options panel
+# Diagram Dugga Color Palette
+
+## Colour selector
+The colour selector in diagram dugga has been updated frequently, it has since before been equipped with a colour palette which as of 2022-05-16 has not been removed. The palette was further modified to adhere to colour blind users and may be found in diagram.js under: 
+
+`const colors =  ["#ffffff", "#c4e4fc", "#ffd4d4", "#fff4c2", "#c4f8bd", "#648fff", "#DC267F", "#FFB000", "#FE6100", #000000];`
+
+
+**Before**:
+
+<img src="https://user-images.githubusercontent.com/81613484/168551835-ec9aa303-236a-4646-ae8f-ad05e1857b66.png" alt="old color palette" width="300"/>
+
+>_Image 9: Showcasing the palette before the colour blind version was added._
+
+**After**:
+
+<img src="https://user-images.githubusercontent.com/81613484/168552186-28807d99-8fc9-4999-8ace-22f35ef92393.png" alt="old color palette" width="300"/>
+
+>_Image 10: Displaying the palette after colour blind options had been added._
+
+
+***
+
+## Motivation behind the palette:
+The palette was since before equipped with lighter colors to adhere to the previous visual display of the box selection functionality as it was hard to distinguish marked objects from the different colours in the palette when darker colours were implemented. Since then the showcasing of the box selection functionality has changed into the marked objects turning into a lighter version of the primary purple color with white text (see image 3), therefore a darker palette could again be reinstated. 
+
+<img width="300" alt="markingObjects" src="https://user-images.githubusercontent.com/81613484/168577471-9bdd9330-f931-4634-b8d9-6981ac27889f.png">
+
+> _Image 11: Displaying the new way of displaying the box selection functionality._
+
+
+The newer darker colours were extracted from the _"IBM Color Blind Safe Palette"_ which included colours such as #648fff
+#785ef0, #dc267f, #fe6100, #ffb000, #000000, #ffffff to give a good contrast. The colours chosen from this palette were chosen to correspond to the already lighter version of them (see image 1 and 2). Other palettes that were considred and might be useful to future developers were the _"Wong"_-palette and _"Tol"_-palette.
+
+## Material design
+As of (n.d.) the background colour contrast according to material design has been incorporated into the diagram pages, specifically the white text over the background colours #DC267F and #000000 is being fully supported. This change addresses a note logged in 2022-05-16 which stated that these changes were not incorporated before. 
+
+Now:
+ 
+![image](https://github.com/user-attachments/assets/7c444719-d162-4d4f-8b45-97b772a6d3de)
+>_Image 12: Displays the white text over the background colour #000000 
+
+![image](https://github.com/user-attachments/assets/fd295623-47a3-4510-9e89-21c757191fc2)
+>_Image 13: Displays the white text over the background colour #DC267F
+
+
+***
+
+
+# Options panel - No selected object
 The options panel is the yellow bar sticking out at the right side of the screen. It exhibits all of the available options. The property-box inside of the panel changes based on which object alternatively functionality is selected (_see section toolbar for more information on single objects/functionality_). However, if nothing is selected it exhibits options for the diagram such as:
 
 
@@ -190,7 +243,7 @@ The grid button puts a grid on the diagram.
 
 <img width="607" alt="grid" src="https://user-images.githubusercontent.com/81613484/168629368-75209cf7-234b-486a-8e11-606898b8ba73.png">
 
-> _Image 9: Showcases the grid._
+> _Image 14: Showcases the grid._
 
 ### - Snap to grid
 This feature allows for the objects to  be moved by snapping to the grid boxes.
@@ -201,15 +254,16 @@ Adds/removes the ruler attached to the diagram
 
 <img width="532" alt="ruler" src="https://user-images.githubusercontent.com/81613484/168629858-9074d5bb-7dc7-4e0c-ace4-210bec779761.png">
 
-> _Image 10: Displays the ruler._
+> _Image 15: Displays the ruler._
 
 
 ### - A4 template
 Adds/removes an A4-sized paper to the diagram which can be placed vertically/portrait or horizontally/landscape. 
 
-<img width="386" alt="a4" src="https://user-images.githubusercontent.com/81613484/168630660-a21174a0-06fb-4e40-afd3-4a930a22b615.png"> 
+<img width="400" alt="Horizontal A4 template is being used" src="https://github.com/user-attachments/assets/3d64eef1-834d-4544-9a5d-3f991cfc2d85">
+<img width="400" alt="Vertical A4 template is being used" src="https://github.com/user-attachments/assets/175a5794-fe23-4cbd-907e-4668f43edbd8">
 
-> _Image 11: Shows the two different A4 template options which pops up after the user has pressed the A4-template button._
+> _Image 16: Shows the two different A4 template options which pops up after the user has pressed the A4-template button._
 
 ### - Example Diagrams
 Allows user to open an example of each of the diagram types (State, IE, UML, and ER). After selecting a type, the user then presses the "Load"-button to open the diagram in the drawing-area.
@@ -217,7 +271,7 @@ Allows user to open an example of each of the diagram types (State, IE, UML, and
 <img width="300" alt="Drop-down showcasing all the available options for the example diagrams" src="https://github.com/user-attachments/assets/51d9eeaa-daab-419a-874f-c4b71bbb8c67"> <br>
 <img width="300" alt="Load-button to load an example diagram" src="https://github.com/user-attachments/assets/11b3289c-c477-4ad2-aa64-79158a517f65">
 
->_Image 12: The options for the example diagrams that the user can select from, and the Load-button._
+>_Image 17: The options for the example diagrams that the user can select from, and the Load-button._
 
 ### - Export
 - With history - Downloads the diagram with history
@@ -243,22 +297,18 @@ Import allows the user to load a diagram file.
 <img width="" alt="" src="https://github.com/user-attachments/assets/cb30869a-aaa5-4925-8bf9-6fa35e19f067"> On the far right side of the zoom-panel is the Zoom Reset. By pressing this, the zoom will go back to the default zoom, which is 1:1.
 
 
-## Buttons
+***
+
+
+# Buttons
 These buttons are placed at the bottom of the diagram (you migh want to adjust the zoom on your overall browser window). 
 <img width="1002" alt="buttons" src="https://user-images.githubusercontent.com/81613484/168631573-a2cb220e-5786-45fc-a658-da42964e59fb.png">
 - Save: Allows the user to save changes and generates a hash code to be able to return to the changes made. _Note that changes must have been made for this feature to work_) where you can copy the receipt to return to your diagram or close the dialog window:
 
 <img width="287" alt="save" src="https://user-images.githubusercontent.com/81613484/168632182-c75798fc-d87d-45eb-b69e-fce47d23190d.png">
 
-> _Image 13: Showcases the dialog box that pops up after the user has pressed save, if changes have been made, otherwise this button is disabled._
+> _Image 18: Showcases the dialog box that pops up after the user has pressed save, if changes have been made, otherwise this button is disabled._
 
 - Reset: Resets all of the changes made and reverts the diagram back to its original form.
 
 - Load: Allows user to load a dugga using the hash code generated from the _"Save"_ button.
-
-
-
-
-
-
-
