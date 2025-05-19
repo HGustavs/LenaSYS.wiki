@@ -7,7 +7,7 @@ The Sequence Diagram Tool is a web-based application that allows users to create
 * Adding and editing actions (send/show data)
 * Adding and editing loops and conditions
 
-The main page with a sequence diagram made in the application:
+_The main page with a sequence diagram made in the application:_
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/efa19d98-6e0b-48ac-95be-8bc53a9d3a90)
 
 # Toolbar for diagram
