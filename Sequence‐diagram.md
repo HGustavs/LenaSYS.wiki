@@ -16,7 +16,7 @@ Documentation: #14243
 
 ## Modes:
 
-### Sequence lifeline (Actor)
+### Sequence Lifeline (Actor)
 <img width="145" alt="toolbar" src="https://github.com/user-attachments/assets/e8127edd-f951-4ad4-8369-e45a17a71204" />
 
 Issue references: #13599 #13773
