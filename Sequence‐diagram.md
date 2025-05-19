@@ -21,13 +21,21 @@ Documentation: #14243
 
 Issue references: #13599 #13773
 
-The Sequence lifeline (Actor) function allows the user to add a Lifeline Actor to the diagram. Sequence lifeline (Actor) is set as a default option in the Sequence Toolbar but can also be selected by hovering over the icon and selecting it from the panel that appears.
+The Sequence Lifeline (Actor) function allows the user to add a Lifeline Actor to the diagram. Sequence Lifeline (Actor) is set as a default option in the Sequence Toolbar but can also be selected by hovering over the icon and selecting it from the panel that appears.
 
-While in pointer mode, click on a Sequence lifeline (Actor) to change its properties in the Options Panel that is positioned at the right side of the screen. Here you can change the name and color of the element. Alterations can be saved either by clicking the Properties’ save button or by pressing enter. Bring to Front/Back allows for the element to be pushed in front of or behind other elements on the diagram grid. A Sequence lifeline (Actor) can also be locked/unlocked to prevent any further relocation of the element.
+While in pointer mode, click on a Sequence Lifeline (Actor) to change its properties in the Options Panel that is positioned at the right side of the screen. Here you can change the name and color of the element. Alterations can be saved either by clicking the Properties’ save button or by pressing enter. Bring to Front/Back allows for the element to be pushed in front of or behind other elements on the diagram grid. A Sequence Lifeline (Actor) can also be locked/unlocked to prevent any further relocation of the element.
 
 
 ![image](https://github.com/user-attachments/assets/71a062df-5e69-4f54-94b7-e214d0eb0ad2)
 
+### Sequence Lifeline (Object)
+
+
+The Sequence Lifeline (Object) function allows the user to add a Lifeline Object to the diagram. Sequence Lifeline (Object) can be selected by hovering over the Sequence Toolbar icon and selecting it from the panel that appears.
+
+While in pointer mode, click on a Sequence Lifeline (Object) to change its properties in the Options Panel that is positioned at the right side of the screen. Here you can change the name and color of the element. Alterations can be saved either by clicking the Properties’ save button or by pressing enter. Bring to Front/Back allows for the element to be pushed in front of or behind other elements on the diagram grid. A Sequence Lifeline (Object) can also be locked/unlocked to prevent any further relocation of the element.
+
+![image](https://github.com/user-attachments/assets/b20a0338-e4f2-4797-b8ed-47621970d91b)
 
 ### Sequence activation
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d9c0fa73-5e99-4b0e-b6d9-ec2297446993)
