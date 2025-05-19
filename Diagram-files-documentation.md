@@ -12,9 +12,11 @@ test
 # Diagram suit
 ## diagram.php
 Responsible for creating the user interface for the diagram in Diagram Dugga.
-The interface consists of a toolbar situated on the left side of the diagram with a range of clickable tools/buttons. The buttons all have unique icons and tooltip decriptions, and when pressed the buttons will call specific functions located in **diagram.js** that influence the diagram in some way. 
+The desktop interface consists of a toolbar situated on the left side of the diagram with a range of clickable tools/buttons. The buttons all have unique icons and tool-tip descriptions, and when pressed the buttons will call specific functions located in **diagram.js** that influence the diagram in some way. 
 This file is also in charge of creating a container where the elements get added to and drawn out on the screen. The elements are initialized in **diagram.js**.
 There is also a options panel on the right side of the screen that similarly to the tollbar have buttons that are clickable.
+
+Then there is also the mobile interface with the same functionality as the desktop just at new locations. Diagram functions are in he bottom menu, while the side menu have the overreaching site functions such as login and load dugga.
 
 ## diagram.js
 This file mainly manages user inputs as well as initializing different properties in the diagram in Diagram Dugga. The user inputs range from keyboard shortcuts for the toolbar buttons and actions on the diagram canvas involving the mouse. Mouse actions such as clicking an element, clicking and dragging an element, etc. More extensive documentation at [Extended documentation diagram.js](https://github.com/HGustavs/LenaSYS/wiki/Extended-documentation-diagram.js).
