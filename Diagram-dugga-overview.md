@@ -92,9 +92,24 @@ The same this applies to the UML Final State - after placing and selecting this 
 The UML Super State allows for one more change in the options-panel. Here, a user can change the name as well as the color of this object.  
 
 ### - Sequence Diagram Entities
+<img width="100" alt="Sequence Diagram Object-selection" src="https://github.com/user-attachments/assets/12267591-f4ae-4e09-aea9-da1f3bfb9ce0"> Hovering over the Sequence Diagram Entities allows the usesr to select the type of entity/object to place in their digram. The user can choose between lifelines for actor or object, activation, or conditions (loops). 
+
+<img width="30" alt="Sequence Lifeline Actor" src="https://github.com/user-attachments/assets/fe45645b-ea89-47e7-a25d-187be568ef1b">
+Placing and selecting the Sequence Lifeline Actor, and then opening the options-panel allows the user to change the name and color of the object. <br>
+
+<img width="30" alt="Sequence Lifeline Object" src="https://github.com/user-attachments/assets/c0b68f9b-6478-41f0-9ce1-36cbef09c859">
+Sequence Lifeline Object have the same options as the lifeline actor. A user can, after placing, selecting, and opening the options-panel change the Lifeline Objects name and color. <br>
+
+<img width="30" alt="Sequence Activation" src="https://github.com/user-attachments/assets/0690e131-d197-4534-b6cb-1830e2a2b904">
+When placing a Sequence Activation, then selecting it, and finally opening the options-panel the user is allowed to change the color of this element. <br>
+
+<img width="30" alt="Sequence Condition" src="https://github.com/user-attachments/assets/d6481b11-e3e0-4216-ac14-21f650a7b779">
+Placing, selecting, and then opening the options-panel for the Sequence Condition allows the user to change the condition and the color of the object.
 
 
 ### - Note object
+<img width="30" alt="Note object" src="https://github.com/user-attachments/assets/f41a2fb2-2ff9-476b-8b69-88d36f8ed817">
+By placing a Note object, the user can add a note to their diagram. When selected and opened in the options-panel, the user can change the text in the note, and change the color. 
 
 
 ### - Camera, Reset view
@@ -102,52 +117,68 @@ The UML Super State allows for one more change in the options-panel. Here, a use
 
 
 ### - Reset Diagram
+<img width="30" alt="Resset Diagram button" src="https://github.com/user-attachments/assets/6d4a48a2-b61a-4e10-8a27-660d34c2185f">
+Resets the diagram to the default state. When doing this all changes are lost, and the diagram goes back to being blank. 
 
 
 ### - Redo
-<img width="22" alt="redo" src="https://user-images.githubusercontent.com/81613484/168622006-f418297b-13e8-4e15-ac4f-f4a12f098070.png"> Redoes the change if a change has been made in the diagram and reverts it.
+<img width="30" alt="redo" src="https://user-images.githubusercontent.com/81613484/168622006-f418297b-13e8-4e15-ac4f-f4a12f098070.png"> Redoes the change if a change has been made in the diagram and reverts it.
 
 
 ### - Undo
-<img width="21" alt="undo" src="https://user-images.githubusercontent.com/81613484/168622077-05e0e453-ff6d-46e6-b2d9-1e9b70b0565b.png"> Undoes the change if a change has been made in the diagram.
+<img width="30" alt="undo" src="https://user-images.githubusercontent.com/81613484/168622077-05e0e453-ff6d-46e6-b2d9-1e9b70b0565b.png"> Undoes the change if a change has been made in the diagram.
 
 
 ### - Replay
-<img width="21" alt="replay" src="https://user-images.githubusercontent.com/81613484/168622133-5c778599-931e-46c5-8f77-d61139c06198.png"> Allows the user to see all their changes in replay like a movie if changes have been made. In this mode there is a button for play/pausing, replaying and exiting out of replay mode (which can also be exited by pressing escape-key).
+<img width="30" alt="replay" src="https://user-images.githubusercontent.com/81613484/168622133-5c778599-931e-46c5-8f77-d61139c06198.png"> Allows the user to see all their changes in replay like a movie if changes have been made. In this mode there is a button for play/pausing, replaying and exiting out of replay mode (which can also be exited by pressing escape-key).
 
 <img width="325" alt="replaymode'" src="https://user-images.githubusercontent.com/81613484/168625882-01dc08a0-729c-4770-9dc1-3a3ca251b081.png">
 
 > _Image 5: Demonstrates the replay mode._
 
 ### - ER-table
-<img width="28" alt="ertable" src="https://user-images.githubusercontent.com/81613484/168622176-a4e49884-99a1-4de0-9980-212d1aeba292.png"> To access this functionality the user must first: 
+<img width="30" alt="ertable" src="https://user-images.githubusercontent.com/81613484/168622176-a4e49884-99a1-4de0-9980-212d1aeba292.png"> To access this functionality the user must first: 
 1. Press an object on the diagram 
 2. Open the options panel
 3. Press the ER-table functionality to toggle between the options in the properties.
 
 <img width="191" alt="er" src="https://user-images.githubusercontent.com/81613484/168624659-6b613365-1664-4748-ac7a-311c689110a8.png">
 
-> _Image 6: Demonstrates the ER-tabloe functionality._
+> _Image 6: Demonstrates the ER-table functionality._
 
 
 ### - Testcase
+<img width="30" alt="Testcase button" src="https://github.com/user-attachments/assets/80e61fb7-db37-43c8-8163-5abf938312e4">
+Testcase is linked to state diagram, and so if the user clicks this without any state diagram objects placed, the options-panel will open and inform the user to place a state diagram object. <br>
+
+If the user has a state diagram object placed before pressing Testcase, the options-panel will open and display to the user how many Initial States, Final States, Super States, SD States, and Lines the diagram has, and will also output which entity leads to what. 
+
+<img width="300" alt="Testcase output" src="https://github.com/user-attachments/assets/9e16ad2a-4996-458e-bddc-491f9d6c20c2">
+
+> _Image 7: Displays the Testcase functionality._
 
 
 ### - Error check
-<img width="29" alt="errorcheck" src="https://user-images.githubusercontent.com/81613484/168622203-df7b6b7d-0c6d-4efb-aef3-c70bc6c466b5.png"> Allows for error checking between ilicit connections. This option can be turned off by the teacher in "Edit dugga" so that the students don't always have access to it but the teacher does. To view this option, log in. 
+<img width="30" alt="errorcheck" src="https://user-images.githubusercontent.com/81613484/168622203-df7b6b7d-0c6d-4efb-aef3-c70bc6c466b5.png"> Allows for error checking between ilicit connections. This option can be turned off by the teacher in "Edit dugga" so that the students don't always have access to it but the teacher does. To view this option, log in. 
 
 <img width="341" alt="error" src="https://user-images.githubusercontent.com/81613484/168625378-24e7127f-4cc3-41ca-8015-8a170f5097b7.png">
 
-> _Image 7: Displays the error check functionality._
+> _Image 8: Displays the error check functionality._
 
 
 ### - Save
+<img width="30" alt="Save button" src="https://github.com/user-attachments/assets/c695fdd3-7df8-42d6-ab2d-16998c6241f2">
+Allows the useer to save a diagram to the last saved file. If there is no previous save-file, the user will be prompted to create a new save-file. 
 
 
 ### - Save As
+<img width="30" alt="Save As button" src="https://github.com/user-attachments/assets/fc143d46-a21e-41d2-9c32-b83232f40e2b">
+Allows the user to save a diagram to a specific file. If the user inputs a name that does not already exist it will create a new file with the inputted name. However, if the user types in a name that aldready exists in the save-files (or is working in an opened file, which automatically has the save-file name in the input field) the user will be propted to confirm if the file should be overwritten or not. If confirmed the file will be overwritten and the current version is saved to the file. 
 
 
 ### - Load
+<img width="30" alt="Load button" src="https://github.com/user-attachments/assets/c9a803ee-5e75-4c07-8aec-32cf9beadd66">
+Allows a user to open a previously saved file to continue working on it. If there is no file, the pop-up will inform the user that no file could be found. 
 
 
 ## Options panel
@@ -159,7 +190,7 @@ The grid button puts a grid on the diagram.
 
 <img width="607" alt="grid" src="https://user-images.githubusercontent.com/81613484/168629368-75209cf7-234b-486a-8e11-606898b8ba73.png">
 
-> _Image 8: Showcases the grid._
+> _Image 9: Showcases the grid._
 
 ### - Snap to grid
 This feature allows for the objects to  be moved by snapping to the grid boxes.
@@ -170,7 +201,7 @@ Adds/removes the ruler attached to the diagram
 
 <img width="532" alt="ruler" src="https://user-images.githubusercontent.com/81613484/168629858-9074d5bb-7dc7-4e0c-ace4-210bec779761.png">
 
-> _Image 9: Displays the ruler._
+> _Image 10: Displays the ruler._
 
 
 ### - A4 template
@@ -178,8 +209,15 @@ Adds/removes an A4-sized paper to the diagram which can be placed vertically/por
 
 <img width="386" alt="a4" src="https://user-images.githubusercontent.com/81613484/168630660-a21174a0-06fb-4e40-afd3-4a930a22b615.png"> 
 
-> _Image 10: Shows the two different A4 template options which pops up after the user has pressed the A4-template button._
+> _Image 11: Shows the two different A4 template options which pops up after the user has pressed the A4-template button._
 
+### - Example Diagrams
+Allows user to open an example of each of the diagram types (State, IE, UML, and ER). After selecting a type, the user then presses the "Load"-button to open the diagram in the drawing-area.
+
+<img width="300" alt="Drop-down showcasing all the available options for the example diagrams" src="https://github.com/user-attachments/assets/51d9eeaa-daab-419a-874f-c4b71bbb8c67"> <br>
+<img width="300" alt="Load-button to load an example diagram" src="https://github.com/user-attachments/assets/11b3289c-c477-4ad2-aa64-79158a517f65">
+
+>_Image 12: The options for the example diagrams that the user can select from, and the Load-button._
 
 ### - Export
 - With history - Downloads the diagram with history
@@ -189,6 +227,20 @@ Adds/removes an A4-sized paper to the diagram which can be placed vertically/por
 ### - Import 
 Import allows the user to load a diagram file.
 
+## Zooming
+<img width="100" alt="Zooming-panel in the bottom left of the drawing-area" src="https://github.com/user-attachments/assets/5ff2ae15-5f93-4fb9-a94d-c3473731891c"> To zoom in or out there is a small panel in the bottom left of the drawing-area that contains all options for zooming. 
+
+### - Zoom-Ratio
+<img width="" alt="" src="https://github.com/user-attachments/assets/5d124123-4d2a-4856-b886-066105285dcb"> On the very left side of the zoom-panel, the user can see the current zoom-ratio. If the user zooms in it canges to, for example, 1.25X. <br>
+
+### - Zoom In
+<img width="" alt="" src="https://github.com/user-attachments/assets/fe68db95-dea8-4672-a8cb-538909d01de0"> To the right of the zoom-ratio, the zoom-in button is located. Pressing this will zoom in, maximum 2.0x, on the diagram. <br>
+
+### - Zoom Out
+<img width="" alt="" src="https://github.com/user-attachments/assets/3e1c3cba-638f-4fe2-8591-1d7a0e35b642"> Right beside the zoom-in button is the xzoom-out button. By pressing this the user can zoom out, maximum 0.25x, on the diagram. <br>
+
+### - Zoom Reset
+<img width="" alt="" src="https://github.com/user-attachments/assets/cb30869a-aaa5-4925-8bf9-6fa35e19f067"> On the far right side of the zoom-panel is the Zoom Reset. By pressing this, the zoom will go back to the default zoom, which is 1:1.
 
 
 ## Buttons
@@ -198,7 +250,7 @@ These buttons are placed at the bottom of the diagram (you migh want to adjust t
 
 <img width="287" alt="save" src="https://user-images.githubusercontent.com/81613484/168632182-c75798fc-d87d-45eb-b69e-fce47d23190d.png">
 
-> _Image 11: Showcases the dialog box that pops up after the user has pressed save, if changes have been made, otherwise this button is disabled._
+> _Image 13: Showcases the dialog box that pops up after the user has pressed save, if changes have been made, otherwise this button is disabled._
 
 - Reset: Resets all of the changes made and reverts the diagram back to its original form.
 
