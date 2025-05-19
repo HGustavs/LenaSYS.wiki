@@ -6,6 +6,10 @@ The UML/Class diagram tool is used to create and manipulate UML and Class diagra
 * Adding and editing UML related objects
 * Use pre-created frameworks for Class diagrams
 * Import/Export diagrams
+* Place and move elements using drag-and-drop
+* Snap objects to align automatically (especially useful for Sequence Diagrams)
+* Change layer order with "Bring to Front" and "Send to Back" buttons
+(Main file: DuggaSys/diagram.php)
 
 Original issue reference: #11248
 
@@ -14,6 +18,8 @@ Original issue reference: #11248
 
 
 # UML / Class diagram toolbar options
+
+The UML/Class diagram toolbar provides several tools that let you build and customize your diagrams. Below are the main options and what they do, with examples and images to help you understand how they work.
 
 ## UML Class
 This function is used to create a class/entity for a class diagram with a preset structure that contains attributes and function seperatly. Image 2 and 3 shows how a UML class can be created in the diagram.php file below.
