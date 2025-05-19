@@ -9,7 +9,7 @@ As new developers take over the project a lot of the functionality might not be 
 
 
 ## "General information" & "Instructions"
-General information- and Instructions panel are a way to showcase general information about the dugga and the instructions on how to solve it. These panels are toggleable and may be hidden by pressing the grey panel with the arrow if the student would like the extra space. To upload a diagram dugga or change these descriptions a file may be uploaded by being logged in as a teacher. By going to Edit dugga --> choose Diagram dugga and click the pen on the left side of the row, a file can be chosen from the dropdown under respective heading.
+The General information- and Instructions panel are a way to showcase general information about the dugga and the instructions on how to solve it. These panels are toggleable and may be hidden by pressing the grey panel with the arrow if the student would like the extra space. To upload a diagram dugga or change these descriptions a file may be uploaded by being logged in as a teacher. After logging in, the course that the dugga belongs to has to be selected. From there select "Show tests" in the menu at the top, find the dugga to edit from the list, click the pen-icon on the same row as the dugga, and choose a file in the dropdown under the respective headings.
 
 <img width="960" alt="showTest" src="https://user-images.githubusercontent.com/81613484/168600833-a5a1a625-3c66-48d9-9d49-717dd830c52d.png">
 
