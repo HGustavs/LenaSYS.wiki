@@ -29,7 +29,7 @@ While in pointer mode, click on a Sequence Lifeline (Actor) to change its proper
 ![image](https://github.com/user-attachments/assets/71a062df-5e69-4f54-94b7-e214d0eb0ad2)
 
 ### Sequence Lifeline (Object)
-
+<img width="144" alt="toolbar2" src="https://github.com/user-attachments/assets/1d5cd88a-7702-4814-822f-140dd42b8d10" />
 
 The Sequence Lifeline (Object) function allows the user to add a Lifeline Object to the diagram. Sequence Lifeline (Object) can be selected by hovering over the Sequence Toolbar icon and selecting it from the panel that appears.
 
