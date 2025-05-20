@@ -7,64 +7,119 @@ The State-diagram tool is a web based tool giving users the ability to create an
 * Adding and editing states
 * Adding and editing initial/start nodes, final/end nodes and super state
 * Adding and editing transition between states
+* Adding and editing the lock color
+* Changing layer order with "Bring to Front" and "Send to Back" buttons
+* Adding colors for State elements
+
+![state diagram](https://github.com/user-attachments/assets/a4df9d9e-f06d-49e7-a016-430b7805f766)
+Figure 1: 
+
 
 # Toolbar for diagram
 
 ## Modes:
 
 ### State-Chart states
+Figure 2,3 shows what happens when a state is selected and place on the canvas
 
-The toolbar on the left-hand side has many different features that can be used to create
-state-chart diagrams. To get a state you press and hold on the ER entity icon represented by a big square. That will create a pop out menu that includes State-chart states. 
+This toolbar is used to create a state in the state-chart. Each state shows its Name in the top section and an optional do: action below.
+![toolbar selection](https://github.com/user-attachments/assets/75405d91-a9cc-4d49-ba72-654a9428f4d4)
+figure 2:
 
-![Skärmbild 2024-04-03 113324](https://github.com/HGustavs/LenaSYS/assets/129264882/23ee0940-e09a-45a7-b6d6-d05b43800a74)
+To get or create the State-Chart, you select the fourth option which is State-Chart diagram, after selected the state can be placed on the canvas using the mouse
+![state on canvas](https://github.com/user-attachments/assets/075a5758-21f8-4684-b993-28590b935988)
+figure 3:
 
 Issue related to the creation of state-diagram state:
 [#13074](https://github.com/HGustavs/LenaSYS/issues/13074)
 
-By double clicking a state or using the "o" key shortcut and clicking on the element. Or clicking on the "option" tab on the right side of the window, then the "options" panel pops out from the right side of the screen. This panel allows for editing of the Name, attributes and the color of the state. The panel also includes 2 buttons, one of witch a used to save the edited name, attributes and color. And the other button is used to lock the states position in the diagram and stops it from being moved until it is unlocked with the same button. 
+After you double-click a state, an options panel appears on the right.
+The state chart let you drag its corners to resize it, or click and drag anywhere inside to move it around the canvas.
+In the panel you can edit the state’s Name, Attributes, and Color.
+Below those fields are four buttons:
 
-![Skärmbild 2024-04-04 142931](https://github.com/HGustavs/LenaSYS/assets/129264882/1acdf830-aaa2-4298-9c21-926da9a20161)
+Save – applies your edits.
 
+Lock – prevents the state from being moved or resized until you unlock it again.
 
+Bring to Front – moves the state above any overlapping shapes.
 
-The panel also allows the user to transform the selected element into one of 4 options. A UML class element, a ER entity, an IE entity or a state.
+Send to Back – moves the state behind overlapping shapes.
+![image](https://github.com/user-attachments/assets/9d5133c2-d429-428d-aaea-cad72834954c)
+figure 4:
 
-![Skärmbild 2024-04-04 155545](https://github.com/HGustavs/LenaSYS/assets/129264882/cdc85207-f3a9-4711-84e3-ec8d8c5413ad)
+That dropdown under Example diagrams lets you switch between different diagram types:
 
+Empty board gives you a blank slate
 
+State chart diagrams loads a sample state-machine
+
+IE diagrams, UML diagrams, and ER diagrams each load their respective example
+
+Once selected one, hit the Load button and that template appears on the page.
+![options](https://github.com/user-attachments/assets/4ce28f8a-5b2f-4531-881a-f2bf571f7b1f)
+![the state loaded](https://github.com/user-attachments/assets/b4cfb634-e154-48e8-a741-db73d04ef887)
+figure 5:
+
+The little padlock always appears regardless of your state’s fill color. That way it remains legible whether the state is in light mode, dark mode.
+![lock with color](https://github.com/user-attachments/assets/39151329-a17d-4032-b61a-17b0017919f5)
+figure 6:
 
 ### State elements
 
-To create an initial state, a final state or a super state you press and hold the initial state icon represented by a white circle. 
-
+To get or create an initial state, a final state or a super state, you select one of the three icons, after selected the icon can be placed on the canvas using the mouse.
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
+figure 7:
 
 Issue related to the creation of popout menu:
 [#13607](https://github.com/HGustavs/LenaSYS/issues/13607)
-
 Issue related to the creation of Super state:
 [#13593](https://github.com/HGustavs/LenaSYS/pull/13593)
 
-Just like with the regular states, you can double click these elements or clicking on the key "o" and clicking the element or clicking on the "option" tab on the right side of the window, to get the "option" menu. But with the initial state and the final state the options only include picking a color for the element and the two buttons "save" and "lock" with the same functionality that they have with the regular state.
-
-![Skärmbild 2024-04-04 161347](https://github.com/HGustavs/LenaSYS/assets/129264882/9619e700-55d7-4111-89a0-c58037d70d70)
-
-While with the super state you also get the option to rename the element as well as the same color, save and lock options.
-
-
-![Skärmbild 2024-04-04 161730](https://github.com/HGustavs/LenaSYS/assets/129264882/4c7a9d0c-204b-4e44-9486-f781c6ea76b2)
-
-
 ### State transition
-
-The "line" functionality in the toolbar on the left-hand side is used to create arrows/lines between the different state-chart elements.
 
 ![Skärmbild 2024-04-04 162046](https://github.com/HGustavs/LenaSYS/assets/129264882/c1fbeaaf-da62-4ddb-8f2a-91abe9088235)
 
-By double clicking the lines or clicking on the key "o" and clicking the line or clicking on the "option" tab on the right side of the window, you get the same "option" menu. But with the lines the options include "Label" where you can ad a label and decide if the arrow should represent an "include" relation between the different elements. You also get "Cardinalities" option where you can set the "start" and/or "end" cardinalities of the line. You also get the "icon" option to pick at what end the line should have arrows. As well as a "Line type" option to decide if the line should go straight from one element to the next or if it should be segmented to follow the grid of the diagram. And lastly you have the usual "save" button to confirm the changes made.
+The "line" functionality in the toolbar on the left-hand side is used to create arrows/lines between the different state-chart elements.
 
-![Skärmbild 2024-04-04 162759](https://github.com/HGustavs/LenaSYS/assets/129264882/a1f12490-22d9-4241-bd1a-a586c947f987)
+what changed in the options panel for that particular transition is: 
+
+Cardinalities section removed
+
+This picture shows two text boxes, “Start” and “End,” under a Cardinalities heading.
+![image](https://github.com/user-attachments/assets/0e3309ed-a325-4a82-a4bd-169970a6a147)
+figure 8: "before"
+
+This picture shows that those inputs are gone, they were only relevant for regular state-to-state relations, not for the initial-to-final connector.
+![image](https://github.com/user-attachments/assets/0741728e-9184-4c87-ac36-762ad21de4ca)
+figure 9: "after"
+
+
+To create these states, you choose one of the state-chart options (initial or final) from the toolbar. Once selected, you can place it anywhere on the page using the mouse.
+The only change in the options panel is the addition of two buttons—“Bring to Front” and “Send to Back.” Everything else remains exactly the same.
+
+New Layering Controls
+
+Bring to Front: Moves the selected state above all other elements, so it isn’t hidden behind anything.
+
+Send to Back: Pushes the selected state underneath everything else on the canvas
+![image](https://github.com/user-attachments/assets/48ed504c-9341-41db-80ff-f61c70cb591b)
+![image](https://github.com/user-attachments/assets/4526f8f3-ac27-4aa3-9aae-a1e10878fb77)
+figure 19:
+
+You start by choosing the “Super State” tool from the left-hand toolbar.
+Then click on the canvas to place a new super-state box.
+
+Options Panel:
+On the right, the Properties panel lets you edit the Name and Color of the super-state.
+Save applies any changes immediately.
+
+New Layer Controls:
+Bring to Front pushes this state above all other elements.
+Send to Back sends it underneath everything else.
+
+![image](https://github.com/user-attachments/assets/c4b80bca-5c91-4542-a5b2-34d799fc4ddb)
+figure 20:
 
 Issue relating to implementation of labels on lines between states:
 https://github.com/HGustavs/LenaSYS/pull/13352
