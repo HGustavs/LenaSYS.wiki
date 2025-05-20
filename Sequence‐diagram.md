@@ -70,13 +70,11 @@ If two or more alternatives/conditions are written the Condition box becomes an 
 
 Issue reference: #10229
 
-Line function allows the user to add lines between different elements. The lines represent in the sequence diagram different messages between the lifelines. The lines need to be connected to elements and can't float freely. To place a line the user press on the line icon in the toolbar and clicks on the two elements the line should be attached to. 
+The Line function allows the user to add lines between different elements. Within the Sequence Diagram the Lines represent different messages being sent between the Lifelines. The Lines need to be connected to Activation elements and can't float freely. To place a line the user presses on the Line icon in the Toolbar and clicks on the two elements the line should be attached to. 
 
-
-The lines length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options panel. Properties kinds can be: Normal, Double or Recursive and for label a button to add the text string "<<include>>" or a text field to add user input. Cardinalities have each side a text field for user inputs and dropdown menu with icons for each line pointer. Icons list: None, Arrow, Triangle, Black_Triangle, White_Diamond, Black_Diamond, 0-M, 0-1, 1, 1!, 1-M, M, Weak.    
+The line's length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options Panel. Properties' kind can be either Normal or Dashed and a label can be added to the Line. The only icon that is allowed for a Sequence Diagram Line is an Arrow. If the user clicks an Activation element to draw a Line and then re-clicks that same element the Line will automatically become recursive with an added arrow.
  
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/57b45561-f0f7-4fdb-bdc4-c31dbe88c059)
-
+![image](https://github.com/user-attachments/assets/3543afe5-1524-49e6-bcc1-d21d4ef58eb5)
 
 ### Message
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/334158b8-9ddd-436f-bdb6-8fad2da36291)
