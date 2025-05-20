@@ -91,7 +91,7 @@ To represent a reply message the icon "Arrow" can be used. Note that the line ca
 
 ## Save/Load
 ### Save current diagram
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/24cbf801-8ba8-4366-843c-b6c006bf07f2)
+![image](https://github.com/user-attachments/assets/0d25598a-7ad3-4ef1-be7b-ea2c33f71e67)
 
 To save a diagram the user clicks on "Save current diagram". In the table that appears a name is required in the text field and after "Save" button is clicked the diagram will be saved.
 
@@ -102,8 +102,7 @@ To save a diagram the user clicks on "Save current diagram". In the table that a
 
 To load a diagram the user click on "Load diagram". In the table that appears every row represents a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it.
 
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/50cf0f1f-c1a6-4046-a061-6ccbf0805c58)
-
+![image](https://github.com/user-attachments/assets/3ed8e427-2689-4b4b-849e-3842de50cd38)
 
 ## Current Functions (Duggasys/diagram.php)
 
