@@ -94,7 +94,7 @@ This picture shows two text boxes, “Start” and “End,” under a Cardinalit
 ![image](https://github.com/user-attachments/assets/0e3309ed-a325-4a82-a4bd-169970a6a147)
 figure 8: "before"
 
-This picture shows that those inputs are gone, they were only relevant for regular state-to-state relations, not for the initial-to-final connector.
+The picture below shows that those inputs are gone, they were only relevant for regular state-to-state relations, not for the initial-to-final connector.
 ![image](https://github.com/user-attachments/assets/0741728e-9184-4c87-ac36-762ad21de4ca)
 figure 9: "after"
 
