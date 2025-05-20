@@ -42,10 +42,10 @@ While in pointer mode, click on a Sequence Lifeline (Object) to change its prope
 
 Issue references: #13604 #13824
 
-Sequence activation function allows the user to add activation boxes to the diagram. The boxes make it possible to draw lines sending messages between the sequence lifelines. Sequence activation is not set to default but can be selected by long-pressing and picking the sequence activation square. 
+The Sequence Activation function allows the user to add activation boxes to the diagram. The boxes make it possible to draw lines sending messages between the Sequence Lifelines. Sequence Activation is not set to default but can be selected by hovering over the Sequence Toolbar icon and selecting it from the panel that appears.
 
 
-By single clicking you get the ability to change the size of the activation box. By double clicking you can change the property color and also save or lock the element.
+By clicking the Activation element you get the ability to change the size of the Activation box. When targeted the Options Panel permits change to the property's color, to change its layer to front or back, to lock/unlock its placement and to save these changes.
 
 ![image](https://github.com/user-attachments/assets/955a267e-a4f6-4705-8bbc-d96fe319da81)
 
