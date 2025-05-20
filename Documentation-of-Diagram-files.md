@@ -241,141 +241,57 @@ A utility function to select all elements and lines in the diagram, facilitating
 Functions to clear the selection context or "ghost" previews, resetting the interaction state to a default without any selection or pending creation actions.
 
 # Helper Functions
-## Coordinate Conversion
-### screenToDiagramCoordinates
-Converts screen pixel coordinates to diagram-specific coordinates, accommodating for the current zoom level and scroll position. This is crucial for accurately placing and interacting with diagram elements based on mouse input.
+| Category                           | Function                         | What it does                                                                                                                                                                                                                                        |
+|------------------------------------|----------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Coordinate Conversion              | `screenToDiagramCoordinates`     | Converts screen pixel coordinates to diagram-specific coordinates, accommodating for the current zoom level and scroll position. This is crucial for accurately placing and interacting with diagram elements based on mouse input.                |
+| Enum and Type Checks               | `enumContainsPropertyValue`      | Checks if a given value exists within an enumeration, allowing for type-safe operations and checks within the tool.                                                                                                                                |
+| Geometric Calculations             | `getPoint`                       | Constructs a point object from x and y coordinates, useful for various geometric calculations.                                                                                                                                                     |
+| Geometric Calculations             | `getRectFromPoints`              | Generates a rectangle object given the top-left and bottom-right points.                                                                                                                                                                            |
+| Geometric Calculations             | `getRectFromElement`             | Creates a rectangle from a diagram element, taking into account the element's position and dimensions.                                                                                                                                              |
+| Geometric Calculations             | `rectsIntersect`                 | Determines if two rectangles intersect, a common operation for detecting collisions and overlaps in the diagram space.                                                                                                                             |
+| Diagram Element and Line Interactions | `setPos`                       | Moves a set of objects by a specified distance, updating their positions in the diagram. This function can respect grid snapping settings and checks for potential overlaps to prevent elements from being placed too closely together.           |
+| Diagram Element and Line Interactions | `isKeybindValid`              | Checks if a key event matches a specific keybinding, taking into account modifiers like Ctrl or Alt. This is used for handling keyboard shortcuts.                                                                                                 |
+| Diagram Element and Line Interactions | `findUMLEntityFromLine , findUMLInheritanceFromLine, findEntityFromLine, findAttributeFromLine`  | These functions search for specific types of entities or attributes connected by a line, facilitating operations like identifying relationships in entity-relationship diagrams or inheritance in UML class diagrams.                                                                                                              |
+| File Handling                      | `getExtension`                   | Extracts the file extension from a filename string, useful for handling file uploads or downloads within the application.                                                                                                                          |
+| Collision and Overlap Detection    | `entityIsOverlapping`            | Checks if placing an entity at a given position would result in overlapping with any existing diagram elements. This is critical for ensuring that diagram elements don’t visually intersect in an unintended manner.                                   |
 
-## Enum and Type Checks
-### enumContainsPropertyValue
-Checks if a given value exists within an enumeration, allowing for type-safe operations and checks within the tool.
-
-## Geometric Calculations
-### getPoint
-Constructs a point object from x and y coordinates, useful for various geometric calculations.
-
-### getRectFromPoints
-Generates a rectangle object given the top-left and bottom-right points. This can be used for bounding box calculations among other things.
-
-### getRectFromElement
-Creates a rectangle from a diagram element, taking into account the element's position and dimensions.
-
-### rectsIntersect
-Determines if two rectangles intersect, a common operation for detecting collisions and overlaps in the diagram space.
-
-## Diagram Element and Line Interactions
-### setPos
-Moves a set of objects by a specified distance, updating their positions in the diagram. This function can respect grid snapping settings and checks for potential overlaps to prevent elements from being placed too closely together.
-
-### isKeybindValid
-Checks if a key event matches a specific keybinding, taking into account modifiers like Ctrl or Alt. This is used for handling keyboard shortcuts.
-
-### findUMLEntityFromLine, findUMLInheritanceFromLine, findEntityFromLine, findAttributeFromLine
-These functions search for specific types of entities or attributes connected by a line, facilitating operations like identifying relationships in entity-relationship diagrams or inheritance in UML class diagrams.
-
-## File Handling
-### getExtension
-Extracts the file extension from a filename string, useful for handling file uploads or downloads within the application.
-
-## Collision and Overlap Detection
-### entityIsOverlapping
-Checks if placing an entity at a given position would result in overlapping with any existing diagram elements. This is critical for ensuring that diagram elements don’t visually intersect in an unintended manner.
 
 # Mouse Mode Functions (As of April 22 2025)
-## Mouse Mode Management
-### setMouseMode
-Switches the current mouse mode to one of the predefined modes, such as pointer, element placement, edge creation, or box selection, allowing for different interactions with the diagram based on the selected mode.
+| Category                   | Function                                                              | What it does                                                                                                                       |
+|----------------------------|-----------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
+| Mouse Mode Management      | `setMouseMode`                                                        | Switches the current mouse mode to one of the predefined modes, such as pointer, element placement, edge creation, or box selection, allowing for different interactions with the diagram based on the selected mode. |
+| Mouse Mode Management      | `setContainerStyles`                                                  | Adjusts the cursor style on the diagram canvas to reflect the current mouse mode, providing visual feedback to the user about the available interaction. |
+| Mouse Mode Management      | `onMouseModeEnabled`, `onMouseModeDisabled`                           | These functions handle the setup and teardown actions when switching between mouse modes, ensuring the interface reflects the current state accurately. This includes activating or deactivating visual cues like ghost elements or selection boxes. |
+| Box Selection              | `boxSelect_Start`, `boxSelect_Update`, `boxSelect_End`               | Control the lifecycle of a box selection operation, from initiation, dynamic resizing based on mouse movement, to completion. These functions manage the selection of elements and connections within the defined box area. |
+| Box Selection              | `boxSelect_Draw`                                                      | Renders the visual representation of the selection box on the diagram canvas, updating its size and position in real-time as the user drags the mouse. |
+| Box Selection              | `getElementsInsideCoordinateBox`, `getLinesInsideCoordinateBox`       | Determine which diagram elements and lines are contained within the selection box, marking them as selected.                          |
+| Box Selection              | `lineIsInsideRect`, `intersectsBox`                                   | Provide geometric calculations to support selection logic, determining whether lines fall entirely within the selection box or intersect its boundaries. |
+| Utility Functions          | `calculateDeltaExceeded`                                              | Checks if the mouse has moved beyond a certain threshold from its original position, used to differentiate between a click and a drag operation. |
+| Utility Functions          | `intersectsLine`                                                      | Determines if two line segments intersect, a utility function that can support various geometric calculations in the tool.          |
 
-### setContainerStyles
-Adjusts the cursor style on the diagram canvas to reflect the current mouse mode, providing visual feedback to the user about the available interaction.
-
-### onMouseModeEnabled and onMouseModeDisabled
-These functions handle the setup and teardown actions when switching between mouse modes, ensuring the interface reflects the current state accurately. This includes activating or deactivating visual cues like ghost elements or selection boxes.
-
-## Box Selection
-### boxSelect_Start, boxSelect_Update, and boxSelect_End
-Control the lifecycle of a box selection operation, from initiation, dynamic resizing based on mouse movement, to completion. These functions manage the selection of elements and connections within the defined box area.
-
-### boxSelect_Draw
-Renders the visual representation of the selection box on the diagram canvas, updating its size and position in real-time as the user drags the mouse.
-
-### getElementsInsideCoordinateBox and getLinesInsideCoordinateBox
-Determine which diagram elements and lines are contained within the selection box, marking them as selected.
-
-### lineIsInsideRect and intersectsBox
-Provide geometric calculations to support selection logic, determining whether lines fall entirely within the selection box or intersect its boundaries.
-
-## Utility Functions
-### calculateDeltaExceeded
-Checks if the mouse has moved beyond a certain threshold from its original position, used to differentiate between a click and a drag operation.
-
-### intersectsLine
-Determines if two line segments intersect, a utility function that can support various geometric calculations in the tool.
 
 # GUI (As of April 22 2025)
-## State Diagram Information Generation 
-### generateStateDiagramInfo
-Analyzes the diagram's state elements, such as initial, final, super states, and connections, to generate a textual representation of the state diagram.
+| Category                               | Function                                                              | What it does                                                                                                                                                                                                                                                                                                                                                          |
+|----------------------------------------|-----------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| State Diagram Information Generation   | `generateStateDiagramInfo`                                            | Analyzes the diagram's state elements, such as initial, final, super states, and connections, to generate a textual representation of the state diagram.                                                                                                                                                                                                                 |
+| Diagram Interaction Controls           | `toggleDiagramDropdown`, `toggleStepForward`, `toggleStepBack`, `toggleEntityLocked`, `toggleGrid`, `toggleDarkmode`, `toggleReplay` | Functions like toggleDiagramDropdown, toggleStepForward, toggleStepBack, toggleEntityLocked, toggleGrid, toggleDarkmode, and toggleReplay provide the user with the ability to modify the viewing and interaction modes of the diagram. This includes toggling between different diagram types, stepping through undo/redo history, locking entities to prevent movement, switching grid visibility, toggling dark mode, and enabling a replay mode that shows the history of diagram changes. |
+| ER Table Generation                    | `generateErTableString`                                               | Compiles an ER table from the entities, attributes, and relations defined in an ER diagram. This function categorizes elements as either strong or weak entities, identifies relationships, and formats the information into a string that represents the ER table.                                                                                                      |
+| Diagram Configuration and Aesthetics   | `toggleA4Template`, `toggleErrorCheck`, `toggleSnapToGrid`             | Functions such as toggleA4Template, toggleErrorCheck, and toggleSnapToGrid allow users to adjust the layout and settings of the diagram. These include toggling an A4 paper template overlay, enabling/disabling error checking, and toggling snap-to-grid functionality.                                                                                                  |
+| Utility Functions                      | `formatERStrongEntities`, `formatERWeakEntities`                       | Utility functions like formatERStrongEntities and formatERWeakEntities help in organizing the data from the ER diagram into a structured format for further processing or display. Event listeners and conditional checks are used extensively to respond to user actions and adjust the tool's settings or display messages accordingly.                              |
+| Interactive Diagram Editing Tools      | `toggleRuler`                                                         | Toggles the visibility and position of a ruler overlay within the diagram editor. It visually indicates whether the ruler is active by changing the toggle button's color and style.                                                                                                                                                                                    |
+| Element Placement and Interaction      | `setElementPlacementType`                                             | Sets the type of diagram element to be placed next, allowing for dynamic switching between different kinds of diagrammatic representations (e.g., entities, relationships).                                                                                                                                                                                             |
+| Element Placement and Interaction      | `holdPlacementButtonDown`, `holdPlacementButtonUp`                     | These functions work together to detect a prolonged mouse button press on an element placement button, triggering the display of a sub-toolbar for more detailed element type selections.                                                                                                                                                                              |
+| Element Placement and Interaction      | `togglePlacementTypeBox`                                              | Toggles the visibility of a sub-toolbar containing different diagram element types, enhancing the user interface by providing more granular control over element selection.                                                                                                                                                                                            |
+| Zooming and Viewing Adjustments        | `zoomin`, `zoomout`                                                   | Control the zoom level of the diagram view, optionally centering the zoom on the cursor's position to facilitate detailed editing.                                                                                                                                                                                                                                     |
+| Zooming and Viewing Adjustments        | `zoomreset`                                                           | Resets the zoom level to default, providing a quick way for users to return to a standard view of their diagram.                                                                                                                                                                                                                                                     |
+| Zooming and Viewing Adjustments        | `zoomCenter`                                                          | Zooms the view to a specific diagram center, adjusting the view to focus on a particular area of interest.                                                                                                                                                                                                                                                            |
+| User Interface Updates and Property Editing | `generateContextProperties`                                       | Dynamically generates a properties panel based on the current selection within the diagram, allowing for real-time editing of element attributes.                                                                                                                                                                                                                       |
+| User Interface Updates and Property Editing | `toggleOptionsPane`                                               | Manages the visibility of an options pane, enabling users to show or hide additional tools and settings.                                                                                                                                                                                                                                                               |
+| Diagram Interaction Feedback           | `displayMessage`                                                      | Shows temporary, auto-dismissing messages to the user, providing feedback or alerts within the diagram editor.                                                                                                                                                                                                                                                         |
+| Color Selection and Customization      | `toggleColorMenu`, `setElementColors`                                  | These functions enable users to change the color of diagram elements, offering a color selection menu for customization.                                                                                                                                                                                                                                              |
+| Diagram Grid and Paper Size Management | `updateGridSize`, `updateA4Size`                                       | Adjust the visual representation of the diagram's grid and the A4 paper outline in response to zoom level changes, maintaining a consistent and accurate workspace.                                                                                                                                                                                                    |
+| Utility and Miscellaneous              | `multipleColorsTest`                                                  | Checks for color consistency among selected elements, providing feedback when multiple colors are present, thus enhancing the user's awareness of selection diversity.                                                                                                                                                                                                   |
 
-## Diagram Interaction Controls
-Functions like ``toggleDiagramDropdown``, ``toggleStepForward``, ``toggleStepBack``, ``toggleEntityLocked``, ``toggleGrid``, ``toggleDarkmode``, and ``toggleReplay`` provide the user with the ability to modify the viewing and interaction modes of the diagram. This includes toggling between different diagram types, stepping through undo/redo history, locking entities to prevent movement, switching grid visibility, toggling dark mode, and enabling a replay mode that shows the history of diagram changes.
-
-## ER Table Generation
-### generateErTableString
-Compiles an ER table from the entities, attributes, and relations defined in an ER diagram. This function categorizes elements as either strong or weak entities, identifies relationships, and formats the information into a string that represents the ER table.
-
-## Diagram Configuration and Aesthetics
-Functions such as ``toggleA4Template``, ``toggleErrorCheck``, and ``toggleSnapToGrid`` allow users to adjust the layout and settings of the diagram. These include toggling an A4 paper template overlay, enabling/disabling error checking, and toggling snap-to-grid functionality.
-
-## Utility Functions
-Utility functions like ``formatERStrongEntities`` and ``formatERWeakEntities`` help in organizing the data from the ER diagram into a structured format for further processing or display.
-Event listeners and conditional checks are used extensively to respond to user actions and adjust the tool's settings or display messages accordingly.
-
-## Interactive Diagram Editing Tools
-### toggleRuler
-Toggles the visibility and position of a ruler overlay within the diagram editor. It visually indicates whether the ruler is active by changing the toggle button's color and style.
-
-## Element Placement and Interaction
-### setElementPlacementType
-Sets the type of diagram element to be placed next, allowing for dynamic switching between different kinds of diagrammatic representations (e.g., entities, relationships).
-
-### holdPlacementButtonDown and holdPlacementButtonUp
-These functions work together to detect a prolonged mouse button press on an element placement button, triggering the display of a sub-toolbar for more detailed element type selections.
-
-### togglePlacementTypeBox
-Toggles the visibility of a sub-toolbar containing different diagram element types, enhancing the user interface by providing more granular control over element selection.
-
-## Zooming and Viewing Adjustments
-### zoomin and zoomout
-Control the zoom level of the diagram view, optionally centering the zoom on the cursor's position to facilitate detailed editing.
-
-### zoomreset 
-Resets the zoom level to default, providing a quick way for users to return to a standard view of their diagram.
-
-### zoomCenter
-Zooms the view to a specific diagram center, adjusting the view to focus on a particular area of interest.
-
-## User Interface Updates and Property Editing
-### generateContextProperties
-Dynamically generates a properties panel based on the current selection within the diagram, allowing for real-time editing of element attributes.
-
-### toggleOptionsPane
-Manages the visibility of an options pane, enabling users to show or hide additional tools and settings.
-
-## Diagram Interaction Feedback
-### displayMessage
-Shows temporary, auto-dismissing messages to the user, providing feedback or alerts within the diagram editor.
-
-## Color Selection and Customization
-### toggleColorMenu and setElementColors
-These functions enable users to change the color of diagram elements, offering a color selection menu for customization.
-
-## Diagram Grid and Paper Size Management
-### updateGridSize and updateA4Size
-Adjust the visual representation of the diagram's grid and the A4 paper outline in response to zoom level changes, maintaining a consistent and accurate workspace.
-
-## Utility and Miscellaneous
-### multipleColorsTest
-Checks for color consistency among selected elements, providing feedback when multiple colors are present, thus enhancing the user's awareness of selection diversity.
 
 # Element Calculations (As of April 22 2025)
 | Category                                | Function                    | What it does                                                                                                                                                                                                                                                 |
