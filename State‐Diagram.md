@@ -62,6 +62,7 @@ Once selected one, hit the Load button and that template appears on the page.
 figure 5:
 
 The little padlock always appears regardless of your state’s fill color. That way it remains legible whether the state is in light mode, dark mode.
+
 ![lock with color](https://github.com/user-attachments/assets/39151329-a17d-4032-b61a-17b0017919f5)
 figure 6:
 
