@@ -64,8 +64,7 @@ The size of the sequence condition can be changed by single clicking on the elem
 
 If two or more alternatives/conditions are written the condition box becomes an alt with multiple different branches that can change what actions will take place in the diagram.
 
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/dfcbd5b4-53ff-4bfa-8e1f-c392d38e7870)
-
+![image](https://github.com/user-attachments/assets/ccc34f27-1fc4-4186-91c3-19bc179e42cd)
 
 ### Line
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/3b4ead66-6d82-4c6d-852a-55967f932627)
