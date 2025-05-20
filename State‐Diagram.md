@@ -99,8 +99,8 @@ The picture below shows that those inputs are gone.
 figure 9: "after"
 
 
-To create these states, you choose one of the state-chart options (initial or final) from the toolbar. Once selected, you can place it anywhere on the page using the mouse.
-The only change in the options panel is the addition of two buttons—“Bring to Front” and “Send to Back.” Everything else remains exactly the same.
+To create these states, you choose one of the state chart options (initial or final) from the toolbar. Once selected, you can place it anywhere on the page using the mouse.
+The only change in the options panel is the addition of two buttons“Bring to Front” and “Send to Back.” Everything else remains exactly the same.
 
 New Layering Controls
 
@@ -111,8 +111,8 @@ Send to Back: Pushes the selected state underneath everything else on the canvas
 ![image](https://github.com/user-attachments/assets/4526f8f3-ac27-4aa3-9aae-a1e10878fb77)
 figure 19:
 
-You start by choosing the “Super State” tool from the left-hand toolbar.
-Then click on the canvas to place a new super-state box.
+You start by choosing the “Super State” tool from the left hand toolbar.
+Then click on the canvas to place a new super state box.
 
 Options Panel:
 On the right, the Properties panel lets you edit the Name and Color of the super-state.
