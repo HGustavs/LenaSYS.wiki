@@ -66,8 +66,7 @@ If two or more alternatives/conditions are written the Condition box becomes an 
 ![image](https://github.com/user-attachments/assets/ccc34f27-1fc4-4186-91c3-19bc179e42cd)
 
 ### Line
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/3b4ead66-6d82-4c6d-852a-55967f932627)
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d74cac3f-3b01-4e7b-9214-570f9edd7d03)
+![image](https://github.com/user-attachments/assets/5bd1ee7f-e38a-4964-889c-71732bd9a8a1)
 
 Issue reference: #10229
 
