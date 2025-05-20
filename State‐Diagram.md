@@ -68,9 +68,11 @@ figure 6:
 
 ### State elements
 
-To get or create an initial state, a final state or a super state, you select one of the three icons, after selected the icon can be placed on the canvas using the mouse.
 ![Skärmbild 2024-04-03 112818](https://github.com/HGustavs/LenaSYS/assets/129264882/85a305cd-59c5-4b05-975e-73fddc5ffa50)
 figure 7:
+
+To get or create an initial state, a final state or a super state, you select one of the three icons, after selected the icon can be placed on the canvas using the mouse.
+
 
 Issue related to the creation of popout menu:
 [#13607](https://github.com/HGustavs/LenaSYS/issues/13607)
