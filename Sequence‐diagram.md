@@ -37,8 +37,8 @@ While in pointer mode, click on a Sequence Lifeline (Object) to change its prope
 
 ![image](https://github.com/user-attachments/assets/b20a0338-e4f2-4797-b8ed-47621970d91b)
 
-### Sequence activation
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/d9c0fa73-5e99-4b0e-b6d9-ec2297446993)
+### Sequence Activation
+<img width="144" alt="toolbar3" src="https://github.com/user-attachments/assets/eee14427-ce4b-4f94-8104-6a67992674ba" />
 
 Issue references: #13604 #13824
 
@@ -51,7 +51,7 @@ By single clicking you get the ability to change the size of the activation box.
 
 
 ### Sequence Condition
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/c6d93131-f22a-4efb-a353-9db7b9d5ce8b)
+<img width="143" alt="toolbar4" src="https://github.com/user-attachments/assets/b0ffed47-94b8-4cac-976f-cddab4067843" />
 
 Issue references: #13914
 
