@@ -55,14 +55,13 @@ By clicking the Activation element you get the ability to change the size of the
 
 Issue references: #13914
 
-Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop or have multiple conditions. Sequence condition is not set to default and must be activated in the sequence toolbar.
+The Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A Sequence Condition can be a loop or have multiple if/else-conditions. Sequence Condition is not set to default but can be selected by hovering over the Sequence Toolbar icon and selecting it from the panel that appears.
 
-
-The size of the sequence condition can be changed by single clicking on the element and pull and drag the different sides and the properties can be changed. Type (loop, alt) changes depending how many alternatives the user writes in. Color can be changed and also the element can be saved or locked/unlocked. If only one alternative/condition is written the condition box becomes a loop.  
+The size of the Sequence Condition can be changed by clicking on the element and pull and drag the different sides. Its properties can also be changed. Type (loop, alt) changes depending on how many alternatives the user inputs. Color can be changed and also the element can be saved or brought to front/back and locked/unlocked. If only one alternative/condition is written the Condition box becomes a Loop.  
 
 ![image](https://github.com/user-attachments/assets/786cfad4-5890-42d5-8ad7-d4e6eefd6fb2)
 
-If two or more alternatives/conditions are written the condition box becomes an alt with multiple different branches that can change what actions will take place in the diagram.
+If two or more alternatives/conditions are written the Condition box becomes an Alt with multiple different branches that can change what actions will take place in the diagram.
 
 ![image](https://github.com/user-attachments/assets/ccc34f27-1fc4-4186-91c3-19bc179e42cd)
 
