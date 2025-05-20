@@ -71,7 +71,7 @@ If two or more alternatives/conditions are written the Condition box becomes an 
 
 Issue reference: #10229
 
-Line function allows the user to add lines between different elements. The lines represents in the sequence diagram different messages between the lifelines. The lines need to be connected to elements and can't float freely. To place a line the user press on the line icon in the toolbar and clicks on the two elements the line should be attached too. 
+Line function allows the user to add lines between different elements. The lines represent in the sequence diagram different messages between the lifelines. The lines need to be connected to elements and can't float freely. To place a line the user press on the line icon in the toolbar and clicks on the two elements the line should be attached to. 
 
 
 The lines length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options panel. Properties kinds can be: Normal, Double or Recursive and for label a button to add the text string "<<include>>" or a text field to add user input. Cardinalities have each side a text field for user inputs and dropdown menu with icons for each line pointer. Icons list: None, Arrow, Triangle, Black_Triangle, White_Diamond, Black_Diamond, 0-M, 0-1, 1, 1!, 1-M, M, Weak.    
@@ -82,7 +82,7 @@ The lines length, position and angle is decided by the connected elements. By cl
 ### Message
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/334158b8-9ddd-436f-bdb6-8fad2da36291)
 
-To represent a message the icon "Black_Triangle" can be used on the pointers of the line to show the direction of the message and also a label to show it's content. 
+To represent a message the icon "Black_Triangle" can be used on the pointers of the line to show the direction of the message and also a label to show its content. 
 
 Issue reference: #13226
 
@@ -103,7 +103,7 @@ To save a diagram the user clicks on "Save current diagram". In the table that a
 ### Load diagram
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e5eedea8-03d2-4230-8ad0-93a80160b2fe)
 
-To load a diagram the user click on "Load diagram". In the table that appears every row represent a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it.
+To load a diagram the user click on "Load diagram". In the table that appears every row represents a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/50cf0f1f-c1a6-4046-a061-6ccbf0805c58)
 
