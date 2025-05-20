@@ -72,7 +72,7 @@ Issue reference: #10229
 
 The Line function allows the user to add lines between different elements. Within the Sequence Diagram the Lines represent different messages being sent between the Lifelines. The Lines need to be connected to Activation elements and can't float freely. To place a line the user presses on the Line icon in the Toolbar and clicks on the two elements the line should be attached to. 
 
-The line's length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options Panel. Properties' kind can be either Normal or Dashed and a label can be added to the Line. The only icon that is allowed for a Sequence Diagram Line is an Arrow. If the user clicks an Activation element to draw a Line and then re-clicks that same element the Line will automatically become recursive with an added arrow.
+The line's length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options Panel. Properties' kind can be either Normal or Dashed and a label can be added to the Line. The only icons allowed for a Sequence Diagram Line are the Arrow and the Black Triangle. If the user clicks an Activation element to draw a Line and then re-clicks that same element the Line will automatically become recursive with an added Black Triangle.
  
 ![image](https://github.com/user-attachments/assets/3543afe5-1524-49e6-bcc1-d21d4ef58eb5)
 
