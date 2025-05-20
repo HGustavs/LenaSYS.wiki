@@ -45,7 +45,7 @@ Issue references: #13604 #13824
 Sequence activation function allows the user to add activation boxes to the diagram. The boxes make it possible to draw lines sending messages between the sequence lifelines. Sequence activation is not set to default but can be selected by long-pressing and picking the sequence activation square. 
 
 
-By single clicking you get the ability to change to size of the activation box. By double clicking you can change the propert color and also save or lock the element.
+By single clicking you get the ability to change the size of the activation box. By double clicking you can change the property color and also save or lock the element.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/17af103d-665d-411d-af7f-ceb8c27554e4)
 
@@ -55,7 +55,7 @@ By single clicking you get the ability to change to size of the activation box. 
 
 Issue references: #13914
 
-Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop or have multiple conditions. Sequence condition is not set to default and most be activated in the sequence toolbar.
+Sequence Condition function allows the user to add condition boxes to the diagram. The boxes represent conditions for when specific actions should take place. A sequence Condition can be a loop or have multiple conditions. Sequence condition is not set to default and must be activated in the sequence toolbar.
 
 
 The size of the sequence condition can be changed by single clicking on the element and pull and drag the different sides and the properties can be changed. Type (loop, alt) changes depending how many alternatives the user writes in. Color can be changed and also the element can be saved or locked/unlocked. If only one alternative/condition is written the condition box becomes a loop.  
@@ -76,7 +76,7 @@ Issue reference: #10229
 Line function allows the user to add lines between different elements. The lines represents in the sequence diagram different messages between the lifelines. The lines need to be connected to elements and can't float freely. To place a line the user press on the line icon in the toolbar and clicks on the two elements the line should be attached too. 
 
 
-The lines length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options panel. Properties kinds can be: Normal, Double or Recursive and for label a button to add the text string "<<include>>" or a text field to add user input. Candinalities have each side a text field for user inputs and dropdown menu with icons for each line pointer. Icons list: None, Arrow, Triangle, Black_Triangle, White_Diamond, Black_Diamond, 0-M, 0-1, 1, 1!, 1-M, M, Weak.    
+The lines length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options panel. Properties kinds can be: Normal, Double or Recursive and for label a button to add the text string "<<include>>" or a text field to add user input. Cardinalities have each side a text field for user inputs and dropdown menu with icons for each line pointer. Icons list: None, Arrow, Triangle, Black_Triangle, White_Diamond, Black_Diamond, 0-M, 0-1, 1, 1!, 1-M, M, Weak.    
  
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/57b45561-f0f7-4fdb-bdc4-c31dbe88c059)
 
