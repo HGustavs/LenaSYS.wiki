@@ -6,6 +6,7 @@ The Sequence Diagram Tool is a web-based application that allows users to create
 * Adding and editing actors, objects and activation boxes
 * Adding and editing actions (send/show data)
 * Adding and editing loops and conditions
+* Key Binding: 7
 
 _The main page with a sequence diagram made in the application:_
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/efa19d98-6e0b-48ac-95be-8bc53a9d3a90)
@@ -93,14 +94,14 @@ To represent a reply message the icon "Arrow" can be used. Note that the line ca
 ### Save current diagram
 ![image](https://github.com/user-attachments/assets/0d25598a-7ad3-4ef1-be7b-ea2c33f71e67)
 
-To save a diagram the user clicks on "Save current diagram". In the table that appears a name is required in the text field and after "Save" button is clicked the diagram will be saved.
+To save a diagram the user can either click on "Save" or "Save As" in the Tool Bar - or alternatively use the key binding: "ctrl + s". In the table that appears a name is required in the text field and after the "Save" button is clicked the diagram will be saved. When the user has a saved file to work in "Save" or "ctrl + s" function as a quick save to that particular file. Meanwhile, utilizing "Save As" would instead allow the user to rename the file or pick a new file name to create a duplicate file with another name.
 
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/923a1139-97ae-4d4a-a9e1-b3ea13c69443)
 
 ### Load diagram
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e5eedea8-03d2-4230-8ad0-93a80160b2fe)
 
-To load a diagram the user click on "Load diagram". In the table that appears every row represents a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it.
+To load a diagram the user clicks on the "Load" icon in the Tool Bar. In the table that appears every row represents a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it. The loadable "latestChange" file is automatically added as soon as the user makes a change to the diagram and functions as a kind of quick save to make sure no changes are permanently lost. This "latestChange" file is continually updated by itself as the user makes alterations to the diagram.
 
 ![image](https://github.com/user-attachments/assets/3ed8e427-2689-4b4b-849e-3842de50cd38)
 
