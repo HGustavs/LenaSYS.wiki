@@ -106,14 +106,14 @@ To load a diagram the user click on "Load diagram". In the table that appears ev
 
 ## Current Functions (Duggasys/diagram.php)
 
-* setElementPlacementType(type):
+* `setElementPlacementType(type)`: <br>
 
-Sets the type of element from the toolbar to place. Type for sequence elements: 12 = Lifeline, 13 = Activation, 14 = Condition/loop.
+Toggles the visibility of specific Sequence Diagram element types within the placement tool.
 
-* togglePlacementType(type, type):
+* `togglePlacementType(parentType, childType)`: <br>
   
-Toggles and sets the element to be shown and available to be selected from the toolbar.
+Toggles the visibility of the specific Sequence Diagram element type selection box within the placement tool.
 
-* setMouseMode(type):
+* `setMouseMode(type)`: <br>
 
-Sets the element to the mouse and can be placed by left click on the application screen.
+Sets the element to the mouse and can be placed by left clicking on the application screen.
