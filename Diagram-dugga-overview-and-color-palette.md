@@ -183,6 +183,50 @@ Allows the user to save a diagram to a specific file. If the user inputs a name 
 <img width="30" alt="Load button" src="https://github.com/user-attachments/assets/c9a803ee-5e75-4c07-8aec-32cf9beadd66">
 Allows a user to open a previously saved file to continue working on it. If there is no file, the pop-up will inform the user that no file could be found. 
 
+## - Keyboard Shortcuts
+
+Below there is a list all the available shortcut keys in Diagram Dugga: 
+
+| Action              | Shortcut           |
+|---------------------|--------------------|
+| Undo                | Ctrl + Z           |
+| Redo                | Ctrl + y           |
+| Delete              | Delete / BackSpace |
+| Escape              | Escape/ esc        |
+| Pointer Tool        | 1                  |
+| Box Selection Tool  | 2                  |
+| Place Entity        | 3                  |
+| Place Relation      | 4                  |
+| Edge Creation       | 5                  |
+| Initial State       | 6                  |
+| Sequence Tools      | 7                  |
+| Note Tool           | 8                  |
+| Zoom in             | Ctrl + +           |
+| Zoom out            | Ctrl + -           |
+| Zoom Reset          | Ctrl + 0           |
+| Toggle A4 Template  | P                  |
+| Toggle Grid         | G                  |
+| Toggle Ruler        | T                  |
+| Toggle Snap-to-Grid | S                  |
+| Toggle Dark Mode    | D                  |
+| Center Camera       | Home               |
+| Options Panel       | O                  |
+| Copy                | Ctrl + C           |
+| Paste               | Ctrl + V           |
+| Select All          | Ctrl + A           |
+| Up/Down/left/Right  | Arrow keys         |
+| Shortcut List       | Ctrl + F1          |
+| Select All          | Ctrl + A           |
+| Toggle Replay Mode  | R                  |
+| Toggle ER Table     | E                  |
+| Toggle Test Case    | U                  |
+| Toggle Error Check  | H                  |
+| Save                | Ctrl + S           |
+| Save As             | Ctrl + Shift + S   |
+| Load                | Ctrl + L           |
+| Reset Diagram       | I                  |
+
+
 ***
 
 # Diagram Dugga Color Palette
