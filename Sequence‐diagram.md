@@ -78,17 +78,15 @@ The line's length, position and angle is decided by the connected elements. By c
 ![image](https://github.com/user-attachments/assets/3543afe5-1524-49e6-bcc1-d21d4ef58eb5)
 
 ### Message
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/334158b8-9ddd-436f-bdb6-8fad2da36291)
+![image](https://github.com/user-attachments/assets/a661bb93-38f7-4894-a53b-877862022f71)
 
-To represent a message the icon "Black_Triangle" can be used on the pointers of the line to show the direction of the message and also a label to show its content. 
+To represent a message the icon "ARROW" can be used on the pointers of the line to show the direction of the message and also a label to show its content. 
 
 Issue reference: #13226
 
-To represent a reply message the icon "Arrow" can be used. Note that the line can not be changed into dotted so this is the best possible way to represent a reply message.
+To represent a reply message the icon "ARROW" can be used together with a dashed line. Note that "ARROW" is currently the only icon available for Sequence Diagrams, even though a more chevron-like version should be implemented in the future to better suit the standard for Sequence reply messages.
 
-
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/6f0e1145-95eb-40fe-81e3-87218157855a)
-
+![image](https://github.com/user-attachments/assets/a8827edf-ad72-4722-a95a-77f91527f4b7)
 
 ## Save/Load
 ### Save current diagram
@@ -117,4 +115,4 @@ Toggles the visibility of the specific Sequence Diagram element type selection b
 
 * `setMouseMode(type)`: <br>
 
-Sets the element to the mouse and can be placed by left clicking on the application screen.
+Sets the element to the mouse and can be placed by left-clicking on the application screen.
