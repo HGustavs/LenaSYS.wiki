@@ -33,4 +33,10 @@
 
 9. Now your done with the installation.
 
+# !!UPDATE VT25!!
+Since we worked with this, there already was a file named 'BGHdata_2021_05.db' in the htdocs-folder, we removed this file and made sure the 'new' GHdata_Projekt.db was renamed to 'BGHdata_2021_05.db', now it works. 
+Contribution.php now looks like this:
+![image](https://github.com/user-attachments/assets/4e75832a-7493-4e2d-b4b1-ea1ac06438a2)
+
+
 
