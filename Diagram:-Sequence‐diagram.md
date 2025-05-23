@@ -73,20 +73,20 @@ Issue reference: #10229
 
 The Line function allows the user to add lines between different elements. Within the Sequence Diagram the Lines represent different messages being sent between the Lifelines. The Lines need to be connected to Activation elements and can't float freely. To place a line the user presses on the Line icon in the Toolbar and clicks on the two elements the line should be attached to. 
 
-The line's length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options Panel. Properties' kind can be either Normal or Dashed and a label can be added to the Line. The only icons allowed for a Sequence Diagram Line are the Arrow and the Black Triangle. If the user clicks an Activation element to draw a Line and then re-clicks that same element the Line will automatically become recursive with an added Black Triangle.
+The line's length, position and angle is decided by the connected elements. By clicking on a line the properties can be changed in the Options Panel. Properties' kind can be either Normal or Dashed and a label can be added to the Line. The only icons allowed for a Sequence Diagram Line are the Arrow and the Small_Triangle. If the user clicks an Activation element to draw a Line and then re-clicks that same element the Line will automatically become recursive with an added Black Triangle.
  
-![image](https://github.com/user-attachments/assets/3543afe5-1524-49e6-bcc1-d21d4ef58eb5)
+![image](https://github.com/user-attachments/assets/22d9cca7-9247-4d76-a554-3f1af09b69a6)
 
 ### Message
-![image](https://github.com/user-attachments/assets/a661bb93-38f7-4894-a53b-877862022f71)
+![image](https://github.com/user-attachments/assets/4fca9402-6cb0-40be-9376-4f0b32f6ed2a)
 
-To represent a message the icon "ARROW" can be used on the pointers of the line to show the direction of the message and also a label to show its content. 
+To represent a message the icon "Small_Triangle" can be used on the pointers of the line to show the direction of the message and also a label to show its content. 
 
 Issue reference: #13226
 
-To represent a reply message the icon "ARROW" can be used together with a dashed line. Note that "ARROW" is currently the only icon available for Sequence Diagrams, even though a more chevron-like version should be implemented in the future to better suit the standard for Sequence reply messages.
+To represent a reply message the icon "Arrow" can be used together with a dashed line. The label is also applicable here to show what kind of reply is being sent.
 
-![image](https://github.com/user-attachments/assets/a8827edf-ad72-4722-a95a-77f91527f4b7)
+![image](https://github.com/user-attachments/assets/ebffbb35-7efa-4956-8a23-d7d7eed94137)
 
 ## Save/Load
 ### Save current diagram
@@ -97,7 +97,7 @@ To save a diagram the user can either click on "Save" or "Save As" in the Tool B
 ![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/923a1139-97ae-4d4a-a9e1-b3ea13c69443)
 
 ### Load diagram
-![bild](https://github.com/HGustavs/LenaSYS/assets/128935884/e5eedea8-03d2-4230-8ad0-93a80160b2fe)
+![image](https://github.com/user-attachments/assets/1249b8cd-be30-44ab-bb61-b39cbefc3d77)
 
 To load a diagram the user clicks on the "Load" icon in the Tool Bar. In the table that appears every row represents a diagram, the user can select a diagram by clicking on it or delete it by pressing the "Delete" button next to it. The loadable "latestChange" file is automatically added as soon as the user makes a change to the diagram and functions as a kind of quick save to make sure no changes are permanently lost. This "latestChange" file is continually updated by itself as the user makes alterations to the diagram.
 
