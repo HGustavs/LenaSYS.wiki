@@ -411,9 +411,13 @@ The box selection allows the user to select objects placed in the grid if they n
 
 ### - Entities
 ![image](https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd)
-Allows the user to choose an entity between ER Entity, UML class, IE Entity and State Diagram State. Note that the arrow between it means that this category can be expanded, once clicked upon all the entities mentioned appear and are available for use
+Allows the user to choose an entity between ER Entity, UML class, IE Entity and State Diagram State. Note that the arrow beside it means that this category can be expanded, once clicked upon all the entities mentioned appear and are available for use
 ### Expanded view of entities
 ![image](https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82)
+
+### - Line
+![image](https://github.com/user-attachments/assets/26a4fe86-8c79-40c4-9f98-47493afe6b61)
+Line allows the users to create lines between entities, attributes, relations, inheritance etc, note that the line wont be drawn if such a connection is not allowed. 
 
 
 
