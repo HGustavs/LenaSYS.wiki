@@ -401,10 +401,12 @@ Allows the user to open a previously saved file to continue working on it. If th
 
 ## Toolbar
 
-### - Pointer ![image](https://github.com/user-attachments/assets/ab6443ec-f76e-4713-a2ad-6ac3f9b156bb)
+### - Pointer 
+![image](https://github.com/user-attachments/assets/ab6443ec-f76e-4713-a2ad-6ac3f9b156bb)
 The pointer allows the user to navigate the grid 
 
-### - Box selection ![image](https://github.com/user-attachments/assets/7e26cf74-661f-454e-b3ff-c22f82d0f97a)
+### - Box selection 
+![image](https://github.com/user-attachments/assets/7e26cf74-661f-454e-b3ff-c22f82d0f97a)
 The box selection allows the user to select objects placed in the grid if they need to be moved around.
 
 
