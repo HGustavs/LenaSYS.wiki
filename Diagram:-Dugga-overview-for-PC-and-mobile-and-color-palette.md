@@ -452,8 +452,27 @@ Expanded View of Sequence ID
 <img src="https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d" width="200"/>
 
 ### - Note object
-<img src="https://github.com/user-attachments/assets/d53eb163-6acd-4aa8-944c-f7d49d47c662" width="48"/> Allows
-Allows 
+<img src="https://github.com/user-attachments/assets/d53eb163-6acd-4aa8-944c-f7d49d47c662" width="48"/> Allows the user to place a note object to the diagram
+
+### Camera object
+<img src="https://github.com/user-attachments/assets/f1a90ea4-2101-47ae-9808-6964e6fed858" width="48"/> Resets the zoom view so all elements are being shown, (i.e. centers the view)
+
+### History 
+<img src="https://github.com/user-attachments/assets/2ee37a81-a6fb-4672-8078-bc316d9a3d37" width="200"/>
+
+The history menu offers multiple tools:
+
+Resetting the diagram <img src="https://github.com/user-attachments/assets/55e43c32-9449-4282-9687-3e442051bf13" width="30"/>
+
+Redoing a change <img src="https://github.com/user-attachments/assets/b8d35e00-f52e-457b-b2d2-ce40cd3fbd2e" width="30"/>
+
+Undoing a change <img src="https://github.com/user-attachments/assets/28845d67-bb3b-446f-94e2-423a1de38ad3" width="30"/>
+
+Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/>
+
+Replay mode allows the user to see all changes like a movie, if any edits have been made. While in replay mode, there are buttons for play/pause, replay, and exit.
+
+
 
 
 
