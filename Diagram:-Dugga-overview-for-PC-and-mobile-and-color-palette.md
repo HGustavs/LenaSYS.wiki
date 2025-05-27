@@ -447,7 +447,7 @@ Line allows the users to create lines between entities, attributes, relations, i
 Allows user to choose between multiple states in an UML class, (Initial state, Final state & Super state) these are shown upon expand.
 
 ### Expanded view of SD Symbols
-![image](https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b)
+<img width="30"![image](https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b)
 
 
 
