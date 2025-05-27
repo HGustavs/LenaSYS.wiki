@@ -120,6 +120,6 @@ Some key things of the implementation was to use relative length units instead o
 
 `toggleToolbar()` - Toggles the visibility of the mobile version of the diagram toolbar.
 
-`secondToolbarToggle()` - Toggles the of the mobile version of the sidebar (top menu).
+`secondToolbarToggle()` - Toggles the visibility of the mobile version of the sidebar (top menu).
 
 `toggleOptionsPane()` -  Toggles the visibility of the option panel. 
