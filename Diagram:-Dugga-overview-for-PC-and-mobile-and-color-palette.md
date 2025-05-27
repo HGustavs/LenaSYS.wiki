@@ -445,17 +445,16 @@ Expanded View of Relations
 Expanded View of SD Symbols
 <img src="https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b" width="200"/>
 
-### Expanded view of SD Symbols
-<img src="https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b" width="30"/>
 
 ### - Sequence ID
 <img src="https://github.com/user-attachments/assets/a22a8a27-86d5-4a99-86fd-1c13c89c312e" width="48"/> Allows the user to assign identifiers to sequence diagram elements for organization and reference.
 Expanded View of Sequence ID
 <img src="https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d" width="200"/>
 
+### - Note object
+<img src="https://github.com/user-attachments/assets/d53eb163-6acd-4aa8-944c-f7d49d47c662" width="48"/> Allows
+Allows 
 
-### Expanded view of Sequence ID
-![image](https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d)
 
 
 
