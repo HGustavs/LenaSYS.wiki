@@ -402,12 +402,21 @@ Allows the user to open a previously saved file to continue working on it. If th
 ## Toolbar
 
 ### - Pointer 
-![image](https://github.com/user-attachments/assets/ab6443ec-f76e-4713-a2ad-6ac3f9b156bb)
+![image](https://github.com/user-attachments/assets/35503ed2-1032-4841-9b91-05ed24cc493d)
 The pointer allows the user to navigate the grid 
 
 ### - Box selection 
-![image](https://github.com/user-attachments/assets/7e26cf74-661f-454e-b3ff-c22f82d0f97a)
-The box selection allows the user to select objects placed in the grid if they need to be moved around.
+![image](https://github.com/user-attachments/assets/5253e2b1-3294-4e6f-ad80-bc22cc517351)
+The box selection allows the user to select objects placed in the grid if they need to be moved around to desired location.
+
+### - Entities
+![image](https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd)
+Allows the user to choose an entity between ER Entity, UML class, IE Entity and State Diagram State. Note that the arrow between it means that this category can be expanded, once clicked upon all the entities mentioned appear and are available for use
+
+Expanded
+![image](https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82)
+
+
 
 
 ## Sidebar
