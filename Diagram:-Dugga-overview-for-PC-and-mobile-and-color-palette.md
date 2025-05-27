@@ -415,7 +415,8 @@ To change the information or the instructions it is recommended to do this on a 
 
 ## Toolbar
 
-### Note ### that every icon with an arrow besides it can be expanded by pressed upon and different models can be edited after placing it on the grid, selecting the ![image](https://github.com/user-attachments/assets/88a358bc-97d3-41f9-8e80-86098f72d5ab) box selection, marking the object and then press the properties icon ![image](https://github.com/user-attachments/assets/15e2df56-d59f-45c1-853e-1c89e1c0699c)
+### Note 
+Every icon with an arrow besides it can be expanded by pressed upon and different models can be edited after placing it on the grid, selecting the ![image](https://github.com/user-attachments/assets/88a358bc-97d3-41f9-8e80-86098f72d5ab) box selection, marking the object and then press the properties icon ![image](https://github.com/user-attachments/assets/15e2df56-d59f-45c1-853e-1c89e1c0699c)
 
 ### - Pointer 
 ![image](https://github.com/user-attachments/assets/35503ed2-1032-4841-9b91-05ed24cc493d)
