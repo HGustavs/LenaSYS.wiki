@@ -399,6 +399,8 @@ Allows the user to open a previously saved file to continue working on it. If th
 
 ## Grid/Canvas
 
-## Toolbar/Sidebar
+## Toolbar
+
+## Sidebar
 
 ## Option panel
