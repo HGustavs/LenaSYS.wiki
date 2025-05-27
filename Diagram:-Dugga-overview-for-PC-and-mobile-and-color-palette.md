@@ -429,6 +429,14 @@ Allows the user to choose an entity between ER Entity, UML class, IE Entity and 
 ### Expanded view of entities
 ![image](https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82)
 
+### - Relations
+![image](https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b)
+Allows the user to choose different different types of relations, these are ER Relation, ER Attribute, UML Inheritance, IE Inheritance. This category needs to be expanded to be able to see all the different variations, expand by pressing it. 
+### Expanded view of relations
+![image](https://github.com/user-attachments/assets/f14b2cd3-f006-434e-97c4-d9c120ee8a0f)
+
+
+
 ### - Line
 ![image](https://github.com/user-attachments/assets/26a4fe86-8c79-40c4-9f98-47493afe6b61)
 Line allows the users to create lines between entities, attributes, relations, inheritance etc, note that the line wont be drawn if such a connection is not allowed. 
