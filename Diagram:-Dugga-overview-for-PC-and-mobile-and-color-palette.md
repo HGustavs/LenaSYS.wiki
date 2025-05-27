@@ -426,13 +426,13 @@ The box selection allows the user to select objects placed in the grid if they n
 ### - Entities
 ![image](https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd)
 Allows the user to choose an entity between ER Entity, UML class, IE Entity and State Diagram State. Note that the arrow beside it means that this category can be expanded, once clicked upon all the entities mentioned appear and are available for use
-### Expanded view of entities
+## Expanded view of entities
 ![image](https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82)
 
 ### - Relations
 ![image](https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b)
 Allows the user to choose different different types of relations, these are ER Relation, ER Attribute, UML Inheritance, IE Inheritance. This category needs to be expanded to be able to see all the different variations, expand by pressing it. 
-### Expanded view of relations
+## Expanded view of relations
 ![image](https://github.com/user-attachments/assets/f14b2cd3-f006-434e-97c4-d9c120ee8a0f)
 
 
