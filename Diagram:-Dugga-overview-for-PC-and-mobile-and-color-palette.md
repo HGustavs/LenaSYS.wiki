@@ -471,6 +471,22 @@ The history menu offers multiple tools:
 - Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/> Replay mode allows the user to see all changes like a movie, if any edits have been made. While in replay mode, there are buttons for play/pause, replay, and exit.
 
 
+### ER Table
+<img src="https://github.com/user-attachments/assets/edbf4526-8f79-4dc0-8447-846f8827dcea" width="48"/> To access this functionality the user must first: 
+1. Press an object on the diagram 
+2. Open the options panel
+3. Press the ER-table functionality to toggle between the options in the properties.
+
+<img width="191" alt="er" src="https://user-images.githubusercontent.com/81613484/168624659-6b613365-1664-4748-ac7a-311c689110a8.png">
+
+### Testcase
+<img src="https://github.com/user-attachments/assets/98b94645-ca64-421c-ab5d-06d888cdc846" width="48"/> Testcase is linked to state diagram, and so if the user clicks this without any state diagram objects placed, the options-panel will open and inform the user to place a state diagram object. <br>
+
+If the user has a state diagram object placed before pressing Testcase, the options-panel will open and display to the user how many Initial States, Final States, Super States, SD States, and Lines the diagram has, and will also output which entity leads to what. 
+
+<img width="300" alt="Testcase output" src="https://github.com/user-attachments/assets/9e16ad2a-4996-458e-bddc-491f9d6c20c2">
+
+
 
 
 
