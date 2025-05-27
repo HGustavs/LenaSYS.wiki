@@ -401,6 +401,10 @@ Allows the user to open a previously saved file to continue working on it. If th
 
 ## Toolbar
 
+### Pointer 
+![image](https://github.com/user-attachments/assets/ab6443ec-f76e-4713-a2ad-6ac3f9b156bb)
+- The pointer allows user to select single objects and drag across the diagram.
+
 ## Sidebar
 
 ## Option panel
