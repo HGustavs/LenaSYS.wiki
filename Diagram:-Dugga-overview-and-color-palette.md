@@ -359,7 +359,12 @@ These buttons are placed at the bottom of the diagram (you migh want to adjust t
 
 # Mobile view
 
-Link - 
+![image](https://github.com/user-attachments/assets/f8a8c244-ada9-46b1-9c0f-8f2de2bf8b43)
+
+
+
+
+
 
 ## Overview
 
