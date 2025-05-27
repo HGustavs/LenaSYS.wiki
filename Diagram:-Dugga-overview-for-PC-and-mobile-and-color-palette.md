@@ -462,15 +462,13 @@ Expanded View of Sequence ID
 
 The history menu offers multiple tools:
 
-Resetting the diagram <img src="https://github.com/user-attachments/assets/55e43c32-9449-4282-9687-3e442051bf13" width="30"/>
+- Resetting the diagram <img src="https://github.com/user-attachments/assets/55e43c32-9449-4282-9687-3e442051bf13" width="30"/>
 
-Redoing a change <img src="https://github.com/user-attachments/assets/b8d35e00-f52e-457b-b2d2-ce40cd3fbd2e" width="30"/>
+- Redoing a change <img src="https://github.com/user-attachments/assets/b8d35e00-f52e-457b-b2d2-ce40cd3fbd2e" width="30"/>
 
-Undoing a change <img src="https://github.com/user-attachments/assets/28845d67-bb3b-446f-94e2-423a1de38ad3" width="30"/>
+- Undoing a change <img src="https://github.com/user-attachments/assets/28845d67-bb3b-446f-94e2-423a1de38ad3" width="30"/>
 
-Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/>
-
-Replay mode allows the user to see all changes like a movie, if any edits have been made. While in replay mode, there are buttons for play/pause, replay, and exit.
+- Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/> Replay mode allows the user to see all changes like a movie, if any edits have been made. While in replay mode, there are buttons for play/pause, replay, and exit.
 
 
 
