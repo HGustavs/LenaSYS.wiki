@@ -454,10 +454,10 @@ Expanded View of Sequence ID
 ### - Note object
 <img src="https://github.com/user-attachments/assets/d53eb163-6acd-4aa8-944c-f7d49d47c662" width="48"/> Allows the user to place a note object to the diagram
 
-### Camera object
+### - Camera object
 <img src="https://github.com/user-attachments/assets/f1a90ea4-2101-47ae-9808-6964e6fed858" width="48"/> Resets the zoom view so all elements are being shown, (i.e. centers the view)
 
-### History 
+### - History 
 <img src="https://github.com/user-attachments/assets/2ee37a81-a6fb-4672-8078-bc316d9a3d37" width="200"/>
 
 The history menu offers multiple tools:
@@ -471,7 +471,7 @@ The history menu offers multiple tools:
 - Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/> Replay mode allows the user to see all changes like a movie, if any edits have been made. While in replay mode, there are buttons for play/pause, replay, and exit.
 
 
-### ER Table
+### - ER Table
 <img src="https://github.com/user-attachments/assets/edbf4526-8f79-4dc0-8447-846f8827dcea" width="48"/> To access this functionality the user must first: 
 1. Press an object on the diagram 
 2. Open the options panel
@@ -479,7 +479,7 @@ The history menu offers multiple tools:
 
 <img width="191" alt="er" src="https://user-images.githubusercontent.com/81613484/168624659-6b613365-1664-4748-ac7a-311c689110a8.png">
 
-### Testcase
+### - Testcase
 <img src="https://github.com/user-attachments/assets/98b94645-ca64-421c-ab5d-06d888cdc846" width="48"/> Testcase is linked to state diagram, and so if the user clicks this without any state diagram objects placed, the options-panel will open and inform the user to place a state diagram object. <br>
 
 If the user has a state diagram object placed before pressing Testcase, the options-panel will open and display to the user how many Initial States, Final States, Super States, SD States, and Lines the diagram has, and will also output which entity leads to what. 
