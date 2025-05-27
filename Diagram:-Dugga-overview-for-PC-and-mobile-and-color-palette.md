@@ -416,34 +416,47 @@ To change the information or the instructions it is recommended to do this on a 
 ## Toolbar
 
 ### Note 
-Every icon with an arrow besides it can be expanded by pressed upon and different models can be edited after placing it on the grid, selecting the <img src="https://github.com/user-attachments/assets/88a358bc-97d3-41f9-8e80-86098f72d5ab" width="30"/> box selection, marking the object and then press the properties icon <img src="https://github.com/user-attachments/assets/15e2df56-d59f-45c1-853e-1c89e1c0699c" width="30"/>.
+Every icon with an arrow beside it can be expanded by clicking on it. Different models can be edited after placing them on the grid by selecting the
+<img src="https://github.com/user-attachments/assets/88a358bc-97d3-41f9-8e80-86098f72d5ab" width="30"/> (box selection), marking the object, and then pressing the properties icon
+<img src="https://github.com/user-attachments/assets/15e2df56-d59f-45c1-853e-1c89e1c0699c" width="30"/>.
 
+### - Pointer 
+<img src="https://github.com/user-attachments/assets/35503ed2-1032-4841-9b91-05ed24cc493d" width="60"/> The pointer allows the user to navigate the grid.
 
-### - Pointer ![image](https://github.com/user-attachments/assets/35503ed2-1032-4841-9b91-05ed24cc493d)
-The pointer allows the user to navigate the grid 
+### - Box selection 
+<img src="https://github.com/user-attachments/assets/5253e2b1-3294-4e6f-ad80-bc22cc517351" width="60"/> The box selection allows the user to select objects placed in the grid if they need to be moved around.
 
-### - Box selection ![image](https://github.com/user-attachments/assets/5253e2b1-3294-4e6f-ad80-bc22cc517351)
-The box selection allows the user to select objects placed in the grid if they need to be moved around to desired location.
-
-### - Entities![image](https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd)
+### - Entities
+![image](https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd)
 Allows the user to choose an entity between ER Entity, UML class, IE Entity and State Diagram State. Note that the arrow beside it means that this category can be expanded, once clicked upon all the entities mentioned appear and are available for use
 ### Expanded view of entities
 ![image](https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82)
 
-### - Relations![image](https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b)
+### - Relations
+![image](https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b)
 Allows the user to choose different different types of relations, these are ER Relation, ER Attribute, UML Inheritance, IE Inheritance. This category needs to be expanded to be able to see all the different variations, expand by pressing it. 
 ### Expanded view of relations
 ![image](https://github.com/user-attachments/assets/f14b2cd3-f006-434e-97c4-d9c120ee8a0f)
 
 
-### - Line![image](https://github.com/user-attachments/assets/26a4fe86-8c79-40c4-9f98-47493afe6b61)
+### - Line
+![image](https://github.com/user-attachments/assets/26a4fe86-8c79-40c4-9f98-47493afe6b61)
 Line allows the users to create lines between entities, attributes, relations, inheritance etc, note that the line wont be drawn if such a connection is not allowed. 
 
-### - SD Symbols![image](https://github.com/user-attachments/assets/27553a52-4308-446c-b72a-f1fa4e5bcfd0)
+### - SD Symbols
+![image](https://github.com/user-attachments/assets/27553a52-4308-446c-b72a-f1fa4e5bcfd0)
 Allows user to choose between multiple states in an UML class, (Initial state, Final state & Super state) these are shown upon expand.
 
 ### Expanded view of SD Symbols
 <img src="https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b" width="30"/>
+
+### - Sequence ID
+![image](https://github.com/user-attachments/assets/a22a8a27-86d5-4a99-86fd-1c13c89c312e)
+Allows user 
+
+
+### Expanded view of Sequence ID
+![image](https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d)
 
 
 
