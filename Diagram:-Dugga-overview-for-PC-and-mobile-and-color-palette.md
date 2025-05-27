@@ -428,12 +428,12 @@ Every icon with an arrow beside it can be expanded by clicking on it. Different 
 
 ### - Entities
 <img src="https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd" width="48"/> Allows the user to choose an entity between **ER Entity**, **UML Class**, **IE Entity**, and **State Diagram State**. An arrow beside the icon indicates that the category can be expanded. Once clicked, all available entities will appear.
-Expanded View of Entities
+### Expanded View of Entities
 <img src="https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82" width="200"/>
 
 ### - Relations
 <img src="https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b" width="48"/> Allows the user to choose between different types of relations: **ER Relation**, **ER Attribute**, **UML Inheritance**, and **IE Inheritance**. This category must be expanded to view all variations.
-Expanded View of Relations
+### Expanded View of Relations
 <img src="https://github.com/user-attachments/assets/f14b2cd3-f006-434e-97c4-d9c120ee8a0f" width="200"/>
 
 
@@ -442,13 +442,13 @@ Expanded View of Relations
 
 ### - SD Symbols
 <img src="https://github.com/user-attachments/assets/27553a52-4308-446c-b72a-f1fa4e5bcfd0" width="48"/> Allows the user to choose between multiple states in a State Diagram: **Initial State**, **Final State**, and **Super State**. These become visible upon expanding the icon.
-Expanded View of SD Symbols
+### Expanded View of SD Symbols
 <img src="https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b" width="200"/>
 
 
 ### - Sequence ID
 <img src="https://github.com/user-attachments/assets/a22a8a27-86d5-4a99-86fd-1c13c89c312e" width="48"/> Allows the user to assign identifiers to sequence diagram elements for organization and reference.
-Expanded View of Sequence ID
+### Expanded View of Sequence ID
 <img src="https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d" width="200"/>
 
 ### - Note object
