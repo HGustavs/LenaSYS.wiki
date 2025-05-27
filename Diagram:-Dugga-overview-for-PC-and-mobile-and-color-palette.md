@@ -415,39 +415,77 @@ To change the information or the instructions it is recommended to do this on a 
 
 ## Toolbar
 
-Every icon with an arrow beside it can be expanded by clicking on it. This reveals additional tools or symbol categories. For instance, after placing an object on the grid, you can use
-<img src="https://github.com/user-attachments/assets/88a358bc-97d3-41f9-8e80-86098f72d5ab" width="30"/> (Box Selection) to select it, and then press
-<img src="https://github.com/user-attachments/assets/15e2df56-d59f-45c1-853e-1c89e1c0699c" width="30"/> (Properties) to configure it.
+### Note 
+Every icon with an arrow beside it can be expanded by clicking on it. Different models can be edited after placing them on the grid by selecting the
+<img src="https://github.com/user-attachments/assets/88a358bc-97d3-41f9-8e80-86098f72d5ab" width="30"/> (box selection), marking the object, and then pressing the properties icon
+<img src="https://github.com/user-attachments/assets/15e2df56-d59f-45c1-853e-1c89e1c0699c" width="30"/>.
 
-<img src="https://github.com/user-attachments/assets/35503ed2-1032-4841-9b91-05ed24cc493d" width="48"/> **Pointer** Used to navigate and interact with elements on the grid without modifying or moving them.
-<img src="https://github.com/user-attachments/assets/5253e2b1-3294-4e6f-ad80-bc22cc517351" width="48"/> **Box Selection** Enables selecting one or multiple elements by dragging a rectangular area. Selected objects can be moved or edited.
-<img src="https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd" width="48"/> **Entities** Allows insertion of different entity types including **ER Entity**, **UML Class**, **IE Entity**, and **State Diagram State**. Click the arrow to expand and reveal all available types. <img src="https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82" width="200"/>
-<img src="https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b" width="48"/> **Relations** Enables creation of relations between objects such as **ER Relation**, **ER Attribute**, **UML Inheritance**, and **IE Inheritance**. Click to expand and see all relation types. <img src="https://github.com/user-attachments/assets/f14b2cd3-f006-434e-97c4-d9c120ee8a0f" width="200"/>
-<img src="https://github.com/user-attachments/assets/26a4fe86-8c79-40c4-9f98-47493afe6b61" width="48"/> **Line** Used to create lines between valid diagram elements (e.g., entities and relations). Invalid connections will not be drawn.
-<img src="https://github.com/user-attachments/assets/27553a52-4308-446c-b72a-f1fa4e5bcfd0" width="48"/> **SD Symbols** Provides access to **Initial State**, **Final State**, and **Super State** used in State Diagrams. Expand the icon to see and insert these. <img src="https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b" width="200"/>
-<img src="https://github.com/user-attachments/assets/a22a8a27-86d5-4a99-86fd-1c13c89c312e" width="48"/> **Sequence ID** Allows assignment of identifiers to elements within a sequence diagram to help organize message flow and interaction tracking. <img src="https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d" width="200"/>
-<img src="https://github.com/user-attachments/assets/d53eb163-6acd-4aa8-944c-f7d49d47c662" width="48"/> **Note Object** Inserts a note block into the diagram. Useful for adding explanations or annotations to elements.
-<img src="https://github.com/user-attachments/assets/f1a90ea4-2101-47ae-9808-6964e6fed858" width="48"/> **Camera** Recenters and zooms the canvas to fit all diagram elements in view. Helpful after zooming or panning.
-<img src="https://github.com/user-attachments/assets/2ee37a81-a6fb-4672-8078-bc316d9a3d37" width="200"/> **History Menu** The history menu offers tools for managing changes to the diagram:
-Reset the diagram <img src="https://github.com/user-attachments/assets/55e43c32-9449-4282-9687-3e442051bf13" width="30"/>
+### - Pointer 
+<img src="https://github.com/user-attachments/assets/35503ed2-1032-4841-9b91-05ed24cc493d" width="48"/> The pointer allows the user to navigate the grid.
 
-Redo a change <img src="https://github.com/user-attachments/assets/b8d35e00-f52e-457b-b2d2-ce40cd3fbd2e" width="30"/>
+### - Box selection 
+<img src="https://github.com/user-attachments/assets/5253e2b1-3294-4e6f-ad80-bc22cc517351" width="48"/> The box selection allows the user to select objects placed in the grid if they need to be moved around.
 
-Undo a change <img src="https://github.com/user-attachments/assets/28845d67-bb3b-446f-94e2-423a1de38ad3" width="30"/>
+### - Entities
+<img src="https://github.com/user-attachments/assets/7c9dd889-41dd-49c9-96b1-ac691deb3dfd" width="48"/> Allows the user to choose an entity between **ER Entity**, **UML Class**, **IE Entity**, and **State Diagram State**. An arrow beside the icon indicates that the category can be expanded. Once clicked, all available entities will appear.
+Expanded View of Entities
+<img src="https://github.com/user-attachments/assets/c8a2a29b-b9b0-4a1e-96a9-d00554ffdd82" width="200"/>
 
-Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/>
+### - Relations
+<img src="https://github.com/user-attachments/assets/a1c4b776-9511-4a25-bb6f-2eb9860b8a8b" width="48"/> Allows the user to choose between different types of relations: **ER Relation**, **ER Attribute**, **UML Inheritance**, and **IE Inheritance**. This category must be expanded to view all variations.
+Expanded View of Relations
+<img src="https://github.com/user-attachments/assets/f14b2cd3-f006-434e-97c4-d9c120ee8a0f" width="200"/>
 
-Replay mode lets you watch changes as if in a movie. It includes buttons for play/pause, replaying the sequence, and exiting the mode.
 
-<img src="https://github.com/user-attachments/assets/edbf4526-8f79-4dc0-8447-846f8827dcea" width="48"/> **ER Table** To use this feature: 1. Click an object on the diagram 2. Open the options panel 3. Click the ER Table button to toggle ER-related settings <img width="191" alt="er" src="https://user-images.githubusercontent.com/81613484/168624659-6b613365-1664-4748-ac7a-311c689110a8.png"/>
-<img src="https://github.com/user-attachments/assets/98b94645-ca64-421c-ab5d-06d888cdc846" width="48"/> **Testcase** Linked to State Diagrams. If clicked with no state diagram objects present, a message prompts the user to place one first.
-If a state diagram is present, the options panel displays:
+### - Line
+<img src="https://github.com/user-attachments/assets/26a4fe86-8c79-40c4-9f98-47493afe6b61" width="48"/> The Line tool allows the user to create connections between entities, attributes, relations, or inheritance. Lines will only be drawn if such a connection is valid.
 
-Counts of Initial States, Final States, Super States, SD States, and Lines
+### - SD Symbols
+<img src="https://github.com/user-attachments/assets/27553a52-4308-446c-b72a-f1fa4e5bcfd0" width="48"/> Allows the user to choose between multiple states in a State Diagram: **Initial State**, **Final State**, and **Super State**. These become visible upon expanding the icon.
+Expanded View of SD Symbols
+<img src="https://github.com/user-attachments/assets/161236b0-7f45-4843-8019-baf83e37285b" width="200"/>
 
-A detailed breakdown showing which state connects to which
 
-<img width="300" alt="Testcase output" src="https://github.com/user-attachments/assets/9e16ad2a-4996-458e-bddc-491f9d6c20c2"/>
+### - Sequence ID
+<img src="https://github.com/user-attachments/assets/a22a8a27-86d5-4a99-86fd-1c13c89c312e" width="48"/> Allows the user to assign identifiers to sequence diagram elements for organization and reference.
+Expanded View of Sequence ID
+<img src="https://github.com/user-attachments/assets/242f1cce-e82d-4973-b614-fc613e98210d" width="200"/>
+
+### - Note object
+<img src="https://github.com/user-attachments/assets/d53eb163-6acd-4aa8-944c-f7d49d47c662" width="48"/> Allows the user to place a note object to the diagram
+
+### Camera object
+<img src="https://github.com/user-attachments/assets/f1a90ea4-2101-47ae-9808-6964e6fed858" width="48"/> Resets the zoom view so all elements are being shown, (i.e. centers the view)
+
+### History 
+<img src="https://github.com/user-attachments/assets/2ee37a81-a6fb-4672-8078-bc316d9a3d37" width="200"/>
+
+The history menu offers multiple tools:
+
+- Resetting the diagram <img src="https://github.com/user-attachments/assets/55e43c32-9449-4282-9687-3e442051bf13" width="30"/>
+
+- Redoing a change <img src="https://github.com/user-attachments/assets/b8d35e00-f52e-457b-b2d2-ce40cd3fbd2e" width="30"/>
+
+- Undoing a change <img src="https://github.com/user-attachments/assets/28845d67-bb3b-446f-94e2-423a1de38ad3" width="30"/>
+
+- Replay mode <img src="https://github.com/user-attachments/assets/36f48bb4-d078-4a6d-beb6-58b83b0486c2" width="30"/> Replay mode allows the user to see all changes like a movie, if any edits have been made. While in replay mode, there are buttons for play/pause, replay, and exit.
+
+
+### ER Table
+<img src="https://github.com/user-attachments/assets/edbf4526-8f79-4dc0-8447-846f8827dcea" width="48"/> To access this functionality the user must first: 
+1. Press an object on the diagram 
+2. Open the options panel
+3. Press the ER-table functionality to toggle between the options in the properties.
+
+<img width="191" alt="er" src="https://user-images.githubusercontent.com/81613484/168624659-6b613365-1664-4748-ac7a-311c689110a8.png">
+
+### Testcase
+<img src="https://github.com/user-attachments/assets/98b94645-ca64-421c-ab5d-06d888cdc846" width="48"/> Testcase is linked to state diagram, and so if the user clicks this without any state diagram objects placed, the options-panel will open and inform the user to place a state diagram object. <br>
+
+If the user has a state diagram object placed before pressing Testcase, the options-panel will open and display to the user how many Initial States, Final States, Super States, SD States, and Lines the diagram has, and will also output which entity leads to what. 
+
+<img width="300" alt="Testcase output" src="https://github.com/user-attachments/assets/9e16ad2a-4996-458e-bddc-491f9d6c20c2">
+
 
 
 
