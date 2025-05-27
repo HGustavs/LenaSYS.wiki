@@ -483,7 +483,9 @@ The history menu offers multiple tools:
 <img src="https://github.com/user-attachments/assets/98b94645-ca64-421c-ab5d-06d888cdc846" width="48"/> Linked to State Diagrams. If clicked with no state diagram objects present, a message prompts the user to place one first.
 If a state diagram is present, the options panel displays:. <br>
 
-If the user has a state diagram object placed before pressing Testcase, the options-panel will open and display to the user how many Initial States, Final States, Super States, SD States, and Lines the diagram has, and will also output which entity leads to what. 
+- Counts of Initial States, Final States, Super States, SD States, and Lines
+
+- A detailed breakdown showing which state connects to which
 
 <img width="300" alt="Testcase output" src="https://github.com/user-attachments/assets/9e16ad2a-4996-458e-bddc-491f9d6c20c2">
 
