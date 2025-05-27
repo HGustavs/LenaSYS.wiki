@@ -356,3 +356,15 @@ These buttons are placed at the bottom of the diagram (you migh want to adjust t
 - Reset: Resets all of the changes made and reverts the diagram back to its original form.
 
 - Load: Allows user to load a dugga using the hash code generated from the _"Save"_ button.
+
+# Mobile view
+
+## Overview
+
+## General information & Instructions
+
+## Grid/Canvas
+
+## Toolbar
+
+## Option panel
