@@ -171,7 +171,7 @@ If the user has a state diagram object placed before pressing Testcase, the opti
 
 ### - Save
 <img width="30" alt="Save button" src="https://github.com/user-attachments/assets/c695fdd3-7df8-42d6-ab2d-16998c6241f2">
-Allows the useer to save a diagram to the last saved file. If there is no previous save-file, the user will be prompted to create a new save-file. 
+Allows the user to save a diagram to the last saved file. If there is no previous save-file, the user will be prompted to create a new save-file. 
 
 
 ### - Save As
@@ -181,7 +181,7 @@ Allows the user to save a diagram to a specific file. If the user inputs a name 
 
 ### - Load
 <img width="30" alt="Load button" src="https://github.com/user-attachments/assets/c9a803ee-5e75-4c07-8aec-32cf9beadd66">
-Allows a user to open a previously saved file to continue working on it. If there is no file, the pop-up will inform the user that no file could be found. 
+Allows the user to open a previously saved file to continue working on it. If there is no file, the pop-up will inform the user that no files could be found. 
 
 ## - Keyboard Shortcuts
 
@@ -359,20 +359,46 @@ These buttons are placed at the bottom of the diagram (you migh want to adjust t
 
 # Mobile view
 
-![image](https://github.com/user-attachments/assets/f8a8c244-ada9-46b1-9c0f-8f2de2bf8b43)
-
-![image](https://github.com/user-attachments/assets/f8d5330b-e961-45c1-acd8-4f4ec13d8053)
-
-
-
-
-
 ## Overview
+The mobile view is just like the PC version where the user can create, save and load diagrams but also interact with them on the canvas. The big change is that the UI is different where the "_**Option panel**_", "_**General information**_" and "_**Instructions**_" is now buttons and not sidepanels.
+
+The toolbar, with all the elements, is at the bottom of the screen and can be opened with the bottom floating arrow. The sidebar, with options about the dugga, is to the right of the screen and can be opened with the right floating arrow.
+
+## FAB
+To access the buttons "_**error check**_"
+![image](https://github.com/user-attachments/assets/3f804b24-77fb-4533-ad60-3d3582c726cb)
+, "_**save as**_"
+![image](https://github.com/user-attachments/assets/1f6478e8-0258-48ef-8c83-a304599d57a5)
+, "_**save**_"
+![image](https://github.com/user-attachments/assets/1e607c91-464c-41b7-9c7c-79ca820c3735)
+, and "_**load**_"
+![image](https://github.com/user-attachments/assets/d461ad96-1e80-4ca3-aa14-b08bea85b581)
+, the user can click the "**FAB**"
+![image](https://github.com/user-attachments/assets/a445d335-351b-4659-ae91-fbc382e068d0)
+in the right corner of the screen to open a hamburger menu with these buttons inside.
+
+![Duggaviewer-DiagramDugga-GoogleChrome2025-05-2714-01-33-ezgif com-crop](https://github.com/user-attachments/assets/a2770fb7-4007-440c-be0d-40d9f7169bd8)
+
+### - Error check
+![image](https://github.com/user-attachments/assets/3f804b24-77fb-4533-ad60-3d3582c726cb)
+Allows for error checking between ilicit connections.
+
+### - Save As
+![image](https://github.com/user-attachments/assets/1f6478e8-0258-48ef-8c83-a304599d57a5)
+Allows the user to save a diagram to a specific file. If the user inputs a name that does not already exist it will create a new file with the inputted name. However, if the user types in a name that aldready exists in the save-files (or is working in an opened file, which automatically has the save-file name in the input field) the user will be propted to confirm if the file should be overwritten or not. If confirmed the file will be overwritten and the current version is saved to the file.
+
+### - Save
+![image](https://github.com/user-attachments/assets/1e607c91-464c-41b7-9c7c-79ca820c3735)
+Allows the user to save a diagram to the last saved file. If there is no previous save-file, the user will be prompted to create a new save-file.
+
+### - Load
+![image](https://github.com/user-attachments/assets/d461ad96-1e80-4ca3-aa14-b08bea85b581)
+Allows the user to open a previously saved file to continue working on it. If there is no file, the pop-up will inform the user that no files could be found.
 
 ## General information & Instructions
 
 ## Grid/Canvas
 
-## Toolbar
+## Toolbar/Sidebar
 
 ## Option panel
