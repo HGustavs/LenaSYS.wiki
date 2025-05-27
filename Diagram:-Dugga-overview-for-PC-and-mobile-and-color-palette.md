@@ -397,27 +397,16 @@ Allows the user to open a previously saved file to continue working on it. If th
 
 ## General information & Instructions
 
-On mobile, the general information- and instructions panels are hidden to not take up unnecessary space on the screen. However, they serve the same purpose on mobile as they do on desktop-size monitors: to showcase general information and instructions on how to solve the dugga. To open these, there are buttons on the upper right-hand side of the screen. 
-
-<img width="" alt="General information-button on top, and the instructions-button below" src="https://github.com/user-attachments/assets/f88428d3-3a2e-47b5-8c41-aadeaf945206">
-
-> _Image 19: Button for general information is at the top, and instructions below that._
-
-When opening the general inforamtion- or instructions-panel it takes up the entire screen with a grey panel with an arrow at the top. Along with the title, there is also an "X"-icon in the upper right corner which is used to close the information-panel. In the white section, under the grey panel, there is general information displayed regarding the dugga. 
-
-<img width="" alt="Opened version of the general inforamtion" src="https://github.com/user-attachments/assets/5e6cff21-bbb3-489b-9bc1-bf969ce905fd">
-
-> _Image 20: Example of the opened version of general information. The instructions-panel looks virtually the same._
-
-To change the information or the instructions it is recommended to do this on a computer as it is easier to handle, but this does not mean it is not possible to do in mobile. To change the information or instructions (or upload a dugga) on mobile, you first have to be logged in as a teacher. After logging in, make sure to navigate to the course that the dugga belongs to, then click the burger-menu in the upper left corner. In the menu that appears, select "Show tests", and find the dugga you want to edit in the list on screen and press the pen-Icon on the far right of the same row as the dugga (you will most likely need to scroll to the right for this). A new window now opens, and here you can select the file you want to upload in the dropdowns underneath the respective sections (general information- and instructions files).
-
 ## Grid/Canvas
 
 ## Toolbar
 
-### Pointer 
-![image](https://github.com/user-attachments/assets/ab6443ec-f76e-4713-a2ad-6ac3f9b156bb)
-- The pointer allows user to select single objects and drag across the diagram.
+### - Pointer ![image](https://github.com/user-attachments/assets/ab6443ec-f76e-4713-a2ad-6ac3f9b156bb)
+The pointer allows the user to navigate the grid 
+
+### - Box selection ![image](https://github.com/user-attachments/assets/7e26cf74-661f-454e-b3ff-c22f82d0f97a)
+The box selection allows the user to select objects placed in the grid if they need to be moved around.
+
 
 ## Sidebar
 
