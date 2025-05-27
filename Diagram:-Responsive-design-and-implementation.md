@@ -42,7 +42,10 @@ Before implementing the mobile version of the diagram we had to create mockups. 
 
 The mockup was divided in to several mockups on different elements e.g. _option panel_ and _diagram toolbar_. 
 
-One of the first mockups done was on hiding the toolbar in an efficient way without losing existing functionality and preventing a drop in user experience. Image 4 and 5 shows the initial mockup, and image 6 displays the final and accepted mockup on hiding the toolbar.  
+One of the first mockups done was on hiding the toolbar in an efficient way without losing existing functionality and preventing a drop in user experience. Image 4 and 5 shows the initial mockup, and image 6 displays the final and accepted mockup on hiding the toolbar. The mockups also consisted of designing an floating action button more known as a "FAB" (see image 9 & 10), the top menu (see image 7 & 8) and option panel. The showDugga was also redesigned for mobile version however, the mockup follows the same design as the option panel by toggling two floating buttons instead of the buttons above.  
+
+- Option panel mockup - https://github.com/HGustavs/LenaSYS/issues/17413#issuecomment-2871859082  
+- showDugga mockup - https://github.com/HGustavs/LenaSYS/issues/17485#issuecomment-2883738432
 
 <table>
 <tr>
@@ -67,6 +70,33 @@ Image 5
 Image 6
 </td>
 </tr>
+<tr>
+<td>
+<img src="https://github.com/user-attachments/assets/a9faa70c-730e-4656-80f7-f8421ec2a47c" width="200"/>
+</td>
+<td>
+<img src="https://github.com/user-attachments/assets/eb24b58b-dbb5-45a3-9b16-808dcb543eb3" width="200" />
+</td>
+</tr>
+<tr>
+<td>Image 7</td>
+<td>Image 8</td>
+</tr>
+<tr>
+<td>
+<img src="https://github.com/user-attachments/assets/e63f362b-a63a-490e-bd83-6b7d8c0f410b" width="200" />
+</td>
+<td>
+<img src="https://github.com/user-attachments/assets/aebc1577-4039-4ba6-b0e5-f531754398f2" width="200" />
+</td>
+<td>
+
+</td>
+</tr>
+<tr>
+<td>Image 9</td>
+<td>Image 10</td>
+</tr>
 </table>
 
 >Image 4: It shows the initial mockup on how to display the toolbar without the ruler toggled
@@ -75,4 +105,21 @@ Image 6
 
 >Image 6: It shows the final mockup on hiding the toolbar on mobile version
 
+>Image 7: It shows how the top menu should look like when toggled and if the user is logged in
+
+>Image 8: It shows how the top menu should look like when toggled and if the user is not logged in
+
+>Image 9: It shows how the FAB should be positioned on the screens of mobiles
+
+>Image 10: It shows how the content inside the FAB should be displayed
+
 ## Implementation:
+Some key things of the implementation was to use relative length units instead of absolute. In the css try to use these length units _em_, _vw_, _vh_, _rem_ and _%_ instead of _px_. The media query needed for the implementation was `@media screen/only screen and (max-width: 414px)`, which applied the mobile design when the screen was equal to 414px or less than it. 
+
+`mobile-diagram.css` - a css file that contains the styling of the mobile version of the diagram-toolbar and sidebar (top menu).
+
+`toggleToolbar()` - Toggles the visibility of the mobile version of the diagram toolbar.
+
+`secondToolbarToggle()` - Toggles the of the mobile version of the sidebar (top menu).
+
+`toggleOptionsPane()` -  Toggles the visibility of the option panel. 
