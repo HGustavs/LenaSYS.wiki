@@ -506,15 +506,19 @@ Click the arrow that is marked with a red circle, this is for the sidebar
 Upon expand you will be presented with this sidebar
 After clicking the arrow, the sidebar expands to show several tools like save, load, reset, and dark mode.
 
-<img src="https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d" height="400" alt="Sidebar with options" />
+### Expanded View of the Sidebar
+<img src="https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d" width="400"/>
+
+
 
 ### - Logout
 <img src="https://github.com/user-attachments/assets/8af7b22c-196e-4885-b0c0-d941fa8f4cb1" width="48"/> The logout button allows the user to logout from the current user
 
 ### - Home
 <img src="https://github.com/user-attachments/assets/0df31f09-9c37-474b-a666-3a0b08435946" width="48"/> The home button brings the user back to the home screen 
+### Home view
+<img src="https://github.com/user-attachments/assets/3d624e4d-3ef6-43b7-86b1-ee77342314fc" width="400"/>
 
-<img src="https://github.com/user-attachments/assets/3d624e4d-3ef6-43b7-86b1-ee77342314fc" width="300" height="450" alt="" />
 
 
 
