@@ -500,9 +500,12 @@ If a state diagram is present, the options panel displays:. <br>
 The sidebar offers multiple functionalities.  
 Click the arrow marked with a red circle to open it. Once opened, the following options will appear:
 
-| ![Arrow to open sidebar](https://github.com/user-attachments/assets/577775f8-c61a-4723-9151-e10117d585dd) | ![Sidebar options](https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d) |
-|:--:|:--:|
-| **Arrow to open the sidebar** | **Sidebar with available actions (Save, Load, Reset, etc.)** |
+<table>
+<tr>
+<td><img src="https://github.com/user-attachments/assets/577775f8-c61a-4723-9151-e10117d585dd" width="60%"><br><b>Arrow to open the sidebar</b></td>
+<td><img src="https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d" width="40%"><br><b>Sidebar with available actions</b></td>
+</tr>
+</table>
 
 ## Option panel
 On mobile version the option panel is hidden from the user, reasons for it was because it took a lot of unnecessary space on mobile versions. The user can open the option panel by pressing the button shown in image 19. Image 20 shows how the option panel look when it is open and the user can close the option panel by pressing the close button ("X") on the top right corner. 
