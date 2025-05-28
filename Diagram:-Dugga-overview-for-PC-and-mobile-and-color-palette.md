@@ -496,15 +496,14 @@ If a state diagram is present, the options panel displays:. <br>
 
 
 ## Sidebar
-The sidebar offers multiple functionalities to help you manage your work.
+The sidebar offers multiple functionalities to help you manage and interact with the interface effectively. It includes tools for navigation, saving/loading progress, resetting work, and more.
 
 Location the sidebar: 
 Click the arrow that is marked with a red circle, this is for the sidebar
 <img src="https://github.com/user-attachments/assets/577775f8-c61a-4723-9151-e10117d585dd" width="550" height="450" alt="Arrow to open sidebar" />
 
 
-Upon expand you will be presented with this sidebar
-After clicking the arrow, the sidebar expands to show several tools like save, load, reset, and dark mode.
+Upon expanding, the sidebar will display a vertical panel with multiple buttons for different actions. These include logging out, navigating home, going back, saving and loading your current work, resetting progress, and toggling dark mode.
 
 ### Expanded View of the Sidebar
 <img src="https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d" height="460"/>
@@ -512,12 +511,20 @@ After clicking the arrow, the sidebar expands to show several tools like save, l
 
 
 ### - Logout
-<img src="https://github.com/user-attachments/assets/8af7b22c-196e-4885-b0c0-d941fa8f4cb1" width="48"/> The logout button allows the user to logout from the current user
+<img src="https://github.com/user-attachments/assets/8af7b22c-196e-4885-b0c0-d941fa8f4cb1" width="48"/> The **Logout** button allows you to securely sign out from your current session. This is useful when switching users or ending your work.
 
 ### - Home
-<img src="https://github.com/user-attachments/assets/0df31f09-9c37-474b-a666-3a0b08435946" width="48"/> The home button brings the user back to the home screen 
-### Home view
+<img src="https://github.com/user-attachments/assets/0df31f09-9c37-474b-a666-3a0b08435946" width="48"/> The **Home** button returns you to the main menu 
+
+### Home directs you to this view
 <img src="https://github.com/user-attachments/assets/3d624e4d-3ef6-43b7-86b1-ee77342314fc" width="400" height="530"/>
+
+### - Back
+<img src="https://github.com/user-attachments/assets/67d0aeda-aa78-4620-ac7d-40bcd762523c" width="48"/> The **Back** button takes you one step backward in your navigation history. This is useful if you've entered a specific view or made a change and want to return to the previous screen.
+
+
+
+
 
 
 
