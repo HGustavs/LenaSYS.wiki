@@ -498,3 +498,12 @@ If a state diagram is present, the options panel displays:. <br>
 ## Sidebar
 
 ## Option panel
+On mobile version the option panel is hidden from the user, reasons for it was because it took a lot of unnecessary space on mobile versions. The user can open the option panel by pressing the button shown in image 19. Image 20 shows how the option panel look when it is open and the user can close the option panel by pressing the close button ("X") on the top right corner. 
+
+<img src="https://github.com/user-attachments/assets/7841cc38-e0ab-4d08-806c-2f98c8f172cd" width="100" />
+
+>Image 19: Displays the button that opens the option panel on mobiles
+
+<img src="https://github.com/user-attachments/assets/fab7e637-be39-4d6d-980e-d2ab0babe57e" width="200" />
+
+>Image 20: Displays the option panel when it is open and the close button
