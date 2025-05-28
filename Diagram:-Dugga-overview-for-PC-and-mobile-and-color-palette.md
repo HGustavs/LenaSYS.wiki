@@ -500,7 +500,7 @@ The sidebar offers multiple functionalities to help you manage your work.
 
 Step 1: Open the sidebar
 Click the arrow that is marked with a red circle to open the sidebar.
-<img src="https://github.com/user-attachments/assets/577775f8-c61a-4723-9151-e10117d585dd" width="300" alt="Arrow to open sidebar" />
+<img src="https://github.com/user-attachments/assets/577775f8-c61a-4723-9151-e10117d585dd" width="400" alt="Arrow to open sidebar" />
 
 Step 2: View available options
 After clicking the arrow, the sidebar expands to show several tools like save, load, reset, and dark mode.
