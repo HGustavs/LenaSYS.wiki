@@ -513,7 +513,8 @@ After clicking the arrow, the sidebar expands to show several tools like save, l
 
 ### - Home
 <img src="https://github.com/user-attachments/assets/0df31f09-9c37-474b-a666-3a0b08435946" width="48"/> The home button brings the user back to the home screen 
-<img src="https://github.com/user-attachments/assets/3d624e4d-3ef6-43b7-86b1-ee77342314fc" width="550" height="450" alt="Arrow to open sidebar" />
+
+<img src="https://github.com/user-attachments/assets/3d624e4d-3ef6-43b7-86b1-ee77342314fc" width="300" height="450" alt="" />
 
 
 
