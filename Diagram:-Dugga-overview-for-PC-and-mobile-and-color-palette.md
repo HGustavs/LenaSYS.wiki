@@ -507,7 +507,7 @@ Upon expand you will be presented with this sidebar
 After clicking the arrow, the sidebar expands to show several tools like save, load, reset, and dark mode.
 
 ### Expanded View of the Sidebar
-<img src="https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d"/>
+<img src="https://github.com/user-attachments/assets/18af5ebf-f339-4e75-b571-4215d48c792d" height="350"/>
 
 
 
